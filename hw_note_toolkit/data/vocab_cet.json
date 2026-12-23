@@ -1,0 +1,5625 @@
+[
+ {
+  "word": "significant",
+  "pos": "adj.",
+  "zh": "重要的",
+  "syns": [
+   "important",
+   "crucial",
+   "vital"
+  ]
+ },
+ {
+  "word": "establish",
+  "pos": "v.",
+  "zh": "建立",
+  "syns": [
+   "found",
+   "set up",
+   "institute"
+  ]
+ },
+ {
+  "word": "sufficient",
+  "pos": "adj.",
+  "zh": "充足的",
+  "syns": [
+   "enough",
+   "adequate",
+   "ample"
+  ]
+ },
+ {
+  "word": "relevant",
+  "pos": "adj.",
+  "zh": "相关的",
+  "syns": [
+   "pertinent",
+   "related",
+   "applicable"
+  ]
+ },
+ {
+  "word": "demonstrate",
+  "pos": "v.",
+  "zh": "证明",
+  "syns": [
+   "show",
+   "prove",
+   "exhibit",
+   "illustrate"
+  ]
+ },
+ {
+  "word": "indicate",
+  "pos": "v.",
+  "zh": "表明",
+  "syns": [
+   "suggest",
+   "signify",
+   "point to"
+  ]
+ },
+ {
+  "word": "considerable",
+  "pos": "adj.",
+  "zh": "相当大的",
+  "syns": [
+   "substantial",
+   "significant",
+   "large"
+  ]
+ },
+ {
+  "word": "essential",
+  "pos": "adj.",
+  "zh": "必要的",
+  "syns": [
+   "necessary",
+   "crucial",
+   "vital",
+   "indispensable"
+  ]
+ },
+ {
+  "word": "numerous",
+  "pos": "adj.",
+  "zh": "众多的",
+  "syns": [
+   "many",
+   "countless",
+   "a host of"
+  ]
+ },
+ {
+  "word": "obtain",
+  "pos": "v.",
+  "zh": "获得",
+  "syns": [
+   "acquire",
+   "gain",
+   "secure"
+  ]
+ },
+ {
+  "word": "maintain",
+  "pos": "v.",
+  "zh": "维持",
+  "syns": [
+   "preserve",
+   "sustain",
+   "keep"
+  ]
+ },
+ {
+  "word": "contribute",
+  "pos": "v.",
+  "zh": "贡献",
+  "syns": [
+   "add",
+   "donate",
+   "play a part"
+  ]
+ },
+ {
+  "word": "consequence",
+  "pos": "n.",
+  "zh": "结果",
+  "syns": [
+   "result",
+   "outcome",
+   "effect"
+  ]
+ },
+ {
+  "word": "approach",
+  "pos": "n.",
+  "zh": "方法",
+  "syns": [
+   "method",
+   "way",
+   "means"
+  ]
+ },
+ {
+  "word": "benefit",
+  "pos": "n.",
+  "zh": "益处",
+  "syns": [
+   "advantage",
+   "gain",
+   "profit",
+   "merit"
+  ]
+ },
+ {
+  "word": "challenge",
+  "pos": "n.",
+  "zh": "挑战",
+  "syns": [
+   "difficulty",
+   "obstacle",
+   "test"
+  ]
+ },
+ {
+  "word": "emerge",
+  "pos": "v.",
+  "zh": "出现",
+  "syns": [
+   "appear",
+   "arise",
+   "come out"
+  ]
+ },
+ {
+  "word": "enhance",
+  "pos": "v.",
+  "zh": "提高",
+  "syns": [
+   "improve",
+   "boost",
+   "strengthen"
+  ]
+ },
+ {
+  "word": "generate",
+  "pos": "v.",
+  "zh": "产生",
+  "syns": [
+   "produce",
+   "create",
+   "yield"
+  ]
+ },
+ {
+  "word": "guarantee",
+  "pos": "v.",
+  "zh": "保证",
+  "syns": [
+   "ensure",
+   "assure",
+   "pledge",
+   "warrant"
+  ]
+ },
+ {
+  "word": "accomplish",
+  "pos": "v.",
+  "zh": "完成",
+  "syns": [
+   "achieve",
+   "complete",
+   "fulfill"
+  ]
+ },
+ {
+  "word": "accelerate",
+  "pos": "v.",
+  "zh": "加速",
+  "syns": [
+   "speed up",
+   "hasten",
+   "quicken"
+  ]
+ },
+ {
+  "word": "accumulate",
+  "pos": "v.",
+  "zh": "积累",
+  "syns": [
+   "gather",
+   "amass",
+   "collect"
+  ]
+ },
+ {
+  "word": "acknowledge",
+  "pos": "v.",
+  "zh": "承认",
+  "syns": [
+   "admit",
+   "recognize",
+   "confess"
+  ]
+ },
+ {
+  "word": "adapt",
+  "pos": "v.",
+  "zh": "适应",
+  "syns": [
+   "adjust",
+   "modify",
+   "fit"
+  ]
+ },
+ {
+  "word": "adopt",
+  "pos": "v.",
+  "zh": "采纳",
+  "syns": [
+   "embrace",
+   "accept",
+   "take on"
+  ]
+ },
+ {
+  "word": "advocate",
+  "pos": "v.",
+  "zh": "提倡",
+  "syns": [
+   "support",
+   "promote",
+   "champion"
+  ]
+ },
+ {
+  "word": "affect",
+  "pos": "v.",
+  "zh": "影响",
+  "syns": [
+   "influence",
+   "impact",
+   "touch"
+  ]
+ },
+ {
+  "word": "allocate",
+  "pos": "v.",
+  "zh": "分配",
+  "syns": [
+   "distribute",
+   "assign",
+   "allot"
+  ]
+ },
+ {
+  "word": "analyze",
+  "pos": "v.",
+  "zh": "分析",
+  "syns": [
+   "examine",
+   "study",
+   "investigate"
+  ]
+ },
+ {
+  "word": "anticipate",
+  "pos": "v.",
+  "zh": "预料",
+  "syns": [
+   "expect",
+   "foresee",
+   "predict"
+  ]
+ },
+ {
+  "word": "appeal",
+  "pos": "v.",
+  "zh": "吸引",
+  "syns": [
+   "attract",
+   "request",
+   "plead"
+  ]
+ },
+ {
+  "word": "appreciate",
+  "pos": "v.",
+  "zh": "欣赏",
+  "syns": [
+   "value",
+   "thank",
+   "cherish"
+  ]
+ },
+ {
+  "word": "approve",
+  "pos": "v.",
+  "zh": "批准",
+  "syns": [
+   "endorse",
+   "accept",
+   "authorize"
+  ]
+ },
+ {
+  "word": "assess",
+  "pos": "v.",
+  "zh": "评估",
+  "syns": [
+   "evaluate",
+   "judge",
+   "estimate"
+  ]
+ },
+ {
+  "word": "assist",
+  "pos": "v.",
+  "zh": "帮助",
+  "syns": [
+   "help",
+   "aid",
+   "support"
+  ]
+ },
+ {
+  "word": "assume",
+  "pos": "v.",
+  "zh": "假定",
+  "syns": [
+   "suppose",
+   "presume",
+   "take on"
+  ]
+ },
+ {
+  "word": "attain",
+  "pos": "v.",
+  "zh": "达到",
+  "syns": [
+   "achieve",
+   "reach",
+   "accomplish"
+  ]
+ },
+ {
+  "word": "attempt",
+  "pos": "v.",
+  "zh": "尝试",
+  "syns": [
+   "try",
+   "endeavor",
+   "effort"
+  ]
+ },
+ {
+  "word": "attribute",
+  "pos": "v.",
+  "zh": "归因于",
+  "syns": [
+   "ascribe",
+   "credit",
+   "assign"
+  ]
+ },
+ {
+  "word": "calculate",
+  "pos": "v.",
+  "zh": "计算",
+  "syns": [
+   "compute",
+   "estimate",
+   "figure"
+  ]
+ },
+ {
+  "word": "cease",
+  "pos": "v.",
+  "zh": "停止",
+  "syns": [
+   "stop",
+   "halt",
+   "end"
+  ]
+ },
+ {
+  "word": "commence",
+  "pos": "v.",
+  "zh": "开始",
+  "syns": [
+   "begin",
+   "start",
+   "initiate"
+  ]
+ },
+ {
+  "word": "compensate",
+  "pos": "v.",
+  "zh": "补偿",
+  "syns": [
+   "offset",
+   "repay",
+   "make up for"
+  ]
+ },
+ {
+  "word": "compete",
+  "pos": "v.",
+  "zh": "竞争",
+  "syns": [
+   "contend",
+   "rival",
+   "vie"
+  ]
+ },
+ {
+  "word": "complain",
+  "pos": "v.",
+  "zh": "抱怨",
+  "syns": [
+   "grumble",
+   "protest",
+   "object"
+  ]
+ },
+ {
+  "word": "comply",
+  "pos": "v.",
+  "zh": "遵从",
+  "syns": [
+   "obey",
+   "conform",
+   "follow"
+  ]
+ },
+ {
+  "word": "comprehend",
+  "pos": "v.",
+  "zh": "理解",
+  "syns": [
+   "understand",
+   "grasp",
+   "fathom"
+  ]
+ },
+ {
+  "word": "concede",
+  "pos": "v.",
+  "zh": "承认",
+  "syns": [
+   "admit",
+   "yield",
+   "give in"
+  ]
+ },
+ {
+  "word": "concentrate",
+  "pos": "v.",
+  "zh": "集中",
+  "syns": [
+   "focus",
+   "center",
+   "pay attention"
+  ]
+ },
+ {
+  "word": "conclude",
+  "pos": "v.",
+  "zh": "总结",
+  "syns": [
+   "finish",
+   "infer",
+   "decide"
+  ]
+ },
+ {
+  "word": "conduct",
+  "pos": "v.",
+  "zh": "实施",
+  "syns": [
+   "carry out",
+   "perform",
+   "manage"
+  ]
+ },
+ {
+  "word": "confirm",
+  "pos": "v.",
+  "zh": "确认",
+  "syns": [
+   "verify",
+   "validate",
+   "affirm"
+  ]
+ },
+ {
+  "word": "conflict",
+  "pos": "n.",
+  "zh": "冲突",
+  "syns": [
+   "clash",
+   "oppose",
+   "dispute"
+  ]
+ },
+ {
+  "word": "confront",
+  "pos": "v.",
+  "zh": "面对",
+  "syns": [
+   "face",
+   "encounter",
+   "deal with"
+  ]
+ },
+ {
+  "word": "conserve",
+  "pos": "v.",
+  "zh": "保护",
+  "syns": [
+   "preserve",
+   "save",
+   "protect"
+  ]
+ },
+ {
+  "word": "consist",
+  "pos": "v.",
+  "zh": "组成",
+  "syns": [
+   "comprise",
+   "lie in",
+   "consist of"
+  ]
+ },
+ {
+  "word": "constitute",
+  "pos": "v.",
+  "zh": "构成",
+  "syns": [
+   "form",
+   "make up",
+   "compose"
+  ]
+ },
+ {
+  "word": "consult",
+  "pos": "v.",
+  "zh": "咨询",
+  "syns": [
+   "refer to",
+   "confer",
+   "seek advice"
+  ]
+ },
+ {
+  "word": "consume",
+  "pos": "v.",
+  "zh": "消耗",
+  "syns": [
+   "use",
+   "eat",
+   "deplete"
+  ]
+ },
+ {
+  "word": "contain",
+  "pos": "v.",
+  "zh": "包含",
+  "syns": [
+   "include",
+   "hold",
+   "comprise"
+  ]
+ },
+ {
+  "word": "contend",
+  "pos": "v.",
+  "zh": "争辩",
+  "syns": [
+   "struggle",
+   "argue",
+   "compete"
+  ]
+ },
+ {
+  "word": "contest",
+  "pos": "v.",
+  "zh": "争夺",
+  "syns": [
+   "compete",
+   "dispute",
+   "challenge"
+  ]
+ },
+ {
+  "word": "contract",
+  "pos": "v.",
+  "zh": "收缩",
+  "syns": [
+   "shrink",
+   "compact",
+   "reduce"
+  ]
+ },
+ {
+  "word": "contradict",
+  "pos": "v.",
+  "zh": "反驳",
+  "syns": [
+   "oppose",
+   "conflict",
+   "deny"
+  ]
+ },
+ {
+  "word": "contrast",
+  "pos": "v.",
+  "zh": "对比",
+  "syns": [
+   "compare",
+   "differ",
+   "oppose"
+  ]
+ },
+ {
+  "word": "convince",
+  "pos": "v.",
+  "zh": "说服",
+  "syns": [
+   "persuade",
+   "assure",
+   "satisfy"
+  ]
+ },
+ {
+  "word": "cooperate",
+  "pos": "v.",
+  "zh": "合作",
+  "syns": [
+   "collaborate",
+   "work together",
+   "team up"
+  ]
+ },
+ {
+  "word": "cope",
+  "pos": "v.",
+  "zh": "应对",
+  "syns": [
+   "deal",
+   "handle",
+   "manage"
+  ]
+ },
+ {
+  "word": "correspond",
+  "pos": "v.",
+  "zh": "符合",
+  "syns": [
+   "match",
+   "agree",
+   "communicate"
+  ]
+ },
+ {
+  "word": "create",
+  "pos": "v.",
+  "zh": "创造",
+  "syns": [
+   "make",
+   "produce",
+   "generate"
+  ]
+ },
+ {
+  "word": "criticize",
+  "pos": "v.",
+  "zh": "批评",
+  "syns": [
+   "blame",
+   "comment",
+   "judge"
+  ]
+ },
+ {
+  "word": "cultivate",
+  "pos": "v.",
+  "zh": "培养",
+  "syns": [
+   "develop",
+   "nurture",
+   "foster"
+  ]
+ },
+ {
+  "word": "curtail",
+  "pos": "v.",
+  "zh": "削减",
+  "syns": [
+   "cut short",
+   "reduce",
+   "limit"
+  ]
+ },
+ {
+  "word": "decrease",
+  "pos": "v.",
+  "zh": "减少",
+  "syns": [
+   "reduce",
+   "diminish",
+   "lessen"
+  ]
+ },
+ {
+  "word": "dedicate",
+  "pos": "v.",
+  "zh": "奉献",
+  "syns": [
+   "devote",
+   "commit",
+   "sacrifice"
+  ]
+ },
+ {
+  "word": "deduce",
+  "pos": "v.",
+  "zh": "推断",
+  "syns": [
+   "infer",
+   "derive",
+   "conclude"
+  ]
+ },
+ {
+  "word": "defend",
+  "pos": "v.",
+  "zh": "保卫",
+  "syns": [
+   "protect",
+   "guard",
+   "justify"
+  ]
+ },
+ {
+  "word": "define",
+  "pos": "v.",
+  "zh": "定义",
+  "syns": [
+   "describe",
+   "specify",
+   "delimit"
+  ]
+ },
+ {
+  "word": "demand",
+  "pos": "v.",
+  "zh": "要求",
+  "syns": [
+   "request",
+   "require",
+   "need"
+  ]
+ },
+ {
+  "word": "deny",
+  "pos": "v.",
+  "zh": "否认",
+  "syns": [
+   "refuse",
+   "reject",
+   "contradict"
+  ]
+ },
+ {
+  "word": "depend",
+  "pos": "v.",
+  "zh": "依靠",
+  "syns": [
+   "rely",
+   "count",
+   "hinge"
+  ]
+ },
+ {
+  "word": "deprive",
+  "pos": "v.",
+  "zh": "剥夺",
+  "syns": [
+   "strip",
+   "take away",
+   "deny"
+  ]
+ },
+ {
+  "word": "derive",
+  "pos": "v.",
+  "zh": "得到",
+  "syns": [
+   "obtain",
+   "stem",
+   "originate"
+  ]
+ },
+ {
+  "word": "deserve",
+  "pos": "v.",
+  "zh": "值得",
+  "syns": [
+   "merit",
+   "earn",
+   "warrant"
+  ]
+ },
+ {
+  "word": "desire",
+  "pos": "v.",
+  "zh": "渴望",
+  "syns": [
+   "want",
+   "wish",
+   "crave"
+  ]
+ },
+ {
+  "word": "destroy",
+  "pos": "v.",
+  "zh": "摧毁",
+  "syns": [
+   "demolish",
+   "ruin",
+   "annihilate"
+  ]
+ },
+ {
+  "word": "determine",
+  "pos": "v.",
+  "zh": "决定",
+  "syns": [
+   "decide",
+   "ascertain",
+   "settle"
+  ]
+ },
+ {
+  "word": "develop",
+  "pos": "v.",
+  "zh": "发展",
+  "syns": [
+   "grow",
+   "evolve",
+   "expand"
+  ]
+ },
+ {
+  "word": "devote",
+  "pos": "v.",
+  "zh": "致力于",
+  "syns": [
+   "dedicate",
+   "commit",
+   "give"
+  ]
+ },
+ {
+  "word": "differ",
+  "pos": "v.",
+  "zh": "相异",
+  "syns": [
+   "vary",
+   "disagree",
+   "contrast"
+  ]
+ },
+ {
+  "word": "direct",
+  "pos": "v.",
+  "zh": "指导",
+  "syns": [
+   "guide",
+   "manage",
+   "instruct"
+  ]
+ },
+ {
+  "word": "discard",
+  "pos": "v.",
+  "zh": "丢弃",
+  "syns": [
+   "abandon",
+   "throw away",
+   "reject"
+  ]
+ },
+ {
+  "word": "discover",
+  "pos": "v.",
+  "zh": "发现",
+  "syns": [
+   "find",
+   "detect",
+   "uncover"
+  ]
+ },
+ {
+  "word": "discuss",
+  "pos": "v.",
+  "zh": "讨论",
+  "syns": [
+   "debate",
+   "talk",
+   "examine"
+  ]
+ },
+ {
+  "word": "dismiss",
+  "pos": "v.",
+  "zh": "解雇",
+  "syns": [
+   "fire",
+   "reject",
+   "brush aside"
+  ]
+ },
+ {
+  "word": "dispel",
+  "pos": "v.",
+  "zh": "驱散",
+  "syns": [
+   "scatter",
+   "drive away",
+   "banish"
+  ]
+ },
+ {
+  "word": "dispute",
+  "pos": "v.",
+  "zh": "争论",
+  "syns": [
+   "argue",
+   "debate",
+   "contest"
+  ]
+ },
+ {
+  "word": "distinguish",
+  "pos": "v.",
+  "zh": "区分",
+  "syns": [
+   "differentiate",
+   "tell",
+   "separate"
+  ]
+ },
+ {
+  "word": "distribute",
+  "pos": "v.",
+  "zh": "分发",
+  "syns": [
+   "allocate",
+   "spread",
+   "deal out"
+  ]
+ },
+ {
+  "word": "disturb",
+  "pos": "v.",
+  "zh": "打扰",
+  "syns": [
+   "upset",
+   "bother",
+   "disrupt"
+  ]
+ },
+ {
+  "word": "diverse",
+  "pos": "adj.",
+  "zh": "多样的",
+  "syns": [
+   "various",
+   "different",
+   "varied"
+  ]
+ },
+ {
+  "word": "divide",
+  "pos": "v.",
+  "zh": "分开",
+  "syns": [
+   "separate",
+   "split",
+   "partition"
+  ]
+ },
+ {
+  "word": "dominate",
+  "pos": "v.",
+  "zh": "支配",
+  "syns": [
+   "control",
+   "rule",
+   "prevail"
+  ]
+ },
+ {
+  "word": "doubt",
+  "pos": "v.",
+  "zh": "怀疑",
+  "syns": [
+   "question",
+   "suspect",
+   "hesitate"
+  ]
+ },
+ {
+  "word": "dwindle",
+  "pos": "v.",
+  "zh": "缩减",
+  "syns": [
+   "shrink",
+   "decline",
+   "diminish"
+  ]
+ },
+ {
+  "word": "elaborate",
+  "pos": "v.",
+  "zh": "详述",
+  "syns": [
+   "detail",
+   "expand",
+   "explain"
+  ]
+ },
+ {
+  "word": "eliminate",
+  "pos": "v.",
+  "zh": "消除",
+  "syns": [
+   "remove",
+   "get rid of",
+   "erase"
+  ]
+ },
+ {
+  "word": "embrace",
+  "pos": "v.",
+  "zh": "接受",
+  "syns": [
+   "accept",
+   "hug",
+   "adopt"
+  ]
+ },
+ {
+  "word": "emphasize",
+  "pos": "v.",
+  "zh": "强调",
+  "syns": [
+   "stress",
+   "highlight",
+   "underline"
+  ]
+ },
+ {
+  "word": "employ",
+  "pos": "v.",
+  "zh": "使用",
+  "syns": [
+   "use",
+   "hire",
+   "utilize"
+  ]
+ },
+ {
+  "word": "enable",
+  "pos": "v.",
+  "zh": "使能够",
+  "syns": [
+   "allow",
+   "permit",
+   "make possible"
+  ]
+ },
+ {
+  "word": "encounter",
+  "pos": "v.",
+  "zh": "遇到",
+  "syns": [
+   "meet",
+   "face",
+   "confront"
+  ]
+ },
+ {
+  "word": "encourage",
+  "pos": "v.",
+  "zh": "鼓励",
+  "syns": [
+   "inspire",
+   "motivate",
+   "support"
+  ]
+ },
+ {
+  "word": "endeavor",
+  "pos": "v.",
+  "zh": "努力",
+  "syns": [
+   "strive",
+   "attempt",
+   "try"
+  ]
+ },
+ {
+  "word": "endorse",
+  "pos": "v.",
+  "zh": "支持",
+  "syns": [
+   "approve",
+   "support",
+   "sign"
+  ]
+ },
+ {
+  "word": "endure",
+  "pos": "v.",
+  "zh": "忍受",
+  "syns": [
+   "bear",
+   "tolerate",
+   "last"
+  ]
+ },
+ {
+  "word": "enlarge",
+  "pos": "v.",
+  "zh": "扩大",
+  "syns": [
+   "expand",
+   "increase",
+   "amplify"
+  ]
+ },
+ {
+  "word": "enrich",
+  "pos": "v.",
+  "zh": "丰富",
+  "syns": [
+   "improve",
+   "enhance",
+   "add to"
+  ]
+ },
+ {
+  "word": "ensure",
+  "pos": "v.",
+  "zh": "确保",
+  "syns": [
+   "guarantee",
+   "assure",
+   "secure"
+  ]
+ },
+ {
+  "word": "estimate",
+  "pos": "v.",
+  "zh": "估计",
+  "syns": [
+   "guess",
+   "evaluate",
+   "appraise"
+  ]
+ },
+ {
+  "word": "evaluate",
+  "pos": "v.",
+  "zh": "评价",
+  "syns": [
+   "assess",
+   "judge",
+   "estimate"
+  ]
+ },
+ {
+  "word": "evade",
+  "pos": "v.",
+  "zh": "逃避",
+  "syns": [
+   "avoid",
+   "escape",
+   "dodge"
+  ]
+ },
+ {
+  "word": "evident",
+  "pos": "adj.",
+  "zh": "明显的",
+  "syns": [
+   "obvious",
+   "apparent",
+   "clear"
+  ]
+ },
+ {
+  "word": "evolve",
+  "pos": "v.",
+  "zh": "演变",
+  "syns": [
+   "develop",
+   "change",
+   "progress"
+  ]
+ },
+ {
+  "word": "exaggerate",
+  "pos": "v.",
+  "zh": "夸大",
+  "syns": [
+   "overstate",
+   "magnify",
+   "overdo"
+  ]
+ },
+ {
+  "word": "exceed",
+  "pos": "v.",
+  "zh": "超过",
+  "syns": [
+   "surpass",
+   "go beyond"
+  ]
+ },
+ {
+  "word": "excel",
+  "pos": "v.",
+  "zh": "擅长",
+  "syns": [
+   "surpass",
+   "shine",
+   "stand out"
+  ]
+ },
+ {
+  "word": "exchange",
+  "pos": "v.",
+  "zh": "交换",
+  "syns": [
+   "swap",
+   "trade",
+   "replace"
+  ]
+ },
+ {
+  "word": "exclude",
+  "pos": "v.",
+  "zh": "排除",
+  "syns": [
+   "rule out",
+   "omit",
+   "bar"
+  ]
+ },
+ {
+  "word": "excuse",
+  "pos": "v.",
+  "zh": "原谅",
+  "syns": [
+   "forgive",
+   "justify",
+   "explain"
+  ]
+ },
+ {
+  "word": "execute",
+  "pos": "v.",
+  "zh": "执行",
+  "syns": [
+   "carry out",
+   "perform",
+   "implement"
+  ]
+ },
+ {
+  "word": "exhaust",
+  "pos": "v.",
+  "zh": "耗尽",
+  "syns": [
+   "deplete",
+   "use up",
+   "tire"
+  ]
+ },
+ {
+  "word": "exhibit",
+  "pos": "v.",
+  "zh": "展示",
+  "syns": [
+   "display",
+   "show",
+   "present"
+  ]
+ },
+ {
+  "word": "expand",
+  "pos": "v.",
+  "zh": "扩大",
+  "syns": [
+   "enlarge",
+   "extend",
+   "grow"
+  ]
+ },
+ {
+  "word": "expect",
+  "pos": "v.",
+  "zh": "期待",
+  "syns": [
+   "anticipate",
+   "foresee",
+   "hope"
+  ]
+ },
+ {
+  "word": "expel",
+  "pos": "v.",
+  "zh": "驱逐",
+  "syns": [
+   "eject",
+   "drive out",
+   "dismiss"
+  ]
+ },
+ {
+  "word": "expend",
+  "pos": "v.",
+  "zh": "花费",
+  "syns": [
+   "spend",
+   "use",
+   "consume"
+  ]
+ },
+ {
+  "word": "explain",
+  "pos": "v.",
+  "zh": "解释",
+  "syns": [
+   "clarify",
+   "interpret",
+   "account for"
+  ]
+ },
+ {
+  "word": "explore",
+  "pos": "v.",
+  "zh": "探索",
+  "syns": [
+   "investigate",
+   "examine",
+   "probe"
+  ]
+ },
+ {
+  "word": "expose",
+  "pos": "v.",
+  "zh": "暴露",
+  "syns": [
+   "reveal",
+   "uncover",
+   "disclose"
+  ]
+ },
+ {
+  "word": "extend",
+  "pos": "v.",
+  "zh": "延伸",
+  "syns": [
+   "stretch",
+   "expand",
+   "prolong"
+  ]
+ },
+ {
+  "word": "extract",
+  "pos": "v.",
+  "zh": "提取",
+  "syns": [
+   "pull out",
+   "derive",
+   "squeeze"
+  ]
+ },
+ {
+  "word": "facilitate",
+  "pos": "v.",
+  "zh": "促进",
+  "syns": [
+   "ease",
+   "help",
+   "promote"
+  ]
+ },
+ {
+  "word": "fascinate",
+  "pos": "v.",
+  "zh": "迷住",
+  "syns": [
+   "attract",
+   "charm",
+   "captivate"
+  ]
+ },
+ {
+  "word": "feasible",
+  "pos": "adj.",
+  "zh": "可行的",
+  "syns": [
+   "possible",
+   "viable",
+   "workable"
+  ]
+ },
+ {
+  "word": "fetch",
+  "pos": "v.",
+  "zh": "取来",
+  "syns": [
+   "bring",
+   "get",
+   "retrieve"
+  ]
+ },
+ {
+  "word": "finance",
+  "pos": "v.",
+  "zh": "资助",
+  "syns": [
+   "fund",
+   "support",
+   "pay for"
+  ]
+ },
+ {
+  "word": "flourish",
+  "pos": "v.",
+  "zh": "繁荣",
+  "syns": [
+   "thrive",
+   "prosper",
+   "succeed"
+  ]
+ },
+ {
+  "word": "fluctuate",
+  "pos": "v.",
+  "zh": "波动",
+  "syns": [
+   "vary",
+   "swing",
+   "oscillate"
+  ]
+ },
+ {
+  "word": "focus",
+  "pos": "v.",
+  "zh": "集中",
+  "syns": [
+   "concentrate",
+   "center",
+   "direct"
+  ]
+ },
+ {
+  "word": "forbid",
+  "pos": "v.",
+  "zh": "禁止",
+  "syns": [
+   "prohibit",
+   "ban",
+   "disallow"
+  ]
+ },
+ {
+  "word": "forecast",
+  "pos": "v.",
+  "zh": "预测",
+  "syns": [
+   "predict",
+   "foresee",
+   "expect"
+  ]
+ },
+ {
+  "word": "foster",
+  "pos": "v.",
+  "zh": "培养",
+  "syns": [
+   "nurture",
+   "cultivate",
+   "encourage"
+  ]
+ },
+ {
+  "word": "found",
+  "pos": "v.",
+  "zh": "建立",
+  "syns": [
+   "establish",
+   "set up",
+   "base"
+  ]
+ },
+ {
+  "word": "frustrate",
+  "pos": "v.",
+  "zh": "使沮丧",
+  "syns": [
+   "disappoint",
+   "thwart",
+   "upset"
+  ]
+ },
+ {
+  "word": "fulfill",
+  "pos": "v.",
+  "zh": "实现",
+  "syns": [
+   "achieve",
+   "satisfy",
+   "complete"
+  ]
+ },
+ {
+  "word": "function",
+  "pos": "v.",
+  "zh": "运作",
+  "syns": [
+   "work",
+   "operate",
+   "perform"
+  ]
+ },
+ {
+  "word": "fund",
+  "pos": "v.",
+  "zh": "资助",
+  "syns": [
+   "finance",
+   "support",
+   "sponsor"
+  ]
+ },
+ {
+  "word": "gather",
+  "pos": "v.",
+  "zh": "聚集",
+  "syns": [
+   "collect",
+   "assemble",
+   "amass"
+  ]
+ },
+ {
+  "word": "genuine",
+  "pos": "adj.",
+  "zh": "真正的",
+  "syns": [
+   "real",
+   "authentic",
+   "true"
+  ]
+ },
+ {
+  "word": "grasp",
+  "pos": "v.",
+  "zh": "理解",
+  "syns": [
+   "understand",
+   "seize",
+   "hold"
+  ]
+ },
+ {
+  "word": "hamper",
+  "pos": "v.",
+  "zh": "妨碍",
+  "syns": [
+   "hinder",
+   "obstruct",
+   "impede"
+  ]
+ },
+ {
+  "word": "handle",
+  "pos": "v.",
+  "zh": "处理",
+  "syns": [
+   "deal with",
+   "manage",
+   "treat"
+  ]
+ },
+ {
+  "word": "happen",
+  "pos": "v.",
+  "zh": "发生",
+  "syns": [
+   "occur",
+   "take place",
+   "arise"
+  ]
+ },
+ {
+  "word": "hasten",
+  "pos": "v.",
+  "zh": "加快",
+  "syns": [
+   "hurry",
+   "speed up",
+   "accelerate"
+  ]
+ },
+ {
+  "word": "hazard",
+  "pos": "n.",
+  "zh": "危险",
+  "syns": [
+   "danger",
+   "risk",
+   "peril"
+  ]
+ },
+ {
+  "word": "hesitate",
+  "pos": "v.",
+  "zh": "犹豫",
+  "syns": [
+   "waver",
+   "pause",
+   "doubt"
+  ]
+ },
+ {
+  "word": "highlight",
+  "pos": "v.",
+  "zh": "强调",
+  "syns": [
+   "emphasize",
+   "stress",
+   "feature"
+  ]
+ },
+ {
+  "word": "hire",
+  "pos": "v.",
+  "zh": "雇佣",
+  "syns": [
+   "employ",
+   "recruit",
+   "rent"
+  ]
+ },
+ {
+  "word": "hinder",
+  "pos": "v.",
+  "zh": "阻碍",
+  "syns": [
+   "obstruct",
+   "impede",
+   "hamper"
+  ]
+ },
+ {
+  "word": "identify",
+  "pos": "v.",
+  "zh": "识别",
+  "syns": [
+   "recognize",
+   "determine",
+   "pinpoint"
+  ]
+ },
+ {
+  "word": "ignore",
+  "pos": "v.",
+  "zh": "忽视",
+  "syns": [
+   "neglect",
+   "overlook",
+   "disregard"
+  ]
+ },
+ {
+  "word": "illustrate",
+  "pos": "v.",
+  "zh": "说明",
+  "syns": [
+   "demonstrate",
+   "show",
+   "explain"
+  ]
+ },
+ {
+  "word": "imagine",
+  "pos": "v.",
+  "zh": "想象",
+  "syns": [
+   "envision",
+   "suppose",
+   "picture"
+  ]
+ },
+ {
+  "word": "imitate",
+  "pos": "v.",
+  "zh": "模仿",
+  "syns": [
+   "copy",
+   "mimic",
+   "emulate"
+  ]
+ },
+ {
+  "word": "immense",
+  "pos": "adj.",
+  "zh": "巨大的",
+  "syns": [
+   "huge",
+   "enormous",
+   "vast"
+  ]
+ },
+ {
+  "word": "impact",
+  "pos": "n.",
+  "zh": "影响",
+  "syns": [
+   "influence",
+   "affect",
+   "strike"
+  ]
+ },
+ {
+  "word": "implement",
+  "pos": "v.",
+  "zh": "实施",
+  "syns": [
+   "carry out",
+   "execute",
+   "apply"
+  ]
+ },
+ {
+  "word": "imply",
+  "pos": "v.",
+  "zh": "暗示",
+  "syns": [
+   "suggest",
+   "hint",
+   "indicate"
+  ]
+ },
+ {
+  "word": "impose",
+  "pos": "v.",
+  "zh": "强加",
+  "syns": [
+   "enforce",
+   "inflict",
+   "burden"
+  ]
+ },
+ {
+  "word": "impress",
+  "pos": "v.",
+  "zh": "打动",
+  "syns": [
+   "awe",
+   "influence",
+   "stamp"
+  ]
+ },
+ {
+  "word": "improve",
+  "pos": "v.",
+  "zh": "改善",
+  "syns": [
+   "enhance",
+   "ameliorate",
+   "better"
+  ]
+ },
+ {
+  "word": "include",
+  "pos": "v.",
+  "zh": "包括",
+  "syns": [
+   "contain",
+   "comprise",
+   "involve"
+  ]
+ },
+ {
+  "word": "increase",
+  "pos": "v.",
+  "zh": "增加",
+  "syns": [
+   "grow",
+   "expand",
+   "rise"
+  ]
+ },
+ {
+  "word": "individual",
+  "pos": "n.",
+  "zh": "个人",
+  "syns": [
+   "person",
+   "single",
+   "particular"
+  ]
+ },
+ {
+  "word": "induce",
+  "pos": "v.",
+  "zh": "诱导",
+  "syns": [
+   "persuade",
+   "cause",
+   "lure"
+  ]
+ },
+ {
+  "word": "indulge",
+  "pos": "v.",
+  "zh": "放纵",
+  "syns": [
+   "satisfy",
+   "pamper",
+   "enjoy"
+  ]
+ },
+ {
+  "word": "infer",
+  "pos": "v.",
+  "zh": "推断",
+  "syns": [
+   "deduce",
+   "conclude",
+   "guess"
+  ]
+ },
+ {
+  "word": "influence",
+  "pos": "v.",
+  "zh": "影响",
+  "syns": [
+   "affect",
+   "impact",
+   "sway"
+  ]
+ },
+ {
+  "word": "inform",
+  "pos": "v.",
+  "zh": "通知",
+  "syns": [
+   "tell",
+   "notify",
+   "advise"
+  ]
+ },
+ {
+  "word": "inhabit",
+  "pos": "v.",
+  "zh": "居住于",
+  "syns": [
+   "live in",
+   "dwell",
+   "occupy"
+  ]
+ },
+ {
+  "word": "inherit",
+  "pos": "v.",
+  "zh": "继承",
+  "syns": [
+   "receive",
+   "succeed",
+   "take over"
+  ]
+ },
+ {
+  "word": "inhibit",
+  "pos": "v.",
+  "zh": "抑制",
+  "syns": [
+   "restrain",
+   "hinder",
+   "prevent"
+  ]
+ },
+ {
+  "word": "initiate",
+  "pos": "v.",
+  "zh": "开始",
+  "syns": [
+   "begin",
+   "start",
+   "launch"
+  ]
+ },
+ {
+  "word": "innovate",
+  "pos": "v.",
+  "zh": "创新",
+  "syns": [
+   "invent",
+   "create",
+   "reform"
+  ]
+ },
+ {
+  "word": "insist",
+  "pos": "v.",
+  "zh": "坚持",
+  "syns": [
+   "persist",
+   "demand",
+   "maintain"
+  ]
+ },
+ {
+  "word": "inspect",
+  "pos": "v.",
+  "zh": "检查",
+  "syns": [
+   "examine",
+   "check",
+   "scrutinize"
+  ]
+ },
+ {
+  "word": "inspire",
+  "pos": "v.",
+  "zh": "激励",
+  "syns": [
+   "motivate",
+   "encourage",
+   "influence"
+  ]
+ },
+ {
+  "word": "install",
+  "pos": "v.",
+  "zh": "安装",
+  "syns": [
+   "set up",
+   "fix",
+   "place"
+  ]
+ },
+ {
+  "word": "institute",
+  "pos": "v.",
+  "zh": "建立",
+  "syns": [
+   "establish",
+   "found",
+   "set up"
+  ]
+ },
+ {
+  "word": "instruct",
+  "pos": "v.",
+  "zh": "指导",
+  "syns": [
+   "teach",
+   "direct",
+   "order"
+  ]
+ },
+ {
+  "word": "insulate",
+  "pos": "v.",
+  "zh": "隔离",
+  "syns": [
+   "isolate",
+   "protect",
+   "separate"
+  ]
+ },
+ {
+  "word": "integrate",
+  "pos": "v.",
+  "zh": "整合",
+  "syns": [
+   "combine",
+   "merge",
+   "unify"
+  ]
+ },
+ {
+  "word": "intend",
+  "pos": "v.",
+  "zh": "打算",
+  "syns": [
+   "plan",
+   "mean",
+   "aim"
+  ]
+ },
+ {
+  "word": "interact",
+  "pos": "v.",
+  "zh": "互动",
+  "syns": [
+   "communicate",
+   "engage",
+   "respond"
+  ]
+ },
+ {
+  "word": "interpret",
+  "pos": "v.",
+  "zh": "解释",
+  "syns": [
+   "explain",
+   "translate",
+   "understand"
+  ]
+ },
+ {
+  "word": "intervene",
+  "pos": "v.",
+  "zh": "干预",
+  "syns": [
+   "interfere",
+   "step in",
+   "intercede"
+  ]
+ },
+ {
+  "word": "introduce",
+  "pos": "v.",
+  "zh": "介绍",
+  "syns": [
+   "bring in",
+   "present",
+   "initiate"
+  ]
+ },
+ {
+  "word": "invest",
+  "pos": "v.",
+  "zh": "投资",
+  "syns": [
+   "put money",
+   "spend",
+   "commit"
+  ]
+ },
+ {
+  "word": "investigate",
+  "pos": "v.",
+  "zh": "调查",
+  "syns": [
+   "examine",
+   "probe",
+   "look into"
+  ]
+ },
+ {
+  "word": "involve",
+  "pos": "v.",
+  "zh": "涉及",
+  "syns": [
+   "include",
+   "engage",
+   "entail"
+  ]
+ },
+ {
+  "word": "isolate",
+  "pos": "v.",
+  "zh": "隔离",
+  "syns": [
+   "separate",
+   "segregate",
+   "cut off"
+  ]
+ },
+ {
+  "word": "issue",
+  "pos": "v.",
+  "zh": "发布",
+  "syns": [
+   "publish",
+   "give out",
+   "matter"
+  ]
+ },
+ {
+  "word": "justify",
+  "pos": "v.",
+  "zh": "辩护",
+  "syns": [
+   "defend",
+   "excuse",
+   "warrant"
+  ]
+ },
+ {
+  "word": "launch",
+  "pos": "v.",
+  "zh": "发起",
+  "syns": [
+   "start",
+   "initiate",
+   "send off"
+  ]
+ },
+ {
+  "word": "lead",
+  "pos": "v.",
+  "zh": "领导",
+  "syns": [
+   "guide",
+   "cause",
+   "head"
+  ]
+ },
+ {
+  "word": "leak",
+  "pos": "v.",
+  "zh": "泄漏",
+  "syns": [
+   "escape",
+   "disclose",
+   "seep"
+  ]
+ },
+ {
+  "word": "learn",
+  "pos": "v.",
+  "zh": "学习",
+  "syns": [
+   "study",
+   "acquire",
+   "find out"
+  ]
+ },
+ {
+  "word": "lessen",
+  "pos": "v.",
+  "zh": "减少",
+  "syns": [
+   "reduce",
+   "decrease",
+   "diminish"
+  ]
+ },
+ {
+  "word": "liberate",
+  "pos": "v.",
+  "zh": "解放",
+  "syns": [
+   "free",
+   "release",
+   "emancipate"
+  ]
+ },
+ {
+  "word": "likely",
+  "pos": "adj.",
+  "zh": "可能的",
+  "syns": [
+   "probable",
+   "possible",
+   "apt"
+  ]
+ },
+ {
+  "word": "limit",
+  "pos": "v.",
+  "zh": "限制",
+  "syns": [
+   "restrict",
+   "confine",
+   "cap"
+  ]
+ },
+ {
+  "word": "link",
+  "pos": "v.",
+  "zh": "连接",
+  "syns": [
+   "connect",
+   "join",
+   "relate"
+  ]
+ },
+ {
+  "word": "locate",
+  "pos": "v.",
+  "zh": "定位",
+  "syns": [
+   "find",
+   "position",
+   "pinpoint"
+  ]
+ },
+ {
+  "word": "major",
+  "pos": "adj.",
+  "zh": "主要的",
+  "syns": [
+   "principal",
+   "main",
+   "important"
+  ]
+ },
+ {
+  "word": "manage",
+  "pos": "v.",
+  "zh": "管理",
+  "syns": [
+   "control",
+   "handle",
+   "run"
+  ]
+ },
+ {
+  "word": "mandate",
+  "pos": "v.",
+  "zh": "命令",
+  "syns": [
+   "order",
+   "command",
+   "require"
+  ]
+ },
+ {
+  "word": "manipulate",
+  "pos": "v.",
+  "zh": "操纵",
+  "syns": [
+   "control",
+   "handle",
+   "influence"
+  ]
+ },
+ {
+  "word": "manufacture",
+  "pos": "v.",
+  "zh": "制造",
+  "syns": [
+   "produce",
+   "make",
+   "fabricate"
+  ]
+ },
+ {
+  "word": "margin",
+  "pos": "n.",
+  "zh": "边缘",
+  "syns": [
+   "edge",
+   "border",
+   "difference"
+  ]
+ },
+ {
+  "word": "mark",
+  "pos": "v.",
+  "zh": "标记",
+  "syns": [
+   "label",
+   "grade",
+   "note"
+  ]
+ },
+ {
+  "word": "match",
+  "pos": "v.",
+  "zh": "匹配",
+  "syns": [
+   "equal",
+   "suit",
+   "compare"
+  ]
+ },
+ {
+  "word": "matter",
+  "pos": "v.",
+  "zh": "要紧",
+  "syns": [
+   "count",
+   "importance",
+   "affair"
+  ]
+ },
+ {
+  "word": "mature",
+  "pos": "adj.",
+  "zh": "成熟的",
+  "syns": [
+   "adult",
+   "grown",
+   "ripe"
+  ]
+ },
+ {
+  "word": "maximize",
+  "pos": "v.",
+  "zh": "最大化",
+  "syns": [
+   "increase",
+   "optimize",
+   "enhance"
+  ]
+ },
+ {
+  "word": "mean",
+  "pos": "v.",
+  "zh": "意味着",
+  "syns": [
+   "intend",
+   "signify",
+   "average"
+  ]
+ },
+ {
+  "word": "measure",
+  "pos": "v.",
+  "zh": "衡量",
+  "syns": [
+   "assess",
+   "gauge",
+   "quantify"
+  ]
+ },
+ {
+  "word": "mediate",
+  "pos": "v.",
+  "zh": "调解",
+  "syns": [
+   "intervene",
+   "arbitrate",
+   "reconcile"
+  ]
+ },
+ {
+  "word": "meet",
+  "pos": "v.",
+  "zh": "满足",
+  "syns": [
+   "encounter",
+   "satisfy",
+   "gather"
+  ]
+ },
+ {
+  "word": "mend",
+  "pos": "v.",
+  "zh": "修补",
+  "syns": [
+   "repair",
+   "fix",
+   "patch"
+  ]
+ },
+ {
+  "word": "mention",
+  "pos": "v.",
+  "zh": "提到",
+  "syns": [
+   "refer",
+   "state",
+   "cite"
+  ]
+ },
+ {
+  "word": "merit",
+  "pos": "n.",
+  "zh": "优点",
+  "syns": [
+   "worth",
+   "advantage",
+   "virtue"
+  ]
+ },
+ {
+  "word": "minimize",
+  "pos": "v.",
+  "zh": "最小化",
+  "syns": [
+   "reduce",
+   "lessen",
+   "decrease"
+  ]
+ },
+ {
+  "word": "minor",
+  "pos": "adj.",
+  "zh": "次要的",
+  "syns": [
+   "small",
+   "lesser",
+   "unimportant"
+  ]
+ },
+ {
+  "word": "miss",
+  "pos": "v.",
+  "zh": "错过",
+  "syns": [
+   "fail",
+   "lose",
+   "long for"
+  ]
+ },
+ {
+  "word": "mission",
+  "pos": "n.",
+  "zh": "任务",
+  "syns": [
+   "task",
+   "goal",
+   "assignment"
+  ]
+ },
+ {
+  "word": "mistake",
+  "pos": "n.",
+  "zh": "错误",
+  "syns": [
+   "error",
+   "slip",
+   "fault"
+  ]
+ },
+ {
+  "word": "mix",
+  "pos": "v.",
+  "zh": "混合",
+  "syns": [
+   "blend",
+   "combine",
+   "mingle"
+  ]
+ },
+ {
+  "word": "modify",
+  "pos": "v.",
+  "zh": "修改",
+  "syns": [
+   "change",
+   "adapt",
+   "alter"
+  ]
+ },
+ {
+  "word": "monitor",
+  "pos": "v.",
+  "zh": "监控",
+  "syns": [
+   "watch",
+   "check",
+   "observe"
+  ]
+ },
+ {
+  "word": "motivate",
+  "pos": "v.",
+  "zh": "激励",
+  "syns": [
+   "inspire",
+   "encourage",
+   "drive"
+  ]
+ },
+ {
+  "word": "mount",
+  "pos": "v.",
+  "zh": "上升",
+  "syns": [
+   "rise",
+   "increase",
+   "climb"
+  ]
+ },
+ {
+  "word": "mourn",
+  "pos": "v.",
+  "zh": "哀悼",
+  "syns": [
+   "grieve",
+   "lament",
+   "sorrow"
+  ]
+ },
+ {
+  "word": "move",
+  "pos": "v.",
+  "zh": "移动",
+  "syns": [
+   "shift",
+   "act",
+   "progress"
+  ]
+ },
+ {
+  "word": "multiple",
+  "pos": "adj.",
+  "zh": "多个的",
+  "syns": [
+   "many",
+   "several",
+   "numerous"
+  ]
+ },
+ {
+  "word": "multiply",
+  "pos": "v.",
+  "zh": "增加",
+  "syns": [
+   "increase",
+   "breed",
+   "compute"
+  ]
+ },
+ {
+  "word": "navigate",
+  "pos": "v.",
+  "zh": "导航",
+  "syns": [
+   "steer",
+   "guide",
+   "sail"
+  ]
+ },
+ {
+  "word": "need",
+  "pos": "v.",
+  "zh": "需要",
+  "syns": [
+   "require",
+   "want",
+   "lack"
+  ]
+ },
+ {
+  "word": "neglect",
+  "pos": "v.",
+  "zh": "忽视",
+  "syns": [
+   "ignore",
+   "overlook",
+   "omit"
+  ]
+ },
+ {
+  "word": "negotiate",
+  "pos": "v.",
+  "zh": "谈判",
+  "syns": [
+   "bargain",
+   "discuss",
+   "settle"
+  ]
+ },
+ {
+  "word": "nominate",
+  "pos": "v.",
+  "zh": "提名",
+  "syns": [
+   "name",
+   "appoint",
+   "propose"
+  ]
+ },
+ {
+  "word": "normal",
+  "pos": "adj.",
+  "zh": "正常的",
+  "syns": [
+   "usual",
+   "typical",
+   "standard"
+  ]
+ },
+ {
+  "word": "note",
+  "pos": "v.",
+  "zh": "注意",
+  "syns": [
+   "notice",
+   "record",
+   "mention"
+  ]
+ },
+ {
+  "word": "notify",
+  "pos": "v.",
+  "zh": "通知",
+  "syns": [
+   "inform",
+   "tell",
+   "announce"
+  ]
+ },
+ {
+  "word": "notion",
+  "pos": "n.",
+  "zh": "概念",
+  "syns": [
+   "idea",
+   "concept",
+   "belief"
+  ]
+ },
+ {
+  "word": "novel",
+  "pos": "adj.",
+  "zh": "新颖的",
+  "syns": [
+   "new",
+   "original",
+   "fresh"
+  ]
+ },
+ {
+  "word": "nurture",
+  "pos": "v.",
+  "zh": "培育",
+  "syns": [
+   "cultivate",
+   "foster",
+   "nourish"
+  ]
+ },
+ {
+  "word": "obey",
+  "pos": "v.",
+  "zh": "服从",
+  "syns": [
+   "comply",
+   "follow",
+   "submit"
+  ]
+ },
+ {
+  "word": "object",
+  "pos": "v.",
+  "zh": "反对",
+  "syns": [
+   "oppose",
+   "protest",
+   "thing"
+  ]
+ },
+ {
+  "word": "oblige",
+  "pos": "v.",
+  "zh": "迫使",
+  "syns": [
+   "compel",
+   "force",
+   "require"
+  ]
+ },
+ {
+  "word": "observe",
+  "pos": "v.",
+  "zh": "观察",
+  "syns": [
+   "notice",
+   "watch",
+   "comment"
+  ]
+ },
+ {
+  "word": "obvious",
+  "pos": "adj.",
+  "zh": "明显的",
+  "syns": [
+   "clear",
+   "evident",
+   "apparent"
+  ]
+ },
+ {
+  "word": "occasion",
+  "pos": "n.",
+  "zh": "场合",
+  "syns": [
+   "event",
+   "time",
+   "chance"
+  ]
+ },
+ {
+  "word": "occur",
+  "pos": "v.",
+  "zh": "发生",
+  "syns": [
+   "happen",
+   "take place",
+   "arise"
+  ]
+ },
+ {
+  "word": "offer",
+  "pos": "v.",
+  "zh": "提供",
+  "syns": [
+   "provide",
+   "give",
+   "propose"
+  ]
+ },
+ {
+  "word": "omit",
+  "pos": "v.",
+  "zh": "省略",
+  "syns": [
+   "leave out",
+   "skip",
+   "exclude"
+  ]
+ },
+ {
+  "word": "oppose",
+  "pos": "v.",
+  "zh": "反对",
+  "syns": [
+   "resist",
+   "object",
+   "counter"
+  ]
+ },
+ {
+  "word": "option",
+  "pos": "n.",
+  "zh": "选择",
+  "syns": [
+   "choice",
+   "alternative",
+   "selection"
+  ]
+ },
+ {
+  "word": "order",
+  "pos": "v.",
+  "zh": "命令",
+  "syns": [
+   "command",
+   "arrange",
+   "sequence"
+  ]
+ },
+ {
+  "word": "originate",
+  "pos": "v.",
+  "zh": "起源",
+  "syns": [
+   "begin",
+   "stem",
+   "arise"
+  ]
+ },
+ {
+  "word": "outcome",
+  "pos": "n.",
+  "zh": "结果",
+  "syns": [
+   "result",
+   "consequence",
+   "effect"
+  ]
+ },
+ {
+  "word": "outlook",
+  "pos": "n.",
+  "zh": "前景",
+  "syns": [
+   "view",
+   "perspective",
+   "prospect"
+  ]
+ },
+ {
+  "word": "output",
+  "pos": "n.",
+  "zh": "产出",
+  "syns": [
+   "production",
+   "yield",
+   "result"
+  ]
+ },
+ {
+  "word": "overcome",
+  "pos": "v.",
+  "zh": "克服",
+  "syns": [
+   "conquer",
+   "defeat",
+   "surmount"
+  ]
+ },
+ {
+  "word": "overlook",
+  "pos": "v.",
+  "zh": "忽视",
+  "syns": [
+   "ignore",
+   "miss",
+   "disregard"
+  ]
+ },
+ {
+  "word": "overtake",
+  "pos": "v.",
+  "zh": "超越",
+  "syns": [
+   "catch up",
+   "surpass",
+   "pass"
+  ]
+ },
+ {
+  "word": "overwhelm",
+  "pos": "v.",
+  "zh": "压倒",
+  "syns": [
+   "overpower",
+   "crush",
+   "inundate"
+  ]
+ },
+ {
+  "word": "participate",
+  "pos": "v.",
+  "zh": "参与",
+  "syns": [
+   "take part",
+   "join",
+   "engage"
+  ]
+ },
+ {
+  "word": "particular",
+  "pos": "adj.",
+  "zh": "特定的",
+  "syns": [
+   "specific",
+   "individual",
+   "special"
+  ]
+ },
+ {
+  "word": "perceive",
+  "pos": "v.",
+  "zh": "察觉",
+  "syns": [
+   "notice",
+   "sense",
+   "understand"
+  ]
+ },
+ {
+  "word": "perform",
+  "pos": "v.",
+  "zh": "表现",
+  "syns": [
+   "do",
+   "carry out",
+   "act"
+  ]
+ },
+ {
+  "word": "permit",
+  "pos": "v.",
+  "zh": "允许",
+  "syns": [
+   "allow",
+   "let",
+   "enable"
+  ]
+ },
+ {
+  "word": "persist",
+  "pos": "v.",
+  "zh": "坚持",
+  "syns": [
+   "continue",
+   "insist",
+   "persevere"
+  ]
+ },
+ {
+  "word": "perspective",
+  "pos": "n.",
+  "zh": "视角",
+  "syns": [
+   "view",
+   "outlook",
+   "angle"
+  ]
+ },
+ {
+  "word": "persuade",
+  "pos": "v.",
+  "zh": "说服",
+  "syns": [
+   "convince",
+   "urge",
+   "talk into"
+  ]
+ },
+ {
+  "word": "phase",
+  "pos": "n.",
+  "zh": "阶段",
+  "syns": [
+   "stage",
+   "period",
+   "step"
+  ]
+ },
+ {
+  "word": "phenomenon",
+  "pos": "n.",
+  "zh": "现象",
+  "syns": [
+   "event",
+   "occurrence",
+   "fact"
+  ]
+ },
+ {
+  "word": "philosophy",
+  "pos": "n.",
+  "zh": "哲学",
+  "syns": [
+   "thought",
+   "belief",
+   "wisdom"
+  ]
+ },
+ {
+  "word": "physical",
+  "pos": "adj.",
+  "zh": "身体的",
+  "syns": [
+   "bodily",
+   "material",
+   "concrete"
+  ]
+ },
+ {
+  "word": "plan",
+  "pos": "v.",
+  "zh": "计划",
+  "syns": [
+   "scheme",
+   "design",
+   "intend"
+  ]
+ },
+ {
+  "word": "popular",
+  "pos": "adj.",
+  "zh": "流行的",
+  "syns": [
+   "well-liked",
+   "common",
+   "fashionable"
+  ]
+ },
+ {
+  "word": "portion",
+  "pos": "n.",
+  "zh": "部分",
+  "syns": [
+   "part",
+   "share",
+   "section"
+  ]
+ },
+ {
+  "word": "position",
+  "pos": "n.",
+  "zh": "位置",
+  "syns": [
+   "place",
+   "rank",
+   "stance"
+  ]
+ },
+ {
+  "word": "possess",
+  "pos": "v.",
+  "zh": "拥有",
+  "syns": [
+   "own",
+   "have",
+   "hold"
+  ]
+ },
+ {
+  "word": "possibility",
+  "pos": "n.",
+  "zh": "可能性",
+  "syns": [
+   "chance",
+   "potential",
+   "likelihood"
+  ]
+ },
+ {
+  "word": "potential",
+  "pos": "adj.",
+  "zh": "潜在的",
+  "syns": [
+   "possible",
+   "latent",
+   "promise"
+  ]
+ },
+ {
+  "word": "poverty",
+  "pos": "n.",
+  "zh": "贫困",
+  "syns": [
+   "destitution",
+   "need",
+   "deprivation"
+  ]
+ },
+ {
+  "word": "practice",
+  "pos": "n.",
+  "zh": "练习",
+  "syns": [
+   "exercise",
+   "train",
+   "custom"
+  ]
+ },
+ {
+  "word": "praise",
+  "pos": "v.",
+  "zh": "赞扬",
+  "syns": [
+   "compliment",
+   "commend",
+   "acclaim"
+  ]
+ },
+ {
+  "word": "precede",
+  "pos": "v.",
+  "zh": "先于",
+  "syns": [
+   "come before",
+   "lead",
+   "go ahead"
+  ]
+ },
+ {
+  "word": "precious",
+  "pos": "adj.",
+  "zh": "珍贵的",
+  "syns": [
+   "valuable",
+   "rare",
+   "dear"
+  ]
+ },
+ {
+  "word": "precise",
+  "pos": "adj.",
+  "zh": "精确的",
+  "syns": [
+   "accurate",
+   "exact",
+   "specific"
+  ]
+ },
+ {
+  "word": "predict",
+  "pos": "v.",
+  "zh": "预测",
+  "syns": [
+   "forecast",
+   "foresee",
+   "prophesy"
+  ]
+ },
+ {
+  "word": "prefer",
+  "pos": "v.",
+  "zh": "更喜欢",
+  "syns": [
+   "like better",
+   "choose",
+   "favor"
+  ]
+ },
+ {
+  "word": "prejudice",
+  "pos": "n.",
+  "zh": "偏见",
+  "syns": [
+   "bias",
+   "partiality",
+   "discrimination"
+  ]
+ },
+ {
+  "word": "preliminary",
+  "pos": "adj.",
+  "zh": "初步的",
+  "syns": [
+   "initial",
+   "preparatory",
+   "early"
+  ]
+ },
+ {
+  "word": "premium",
+  "pos": "n.",
+  "zh": "奖金",
+  "syns": [
+   "bonus",
+   "reward",
+   "quality"
+  ]
+ },
+ {
+  "word": "prepare",
+  "pos": "v.",
+  "zh": "准备",
+  "syns": [
+   "get ready",
+   "arrange",
+   "make"
+  ]
+ },
+ {
+  "word": "present",
+  "pos": "v.",
+  "zh": "呈现",
+  "syns": [
+   "give",
+   "show",
+   "current"
+  ]
+ },
+ {
+  "word": "preserve",
+  "pos": "v.",
+  "zh": "保护",
+  "syns": [
+   "protect",
+   "save",
+   "maintain"
+  ]
+ },
+ {
+  "word": "pressure",
+  "pos": "n.",
+  "zh": "压力",
+  "syns": [
+   "stress",
+   "force",
+   "burden"
+  ]
+ },
+ {
+  "word": "presume",
+  "pos": "v.",
+  "zh": "假定",
+  "syns": [
+   "assume",
+   "suppose",
+   "believe"
+  ]
+ },
+ {
+  "word": "prevail",
+  "pos": "v.",
+  "zh": "盛行",
+  "syns": [
+   "win",
+   "dominate",
+   "succeed"
+  ]
+ },
+ {
+  "word": "prevent",
+  "pos": "v.",
+  "zh": "防止",
+  "syns": [
+   "stop",
+   "hinder",
+   "avert"
+  ]
+ },
+ {
+  "word": "previous",
+  "pos": "adj.",
+  "zh": "先前的",
+  "syns": [
+   "prior",
+   "former",
+   "earlier"
+  ]
+ },
+ {
+  "word": "prime",
+  "pos": "adj.",
+  "zh": "主要的",
+  "syns": [
+   "main",
+   "primary",
+   "best"
+  ]
+ },
+ {
+  "word": "principal",
+  "pos": "adj.",
+  "zh": "主要的",
+  "syns": [
+   "main",
+   "chief",
+   "head"
+  ]
+ },
+ {
+  "word": "principle",
+  "pos": "n.",
+  "zh": "原则",
+  "syns": [
+   "rule",
+   "doctrine",
+   "standard"
+  ]
+ },
+ {
+  "word": "priority",
+  "pos": "n.",
+  "zh": "优先",
+  "syns": [
+   "precedence",
+   "importance",
+   "rank"
+  ]
+ },
+ {
+  "word": "procedure",
+  "pos": "n.",
+  "zh": "程序",
+  "syns": [
+   "process",
+   "method",
+   "step"
+  ]
+ },
+ {
+  "word": "proceed",
+  "pos": "v.",
+  "zh": "继续",
+  "syns": [
+   "continue",
+   "go ahead",
+   "advance"
+  ]
+ },
+ {
+  "word": "process",
+  "pos": "n.",
+  "zh": "过程",
+  "syns": [
+   "procedure",
+   "method",
+   "transform"
+  ]
+ },
+ {
+  "word": "proclaim",
+  "pos": "v.",
+  "zh": "宣告",
+  "syns": [
+   "declare",
+   "announce",
+   "pronounce"
+  ]
+ },
+ {
+  "word": "produce",
+  "pos": "v.",
+  "zh": "生产",
+  "syns": [
+   "make",
+   "create",
+   "yield"
+  ]
+ },
+ {
+  "word": "profession",
+  "pos": "n.",
+  "zh": "职业",
+  "syns": [
+   "occupation",
+   "career",
+   "job"
+  ]
+ },
+ {
+  "word": "profile",
+  "pos": "n.",
+  "zh": "简介",
+  "syns": [
+   "outline",
+   "description",
+   "side view"
+  ]
+ },
+ {
+  "word": "profit",
+  "pos": "n.",
+  "zh": "利润",
+  "syns": [
+   "gain",
+   "benefit",
+   "earnings"
+  ]
+ },
+ {
+  "word": "prohibit",
+  "pos": "v.",
+  "zh": "禁止",
+  "syns": [
+   "forbid",
+   "ban",
+   "disallow"
+  ]
+ },
+ {
+  "word": "project",
+  "pos": "n.",
+  "zh": "项目",
+  "syns": [
+   "plan",
+   "task",
+   "protrude"
+  ]
+ },
+ {
+  "word": "prominent",
+  "pos": "adj.",
+  "zh": "突出的",
+  "syns": [
+   "famous",
+   "notable",
+   "important"
+  ]
+ },
+ {
+  "word": "promise",
+  "pos": "v.",
+  "zh": "承诺",
+  "syns": [
+   "pledge",
+   "vow",
+   "guarantee"
+  ]
+ },
+ {
+  "word": "promote",
+  "pos": "v.",
+  "zh": "促进",
+  "syns": [
+   "advance",
+   "encourage",
+   "publicize"
+  ]
+ },
+ {
+  "word": "prompt",
+  "pos": "v.",
+  "zh": "促使",
+  "syns": [
+   "encourage",
+   "remind",
+   "quick"
+  ]
+ },
+ {
+  "word": "proof",
+  "pos": "n.",
+  "zh": "证据",
+  "syns": [
+   "evidence",
+   "demonstration",
+   "test"
+  ]
+ },
+ {
+  "word": "proper",
+  "pos": "adj.",
+  "zh": "适当的",
+  "syns": [
+   "appropriate",
+   "correct",
+   "suitable"
+  ]
+ },
+ {
+  "word": "propose",
+  "pos": "v.",
+  "zh": "提议",
+  "syns": [
+   "suggest",
+   "put forward",
+   "intend"
+  ]
+ },
+ {
+  "word": "prospect",
+  "pos": "n.",
+  "zh": "前景",
+  "syns": [
+   "outlook",
+   "possibility",
+   "view"
+  ]
+ },
+ {
+  "word": "protect",
+  "pos": "v.",
+  "zh": "保护",
+  "syns": [
+   "defend",
+   "shield",
+   "safeguard"
+  ]
+ },
+ {
+  "word": "protest",
+  "pos": "v.",
+  "zh": "抗议",
+  "syns": [
+   "object",
+   "complain",
+   "demonstrate"
+  ]
+ },
+ {
+  "word": "prove",
+  "pos": "v.",
+  "zh": "证明",
+  "syns": [
+   "demonstrate",
+   "show",
+   "confirm"
+  ]
+ },
+ {
+  "word": "provide",
+  "pos": "v.",
+  "zh": "提供",
+  "syns": [
+   "give",
+   "supply",
+   "furnish"
+  ]
+ },
+ {
+  "word": "provoke",
+  "pos": "v.",
+  "zh": "激怒",
+  "syns": [
+   "anger",
+   "arouse",
+   "incite"
+  ]
+ },
+ {
+  "word": "prudent",
+  "pos": "adj.",
+  "zh": "谨慎的",
+  "syns": [
+   "careful",
+   "wise",
+   "sensible"
+  ]
+ },
+ {
+  "word": "publish",
+  "pos": "v.",
+  "zh": "出版",
+  "syns": [
+   "issue",
+   "release",
+   "print"
+  ]
+ },
+ {
+  "word": "purchase",
+  "pos": "v.",
+  "zh": "购买",
+  "syns": [
+   "buy",
+   "acquire",
+   "obtain"
+  ]
+ },
+ {
+  "word": "pursue",
+  "pos": "v.",
+  "zh": "追求",
+  "syns": [
+   "follow",
+   "seek",
+   "chase"
+  ]
+ },
+ {
+  "word": "qualify",
+  "pos": "v.",
+  "zh": "使合格",
+  "syns": [
+   "meet requirements",
+   "train",
+   "modify"
+  ]
+ },
+ {
+  "word": "quality",
+  "pos": "n.",
+  "zh": "质量",
+  "syns": [
+   "standard",
+   "characteristic",
+   "excellence"
+  ]
+ },
+ {
+  "word": "quantity",
+  "pos": "n.",
+  "zh": "数量",
+  "syns": [
+   "amount",
+   "number",
+   "volume"
+  ]
+ },
+ {
+  "word": "quarrel",
+  "pos": "v.",
+  "zh": "争吵",
+  "syns": [
+   "argue",
+   "dispute",
+   "fight"
+  ]
+ },
+ {
+  "word": "question",
+  "pos": "v.",
+  "zh": "质疑",
+  "syns": [
+   "ask",
+   "doubt",
+   "issue"
+  ]
+ },
+ {
+  "word": "quicken",
+  "pos": "v.",
+  "zh": "加快",
+  "syns": [
+   "hasten",
+   "accelerate",
+   "speed up"
+  ]
+ },
+ {
+  "word": "quit",
+  "pos": "v.",
+  "zh": "放弃",
+  "syns": [
+   "leave",
+   "stop",
+   "resign"
+  ]
+ },
+ {
+  "word": "quote",
+  "pos": "v.",
+  "zh": "引用",
+  "syns": [
+   "cite",
+   "repeat",
+   "reference"
+  ]
+ },
+ {
+  "word": "raise",
+  "pos": "v.",
+  "zh": "提高",
+  "syns": [
+   "lift",
+   "increase",
+   "bring up"
+  ]
+ },
+ {
+  "word": "random",
+  "pos": "adj.",
+  "zh": "随机的",
+  "syns": [
+   "arbitrary",
+   "chance",
+   "haphazard"
+  ]
+ },
+ {
+  "word": "range",
+  "pos": "n.",
+  "zh": "范围",
+  "syns": [
+   "scope",
+   "vary",
+   "series"
+  ]
+ },
+ {
+  "word": "rank",
+  "pos": "n.",
+  "zh": "排名",
+  "syns": [
+   "position",
+   "grade",
+   "classify"
+  ]
+ },
+ {
+  "word": "rate",
+  "pos": "n.",
+  "zh": "比率",
+  "syns": [
+   "speed",
+   "price",
+   "assess"
+  ]
+ },
+ {
+  "word": "ratio",
+  "pos": "n.",
+  "zh": "比例",
+  "syns": [
+   "proportion",
+   "rate",
+   "relation"
+  ]
+ },
+ {
+  "word": "reach",
+  "pos": "v.",
+  "zh": "到达",
+  "syns": [
+   "arrive",
+   "attain",
+   "extend"
+  ]
+ },
+ {
+  "word": "react",
+  "pos": "v.",
+  "zh": "反应",
+  "syns": [
+   "respond",
+   "act",
+   "behave"
+  ]
+ },
+ {
+  "word": "realize",
+  "pos": "v.",
+  "zh": "意识到",
+  "syns": [
+   "understand",
+   "achieve",
+   "become aware"
+  ]
+ },
+ {
+  "word": "reason",
+  "pos": "n.",
+  "zh": "原因",
+  "syns": [
+   "cause",
+   "think",
+   "logic"
+  ]
+ },
+ {
+  "word": "recall",
+  "pos": "v.",
+  "zh": "回忆",
+  "syns": [
+   "remember",
+   "call back",
+   "recollect"
+  ]
+ },
+ {
+  "word": "receive",
+  "pos": "v.",
+  "zh": "收到",
+  "syns": [
+   "get",
+   "accept",
+   "admit"
+  ]
+ },
+ {
+  "word": "recent",
+  "pos": "adj.",
+  "zh": "最近的",
+  "syns": [
+   "new",
+   "late",
+   "fresh"
+  ]
+ },
+ {
+  "word": "recognize",
+  "pos": "v.",
+  "zh": "认出",
+  "syns": [
+   "identify",
+   "acknowledge",
+   "admit"
+  ]
+ },
+ {
+  "word": "recommend",
+  "pos": "v.",
+  "zh": "推荐",
+  "syns": [
+   "suggest",
+   "advise",
+   "propose"
+  ]
+ },
+ {
+  "word": "recover",
+  "pos": "v.",
+  "zh": "恢复",
+  "syns": [
+   "heal",
+   "regain",
+   "retrieve"
+  ]
+ },
+ {
+  "word": "reduce",
+  "pos": "v.",
+  "zh": "减少",
+  "syns": [
+   "decrease",
+   "lessen",
+   "cut"
+  ]
+ },
+ {
+  "word": "refer",
+  "pos": "v.",
+  "zh": "提及",
+  "syns": [
+   "mention",
+   "direct",
+   "consult"
+  ]
+ },
+ {
+  "word": "reflect",
+  "pos": "v.",
+  "zh": "反映",
+  "syns": [
+   "think",
+   "mirror",
+   "show"
+  ]
+ },
+ {
+  "word": "reform",
+  "pos": "v.",
+  "zh": "改革",
+  "syns": [
+   "improve",
+   "change",
+   "revolutionize"
+  ]
+ },
+ {
+  "word": "refuse",
+  "pos": "v.",
+  "zh": "拒绝",
+  "syns": [
+   "reject",
+   "decline",
+   "deny"
+  ]
+ },
+ {
+  "word": "regard",
+  "pos": "v.",
+  "zh": "认为",
+  "syns": [
+   "consider",
+   "view",
+   "respect"
+  ]
+ },
+ {
+  "word": "region",
+  "pos": "n.",
+  "zh": "地区",
+  "syns": [
+   "area",
+   "zone",
+   "territory"
+  ]
+ },
+ {
+  "word": "register",
+  "pos": "v.",
+  "zh": "登记",
+  "syns": [
+   "record",
+   "enroll",
+   "sign up"
+  ]
+ },
+ {
+  "word": "regret",
+  "pos": "v.",
+  "zh": "后悔",
+  "syns": [
+   "feel sorry",
+   "lament",
+   "remorse"
+  ]
+ },
+ {
+  "word": "regular",
+  "pos": "adj.",
+  "zh": "规律的",
+  "syns": [
+   "normal",
+   "periodic",
+   "consistent"
+  ]
+ },
+ {
+  "word": "regulate",
+  "pos": "v.",
+  "zh": "调节",
+  "syns": [
+   "control",
+   "adjust",
+   "manage"
+  ]
+ },
+ {
+  "word": "reinforce",
+  "pos": "v.",
+  "zh": "加强",
+  "syns": [
+   "strengthen",
+   "support",
+   "fortify"
+  ]
+ },
+ {
+  "word": "reject",
+  "pos": "v.",
+  "zh": "拒绝",
+  "syns": [
+   "refuse",
+   "deny",
+   "discard"
+  ]
+ },
+ {
+  "word": "relate",
+  "pos": "v.",
+  "zh": "关联",
+  "syns": [
+   "connect",
+   "link",
+   "tell"
+  ]
+ },
+ {
+  "word": "relax",
+  "pos": "v.",
+  "zh": "放松",
+  "syns": [
+   "loosen",
+   "calm",
+   "unwind"
+  ]
+ },
+ {
+  "word": "release",
+  "pos": "v.",
+  "zh": "释放",
+  "syns": [
+   "free",
+   "let go",
+   "publish"
+  ]
+ },
+ {
+  "word": "reliable",
+  "pos": "adj.",
+  "zh": "可靠的",
+  "syns": [
+   "dependable",
+   "trustworthy",
+   "solid"
+  ]
+ },
+ {
+  "word": "relief",
+  "pos": "n.",
+  "zh": "缓解",
+  "syns": [
+   "comfort",
+   "ease",
+   "assistance"
+  ]
+ },
+ {
+  "word": "relieve",
+  "pos": "v.",
+  "zh": "缓解",
+  "syns": [
+   "ease",
+   "alleviate",
+   "comfort"
+  ]
+ },
+ {
+  "word": "religious",
+  "pos": "adj.",
+  "zh": "宗教的",
+  "syns": [
+   "spiritual",
+   "devout",
+   "sacred"
+  ]
+ },
+ {
+  "word": "reluctant",
+  "pos": "adj.",
+  "zh": "勉强的",
+  "syns": [
+   "unwilling",
+   "hesitant",
+   "averse"
+  ]
+ },
+ {
+  "word": "remain",
+  "pos": "v.",
+  "zh": "保持",
+  "syns": [
+   "stay",
+   "continue",
+   "persist"
+  ]
+ },
+ {
+  "word": "remember",
+  "pos": "v.",
+  "zh": "记得",
+  "syns": [
+   "recall",
+   "memorize",
+   "retain"
+  ]
+ },
+ {
+  "word": "remind",
+  "pos": "v.",
+  "zh": "提醒",
+  "syns": [
+   "notify",
+   "hint",
+   "call to mind"
+  ]
+ },
+ {
+  "word": "remove",
+  "pos": "v.",
+  "zh": "移除",
+  "syns": [
+   "take away",
+   "eliminate",
+   "get rid of"
+  ]
+ },
+ {
+  "word": "renew",
+  "pos": "v.",
+  "zh": "更新",
+  "syns": [
+   "restart",
+   "refresh",
+   "prolong"
+  ]
+ },
+ {
+  "word": "renown",
+  "pos": "n.",
+  "zh": "名望",
+  "syns": [
+   "fame",
+   "reputation",
+   "celebrity"
+  ]
+ },
+ {
+  "word": "repair",
+  "pos": "v.",
+  "zh": "修理",
+  "syns": [
+   "fix",
+   "mend",
+   "restore"
+  ]
+ },
+ {
+  "word": "repeat",
+  "pos": "v.",
+  "zh": "重复",
+  "syns": [
+   "do again",
+   "duplicate",
+   "recur"
+  ]
+ },
+ {
+  "word": "replace",
+  "pos": "v.",
+  "zh": "取代",
+  "syns": [
+   "substitute",
+   "exchange",
+   "take over"
+  ]
+ },
+ {
+  "word": "reply",
+  "pos": "v.",
+  "zh": "回答",
+  "syns": [
+   "answer",
+   "respond",
+   "retort"
+  ]
+ },
+ {
+  "word": "report",
+  "pos": "v.",
+  "zh": "报告",
+  "syns": [
+   "tell",
+   "announce",
+   "account"
+  ]
+ },
+ {
+  "word": "represent",
+  "pos": "v.",
+  "zh": "代表",
+  "syns": [
+   "stand for",
+   "depict",
+   "symbolize"
+  ]
+ },
+ {
+  "word": "reproduce",
+  "pos": "v.",
+  "zh": "复制",
+  "syns": [
+   "copy",
+   "breed",
+   "replicate"
+  ]
+ },
+ {
+  "word": "request",
+  "pos": "v.",
+  "zh": "请求",
+  "syns": [
+   "ask",
+   "demand",
+   "appeal"
+  ]
+ },
+ {
+  "word": "require",
+  "pos": "v.",
+  "zh": "需要",
+  "syns": [
+   "need",
+   "demand",
+   "must have"
+  ]
+ },
+ {
+  "word": "rescue",
+  "pos": "v.",
+  "zh": "营救",
+  "syns": [
+   "save",
+   "deliver",
+   "liberate"
+  ]
+ },
+ {
+  "word": "research",
+  "pos": "v.",
+  "zh": "研究",
+  "syns": [
+   "study",
+   "investigate",
+   "analyze"
+  ]
+ },
+ {
+  "word": "resemble",
+  "pos": "v.",
+  "zh": "相似",
+  "syns": [
+   "look like",
+   "similar",
+   "compare"
+  ]
+ },
+ {
+  "word": "reserve",
+  "pos": "v.",
+  "zh": "预订",
+  "syns": [
+   "keep",
+   "save",
+   "booking"
+  ]
+ },
+ {
+  "word": "reside",
+  "pos": "v.",
+  "zh": "居住",
+  "syns": [
+   "live",
+   "dwell",
+   "inhabit"
+  ]
+ },
+ {
+  "word": "resign",
+  "pos": "v.",
+  "zh": "辞职",
+  "syns": [
+   "quit",
+   "step down",
+   "give up"
+  ]
+ },
+ {
+  "word": "resist",
+  "pos": "v.",
+  "zh": "抵抗",
+  "syns": [
+   "oppose",
+   "withstand",
+   "fight"
+  ]
+ },
+ {
+  "word": "resolve",
+  "pos": "v.",
+  "zh": "解决",
+  "syns": [
+   "solve",
+   "decide",
+   "determine"
+  ]
+ },
+ {
+  "word": "resort",
+  "pos": "v.",
+  "zh": "求助于",
+  "syns": [
+   "turn to",
+   "use",
+   "fall back on"
+  ]
+ },
+ {
+  "word": "resource",
+  "pos": "n.",
+  "zh": "资源",
+  "syns": [
+   "asset",
+   "wealth",
+   "supply"
+  ]
+ },
+ {
+  "word": "respect",
+  "pos": "v.",
+  "zh": "尊重",
+  "syns": [
+   "admire",
+   "honor",
+   "regard"
+  ]
+ },
+ {
+  "word": "respond",
+  "pos": "v.",
+  "zh": "回应",
+  "syns": [
+   "reply",
+   "react",
+   "answer"
+  ]
+ },
+ {
+  "word": "restore",
+  "pos": "v.",
+  "zh": "恢复",
+  "syns": [
+   "return",
+   "repair",
+   "revive"
+  ]
+ },
+ {
+  "word": "restrain",
+  "pos": "v.",
+  "zh": "抑制",
+  "syns": [
+   "hold back",
+   "control",
+   "limit"
+  ]
+ },
+ {
+  "word": "restrict",
+  "pos": "v.",
+  "zh": "限制",
+  "syns": [
+   "limit",
+   "confine",
+   "constrain"
+  ]
+ },
+ {
+  "word": "retain",
+  "pos": "v.",
+  "zh": "保留",
+  "syns": [
+   "keep",
+   "hold",
+   "preserve"
+  ]
+ },
+ {
+  "word": "retreat",
+  "pos": "v.",
+  "zh": "撤退",
+  "syns": [
+   "withdraw",
+   "back off",
+   "retire"
+  ]
+ },
+ {
+  "word": "retrieve",
+  "pos": "v.",
+  "zh": "取回",
+  "syns": [
+   "recover",
+   "get back",
+   "fetch"
+  ]
+ },
+ {
+  "word": "return",
+  "pos": "v.",
+  "zh": "返回",
+  "syns": [
+   "go back",
+   "give back",
+   "yield"
+  ]
+ },
+ {
+  "word": "reveal",
+  "pos": "v.",
+  "zh": "揭示",
+  "syns": [
+   "show",
+   "disclose",
+   "uncover"
+  ]
+ },
+ {
+  "word": "reverse",
+  "pos": "v.",
+  "zh": "颠倒",
+  "syns": [
+   "turn around",
+   "opposite",
+   "invert"
+  ]
+ },
+ {
+  "word": "review",
+  "pos": "v.",
+  "zh": "审查",
+  "syns": [
+   "examine",
+   "check",
+   "study"
+  ]
+ },
+ {
+  "word": "revise",
+  "pos": "v.",
+  "zh": "修改",
+  "syns": [
+   "edit",
+   "amend",
+   "review"
+  ]
+ },
+ {
+  "word": "revive",
+  "pos": "v.",
+  "zh": "复兴",
+  "syns": [
+   "restore",
+   "refresh",
+   "resurrect"
+  ]
+ },
+ {
+  "word": "reward",
+  "pos": "n.",
+  "zh": "奖励",
+  "syns": [
+   "prize",
+   "bonus",
+   "compensation"
+  ]
+ },
+ {
+  "word": "rhythm",
+  "pos": "n.",
+  "zh": "节奏",
+  "syns": [
+   "tempo",
+   "beat",
+   "pattern"
+  ]
+ },
+ {
+  "word": "rich",
+  "pos": "adj.",
+  "zh": "富有的",
+  "syns": [
+   "wealthy",
+   "abundant",
+   "fertile"
+  ]
+ },
+ {
+  "word": "rid",
+  "pos": "v.",
+  "zh": "摆脱",
+  "syns": [
+   "free",
+   "clear",
+   "remove"
+  ]
+ },
+ {
+  "word": "rigid",
+  "pos": "adj.",
+  "zh": "僵硬的",
+  "syns": [
+   "strict",
+   "stiff",
+   "inflexible"
+  ]
+ },
+ {
+  "word": "rise",
+  "pos": "v.",
+  "zh": "上升",
+  "syns": [
+   "increase",
+   "ascend",
+   "grow"
+  ]
+ },
+ {
+  "word": "risk",
+  "pos": "n.",
+  "zh": "风险",
+  "syns": [
+   "danger",
+   "hazard",
+   "chance"
+  ]
+ },
+ {
+  "word": "rival",
+  "pos": "n.",
+  "zh": "对手",
+  "syns": [
+   "competitor",
+   "opponent",
+   "match"
+  ]
+ },
+ {
+  "word": "rob",
+  "pos": "v.",
+  "zh": "抢劫",
+  "syns": [
+   "steal",
+   "burgle",
+   "plunder"
+  ]
+ },
+ {
+  "word": "robust",
+  "pos": "adj.",
+  "zh": "强健的",
+  "syns": [
+   "strong",
+   "healthy",
+   "sturdy"
+  ]
+ },
+ {
+  "word": "rough",
+  "pos": "adj.",
+  "zh": "粗糙的",
+  "syns": [
+   "uneven",
+   "coarse",
+   "approximate"
+  ]
+ },
+ {
+  "word": "routine",
+  "pos": "n.",
+  "zh": "常规",
+  "syns": [
+   "regular",
+   "customary",
+   "habit"
+  ]
+ },
+ {
+  "word": "rural",
+  "pos": "adj.",
+  "zh": "农村的",
+  "syns": [
+   "countryside",
+   "agricultural",
+   "pastoral"
+  ]
+ },
+ {
+  "word": "sacrifice",
+  "pos": "v.",
+  "zh": "牺牲",
+  "syns": [
+   "give up",
+   "offer",
+   "forfeit"
+  ]
+ },
+ {
+  "word": "safe",
+  "pos": "adj.",
+  "zh": "安全的",
+  "syns": [
+   "secure",
+   "protected",
+   "harmless"
+  ]
+ },
+ {
+  "word": "satisfy",
+  "pos": "v.",
+  "zh": "满足",
+  "syns": [
+   "please",
+   "meet",
+   "fulfill"
+  ]
+ },
+ {
+  "word": "saturate",
+  "pos": "v.",
+  "zh": "浸透",
+  "syns": [
+   "soak",
+   "fill",
+   "drench"
+  ]
+ },
+ {
+  "word": "save",
+  "pos": "v.",
+  "zh": "拯救",
+  "syns": [
+   "rescue",
+   "preserve",
+   "store"
+  ]
+ },
+ {
+  "word": "scale",
+  "pos": "n.",
+  "zh": "规模",
+  "syns": [
+   "size",
+   "extent",
+   "measure"
+  ]
+ },
+ {
+  "word": "scarce",
+  "pos": "adj.",
+  "zh": "稀缺的",
+  "syns": [
+   "rare",
+   "limited",
+   "insufficient"
+  ]
+ },
+ {
+  "word": "scatter",
+  "pos": "v.",
+  "zh": "散播",
+  "syns": [
+   "spread",
+   "disperse",
+   "sprinkle"
+  ]
+ },
+ {
+  "word": "scene",
+  "pos": "n.",
+  "zh": "场景",
+  "syns": [
+   "setting",
+   "view",
+   "episode"
+  ]
+ },
+ {
+  "word": "schedule",
+  "pos": "n.",
+  "zh": "日程",
+  "syns": [
+   "timetable",
+   "plan",
+   "arrange"
+  ]
+ },
+ {
+  "word": "scheme",
+  "pos": "n.",
+  "zh": "方案",
+  "syns": [
+   "plan",
+   "plot",
+   "design"
+  ]
+ },
+ {
+  "word": "scholar",
+  "pos": "n.",
+  "zh": "学者",
+  "syns": [
+   "academic",
+   "student",
+   "expert"
+  ]
+ },
+ {
+  "word": "scope",
+  "pos": "n.",
+  "zh": "范围",
+  "syns": [
+   "range",
+   "extent",
+   "area"
+  ]
+ },
+ {
+  "word": "score",
+  "pos": "n.",
+  "zh": "分数",
+  "syns": [
+   "grade",
+   "mark",
+   "points"
+  ]
+ },
+ {
+  "word": "scrutinize",
+  "pos": "v.",
+  "zh": "审查",
+  "syns": [
+   "examine",
+   "inspect",
+   "study"
+  ]
+ },
+ {
+  "word": "seal",
+  "pos": "v.",
+  "zh": "密封",
+  "syns": [
+   "close",
+   "stamp",
+   "secure"
+  ]
+ },
+ {
+  "word": "search",
+  "pos": "v.",
+  "zh": "搜索",
+  "syns": [
+   "look for",
+   "seek",
+   "explore"
+  ]
+ },
+ {
+  "word": "secure",
+  "pos": "adj.",
+  "zh": "安全的",
+  "syns": [
+   "safe",
+   "obtain",
+   "protect"
+  ]
+ },
+ {
+  "word": "seek",
+  "pos": "v.",
+  "zh": "寻找",
+  "syns": [
+   "look for",
+   "pursue",
+   "search"
+  ]
+ },
+ {
+  "word": "seem",
+  "pos": "v.",
+  "zh": "似乎",
+  "syns": [
+   "appear",
+   "look",
+   "appear to be"
+  ]
+ },
+ {
+  "word": "seize",
+  "pos": "v.",
+  "zh": "抓住",
+  "syns": [
+   "grasp",
+   "capture",
+   "take"
+  ]
+ },
+ {
+  "word": "select",
+  "pos": "v.",
+  "zh": "选择",
+  "syns": [
+   "choose",
+   "pick",
+   "opt"
+  ]
+ },
+ {
+  "word": "sensible",
+  "pos": "adj.",
+  "zh": "明智的",
+  "syns": [
+   "reasonable",
+   "wise",
+   "practical"
+  ]
+ },
+ {
+  "word": "sensitive",
+  "pos": "adj.",
+  "zh": "敏感的",
+  "syns": [
+   "delicate",
+   "responsive",
+   "tender"
+  ]
+ },
+ {
+  "word": "separate",
+  "pos": "v.",
+  "zh": "分开",
+  "syns": [
+   "divide",
+   "split",
+   "part"
+  ]
+ },
+ {
+  "word": "sequence",
+  "pos": "n.",
+  "zh": "顺序",
+  "syns": [
+   "order",
+   "series",
+   "succession"
+  ]
+ },
+ {
+  "word": "settle",
+  "pos": "v.",
+  "zh": "解决",
+  "syns": [
+   "resolve",
+   "decide",
+   "calm"
+  ]
+ },
+ {
+  "word": "severe",
+  "pos": "adj.",
+  "zh": "严重的",
+  "syns": [
+   "serious",
+   "harsh",
+   "strict"
+  ]
+ },
+ {
+  "word": "shape",
+  "pos": "v.",
+  "zh": "塑造",
+  "syns": [
+   "form",
+   "mold",
+   "configure"
+  ]
+ },
+ {
+  "word": "share",
+  "pos": "v.",
+  "zh": "分享",
+  "syns": [
+   "divide",
+   "partake",
+   "portion"
+  ]
+ },
+ {
+  "word": "sharpen",
+  "pos": "v.",
+  "zh": "增强",
+  "syns": [
+   "hone",
+   "improve",
+   "make sharp"
+  ]
+ },
+ {
+  "word": "shed",
+  "pos": "v.",
+  "zh": "摆脱",
+  "syns": [
+   "cast",
+   "drop",
+   "pour out"
+  ]
+ },
+ {
+  "word": "shift",
+  "pos": "v.",
+  "zh": "转移",
+  "syns": [
+   "change",
+   "move",
+   "switch"
+  ]
+ },
+ {
+  "word": "shine",
+  "pos": "v.",
+  "zh": "闪耀",
+  "syns": [
+   "glow",
+   "sparkle",
+   "excel"
+  ]
+ },
+ {
+  "word": "shock",
+  "pos": "v.",
+  "zh": "震惊",
+  "syns": [
+   "surprise",
+   "stun",
+   "appall"
+  ]
+ },
+ {
+  "word": "shorten",
+  "pos": "v.",
+  "zh": "缩短",
+  "syns": [
+   "reduce",
+   "abbreviate",
+   "cut"
+  ]
+ },
+ {
+  "word": "shrewd",
+  "pos": "adj.",
+  "zh": "精明的",
+  "syns": [
+   "clever",
+   "astute",
+   "cunning"
+  ]
+ },
+ {
+  "word": "shrink",
+  "pos": "v.",
+  "zh": "缩小",
+  "syns": [
+   "contract",
+   "reduce",
+   "decrease"
+  ]
+ },
+ {
+  "word": "shut",
+  "pos": "v.",
+  "zh": "关闭",
+  "syns": [
+   "close",
+   "seal",
+   "block"
+  ]
+ },
+ {
+  "word": "sight",
+  "pos": "n.",
+  "zh": "景象",
+  "syns": [
+   "view",
+   "vision",
+   "scene"
+  ]
+ },
+ {
+  "word": "sign",
+  "pos": "n.",
+  "zh": "标志",
+  "syns": [
+   "signal",
+   "mark",
+   "indication"
+  ]
+ },
+ {
+  "word": "silence",
+  "pos": "n.",
+  "zh": "沉默",
+  "syns": [
+   "quiet",
+   "hush",
+   "stillness"
+  ]
+ },
+ {
+  "word": "similar",
+  "pos": "adj.",
+  "zh": "相似的",
+  "syns": [
+   "alike",
+   "comparable",
+   "resembling"
+  ]
+ },
+ {
+  "word": "simplify",
+  "pos": "v.",
+  "zh": "简化",
+  "syns": [
+   "streamline",
+   "clarify",
+   "ease"
+  ]
+ },
+ {
+  "word": "simulate",
+  "pos": "v.",
+  "zh": "模拟",
+  "syns": [
+   "imitate",
+   "model",
+   "mimic"
+  ]
+ },
+ {
+  "word": "sincere",
+  "pos": "adj.",
+  "zh": "真诚的",
+  "syns": [
+   "genuine",
+   "honest",
+   "heartfelt"
+  ]
+ },
+ {
+  "word": "situate",
+  "pos": "v.",
+  "zh": "位于",
+  "syns": [
+   "place",
+   "locate",
+   "position"
+  ]
+ },
+ {
+  "word": "skill",
+  "pos": "n.",
+  "zh": "技能",
+  "syns": [
+   "ability",
+   "expertise",
+   "talent"
+  ]
+ },
+ {
+  "word": "slight",
+  "pos": "adj.",
+  "zh": "轻微的",
+  "syns": [
+   "minor",
+   "small",
+   "subtle"
+  ]
+ },
+ {
+  "word": "soak",
+  "pos": "v.",
+  "zh": "浸泡",
+  "syns": [
+   "drench",
+   "saturate",
+   "absorb"
+  ]
+ },
+ {
+  "word": "soar",
+  "pos": "v.",
+  "zh": "飙升",
+  "syns": [
+   "rise",
+   "fly",
+   "increase"
+  ]
+ },
+ {
+  "word": "social",
+  "pos": "adj.",
+  "zh": "社会的",
+  "syns": [
+   "societal",
+   "communal",
+   "public"
+  ]
+ },
+ {
+  "word": "soft",
+  "pos": "adj.",
+  "zh": "柔软的",
+  "syns": [
+   "gentle",
+   "tender",
+   "mild"
+  ]
+ },
+ {
+  "word": "solid",
+  "pos": "adj.",
+  "zh": "坚固的",
+  "syns": [
+   "firm",
+   "hard",
+   "substantial"
+  ]
+ },
+ {
+  "word": "solution",
+  "pos": "n.",
+  "zh": "解决方案",
+  "syns": [
+   "answer",
+   "resolution",
+   "mixture"
+  ]
+ },
+ {
+  "word": "solve",
+  "pos": "v.",
+  "zh": "解决",
+  "syns": [
+   "resolve",
+   "answer",
+   "figure out"
+  ]
+ },
+ {
+  "word": "somewhat",
+  "pos": "adv.",
+  "zh": "有点",
+  "syns": [
+   "slightly",
+   "rather",
+   "a bit"
+  ]
+ },
+ {
+  "word": "soothe",
+  "pos": "v.",
+  "zh": "安抚",
+  "syns": [
+   "calm",
+   "comfort",
+   "relieve"
+  ]
+ },
+ {
+  "word": "sophisticated",
+  "pos": "adj.",
+  "zh": "精密的",
+  "syns": [
+   "complex",
+   "advanced",
+   "refined"
+  ]
+ },
+ {
+  "word": "sorrow",
+  "pos": "n.",
+  "zh": "悲伤",
+  "syns": [
+   "grief",
+   "sadness",
+   "mourning"
+  ]
+ },
+ {
+  "word": "sort",
+  "pos": "n.",
+  "zh": "种类",
+  "syns": [
+   "kind",
+   "type",
+   "classify"
+  ]
+ },
+ {
+  "word": "soul",
+  "pos": "n.",
+  "zh": "灵魂",
+  "syns": [
+   "spirit",
+   "mind",
+   "essence"
+  ]
+ },
+ {
+  "word": "source",
+  "pos": "n.",
+  "zh": "来源",
+  "syns": [
+   "origin",
+   "beginning",
+   "supply"
+  ]
+ },
+ {
+  "word": "space",
+  "pos": "n.",
+  "zh": "空间",
+  "syns": [
+   "room",
+   "area",
+   "gap"
+  ]
+ },
+ {
+  "word": "spare",
+  "pos": "adj.",
+  "zh": "多余的",
+  "syns": [
+   "extra",
+   "additional",
+   "free"
+  ]
+ },
+ {
+  "word": "spark",
+  "pos": "v.",
+  "zh": "引发",
+  "syns": [
+   "ignite",
+   "trigger",
+   "flash"
+  ]
+ },
+ {
+  "word": "special",
+  "pos": "adj.",
+  "zh": "特别的",
+  "syns": [
+   "particular",
+   "distinctive",
+   "exceptional"
+  ]
+ },
+ {
+  "word": "specify",
+  "pos": "v.",
+  "zh": "明确说明",
+  "syns": [
+   "state",
+   "define",
+   "indicate"
+  ]
+ },
+ {
+  "word": "specimen",
+  "pos": "n.",
+  "zh": "标本",
+  "syns": [
+   "sample",
+   "example",
+   "instance"
+  ]
+ },
+ {
+  "word": "spectacle",
+  "pos": "n.",
+  "zh": "奇观",
+  "syns": [
+   "sight",
+   "show",
+   "display"
+  ]
+ },
+ {
+  "word": "speculate",
+  "pos": "v.",
+  "zh": "推测",
+  "syns": [
+   "guess",
+   "theorize",
+   "ponder"
+  ]
+ },
+ {
+  "word": "speed",
+  "pos": "n.",
+  "zh": "速度",
+  "syns": [
+   "velocity",
+   "pace",
+   "hurry"
+  ]
+ },
+ {
+  "word": "spend",
+  "pos": "v.",
+  "zh": "花费",
+  "syns": [
+   "expend",
+   "use",
+   "consume"
+  ]
+ },
+ {
+  "word": "spill",
+  "pos": "v.",
+  "zh": "溢出",
+  "syns": [
+   "pour",
+   "overflow",
+   "leak"
+  ]
+ },
+ {
+  "word": "spirit",
+  "pos": "n.",
+  "zh": "精神",
+  "syns": [
+   "soul",
+   "mood",
+   "essence"
+  ]
+ },
+ {
+  "word": "split",
+  "pos": "v.",
+  "zh": "分裂",
+  "syns": [
+   "divide",
+   "break",
+   "separate"
+  ]
+ },
+ {
+  "word": "spoil",
+  "pos": "v.",
+  "zh": "破坏",
+  "syns": [
+   "ruin",
+   "damage",
+   "destroy"
+  ]
+ },
+ {
+  "word": "sponsor",
+  "pos": "v.",
+  "zh": "赞助",
+  "syns": [
+   "fund",
+   "support",
+   "back"
+  ]
+ },
+ {
+  "word": "spontaneous",
+  "pos": "adj.",
+  "zh": "自发的",
+  "syns": [
+   "natural",
+   "impulsive",
+   "unplanned"
+  ]
+ },
+ {
+  "word": "spot",
+  "pos": "v.",
+  "zh": "发现",
+  "syns": [
+   "find",
+   "notice",
+   "place"
+  ]
+ },
+ {
+  "word": "spread",
+  "pos": "v.",
+  "zh": "传播",
+  "syns": [
+   "scatter",
+   "extend",
+   "circulate"
+  ]
+ },
+ {
+  "word": "spring",
+  "pos": "v.",
+  "zh": "起源",
+  "syns": [
+   "arise",
+   "originate",
+   "jump"
+  ]
+ },
+ {
+  "word": "sprout",
+  "pos": "v.",
+  "zh": "发芽",
+  "syns": [
+   "grow",
+   "emerge",
+   "develop"
+  ]
+ },
+ {
+  "word": "stable",
+  "pos": "adj.",
+  "zh": "稳定的",
+  "syns": [
+   "steady",
+   "firm",
+   "secure"
+  ]
+ },
+ {
+  "word": "stack",
+  "pos": "v.",
+  "zh": "堆放",
+  "syns": [
+   "pile",
+   "heap",
+   "arrange"
+  ]
+ },
+ {
+  "word": "staff",
+  "pos": "n.",
+  "zh": "员工",
+  "syns": [
+   "personnel",
+   "employees",
+   "crew"
+  ]
+ },
+ {
+  "word": "stage",
+  "pos": "n.",
+  "zh": "阶段",
+  "syns": [
+   "phase",
+   "platform",
+   "step"
+  ]
+ },
+ {
+  "word": "stagger",
+  "pos": "v.",
+  "zh": "蹒跚",
+  "syns": [
+   "shock",
+   "sway",
+   "stumble"
+  ]
+ },
+ {
+  "word": "stain",
+  "pos": "v.",
+  "zh": "弄脏",
+  "syns": [
+   "spot",
+   "mark",
+   "discolor"
+  ]
+ },
+ {
+  "word": "stake",
+  "pos": "n.",
+  "zh": "股份",
+  "syns": [
+   "bet",
+   "risk",
+   "share"
+  ]
+ },
+ {
+  "word": "stand",
+  "pos": "v.",
+  "zh": "忍受",
+  "syns": [
+   "rise",
+   "position",
+   "endure"
+  ]
+ },
+ {
+  "word": "standard",
+  "pos": "n.",
+  "zh": "标准",
+  "syns": [
+   "norm",
+   "criterion",
+   "typical"
+  ]
+ },
+ {
+  "word": "start",
+  "pos": "v.",
+  "zh": "开始",
+  "syns": [
+   "begin",
+   "launch",
+   "set out"
+  ]
+ },
+ {
+  "word": "starve",
+  "pos": "v.",
+  "zh": "挨饿",
+  "syns": [
+   "hunger",
+   "lack",
+   "fast"
+  ]
+ },
+ {
+  "word": "state",
+  "pos": "n.",
+  "zh": "状态",
+  "syns": [
+   "condition",
+   "country",
+   "say"
+  ]
+ },
+ {
+  "word": "stationary",
+  "pos": "adj.",
+  "zh": "静止的",
+  "syns": [
+   "still",
+   "fixed",
+   "static"
+  ]
+ },
+ {
+  "word": "status",
+  "pos": "n.",
+  "zh": "地位",
+  "syns": [
+   "rank",
+   "position",
+   "state"
+  ]
+ },
+ {
+  "word": "steady",
+  "pos": "adj.",
+  "zh": "稳定的",
+  "syns": [
+   "stable",
+   "constant",
+   "firm"
+  ]
+ },
+ {
+  "word": "steal",
+  "pos": "v.",
+  "zh": "偷窃",
+  "syns": [
+   "rob",
+   "take",
+   "pilfer"
+  ]
+ },
+ {
+  "word": "steer",
+  "pos": "v.",
+  "zh": "引导",
+  "syns": [
+   "guide",
+   "direct",
+   "drive"
+  ]
+ },
+ {
+  "word": "stem",
+  "pos": "v.",
+  "zh": "起源",
+  "syns": [
+   "arise",
+   "originate",
+   "stalk"
+  ]
+ },
+ {
+  "word": "step",
+  "pos": "n.",
+  "zh": "步骤",
+  "syns": [
+   "pace",
+   "stage",
+   "move"
+  ]
+ },
+ {
+  "word": "stereotype",
+  "pos": "n.",
+  "zh": "刻板印象",
+  "syns": [
+   "cliche",
+   "generalization",
+   "preconception"
+  ]
+ },
+ {
+  "word": "stimulate",
+  "pos": "v.",
+  "zh": "刺激",
+  "syns": [
+   "encourage",
+   "arouse",
+   "excite"
+  ]
+ },
+ {
+  "word": "stock",
+  "pos": "n.",
+  "zh": "库存",
+  "syns": [
+   "supply",
+   "share",
+   "inventory"
+  ]
+ },
+ {
+  "word": "stop",
+  "pos": "v.",
+  "zh": "停止",
+  "syns": [
+   "cease",
+   "halt",
+   "end"
+  ]
+ },
+ {
+  "word": "store",
+  "pos": "v.",
+  "zh": "储存",
+  "syns": [
+   "keep",
+   "save",
+   "shop"
+  ]
+ },
+ {
+  "word": "storm",
+  "pos": "n.",
+  "zh": "暴风雨",
+  "syns": [
+   "gale",
+   "tempest",
+   "outburst"
+  ]
+ }
+]

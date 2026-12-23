@@ -1,0 +1,18 @@
+Data files under hw_note_toolkit/data/ (vocab_cet.json, chars_350.txt)
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+You are free to share and adapt the data for any purpose, provided you give
+appropriate credit, link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Attribution: "personal-handwriting-note-toolkit contributors, CC BY 4.0".
+
+Notes:
+- vocab_cet.json: 562 CET-style synonym groups (word / POS / Chinese gloss / synonyms),
+  compiled for this project; glosses are human-authored and not dictionary-verified.
+- chars_350.txt: 350 common Chinese characters chosen from a public character
+  frequency list for handwriting collection templates.
+- The demo font assets/fonts/DemoKai-subset.ttf is NOT covered by this data
+  license; it is a renamed subset of LXGW WenKai under SIL OFL 1.1, see
+  assets/fonts/OFL.txt.

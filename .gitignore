@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+examples/out/
+out/
+*.pdf
+!assets/**
+!samples/**
+!samples/**/*.pdf

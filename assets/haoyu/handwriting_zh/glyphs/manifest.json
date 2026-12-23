@@ -1,0 +1,4660 @@
+{
+ "source": "作者本人手写采集模板切字（template_gen 生成、本人手写回填后 extract_glyphs 切出）",
+ "glyphs": [
+  {
+   "char": "的",
+   "code": "U+7684",
+   "file": "U+7684.png"
+  },
+  {
+   "char": "的",
+   "code": "U+7684",
+   "file": "U+7684_v2.png"
+  },
+  {
+   "char": "一",
+   "code": "U+4E00",
+   "file": "U+4E00.png"
+  },
+  {
+   "char": "一",
+   "code": "U+4E00",
+   "file": "U+4E00_v2.png"
+  },
+  {
+   "char": "是",
+   "code": "U+662F",
+   "file": "U+662F.png"
+  },
+  {
+   "char": "是",
+   "code": "U+662F",
+   "file": "U+662F_v2.png"
+  },
+  {
+   "char": "在",
+   "code": "U+5728",
+   "file": "U+5728.png"
+  },
+  {
+   "char": "在",
+   "code": "U+5728",
+   "file": "U+5728_v2.png"
+  },
+  {
+   "char": "不",
+   "code": "U+4E0D",
+   "file": "U+4E0D.png"
+  },
+  {
+   "char": "不",
+   "code": "U+4E0D",
+   "file": "U+4E0D_v2.png"
+  },
+  {
+   "char": "了",
+   "code": "U+4E86",
+   "file": "U+4E86.png"
+  },
+  {
+   "char": "了",
+   "code": "U+4E86",
+   "file": "U+4E86_v2.png"
+  },
+  {
+   "char": "有",
+   "code": "U+6709",
+   "file": "U+6709.png"
+  },
+  {
+   "char": "有",
+   "code": "U+6709",
+   "file": "U+6709_v2.png"
+  },
+  {
+   "char": "和",
+   "code": "U+548C",
+   "file": "U+548C.png"
+  },
+  {
+   "char": "和",
+   "code": "U+548C",
+   "file": "U+548C_v2.png"
+  },
+  {
+   "char": "人",
+   "code": "U+4EBA",
+   "file": "U+4EBA.png"
+  },
+  {
+   "char": "人",
+   "code": "U+4EBA",
+   "file": "U+4EBA_v2.png"
+  },
+  {
+   "char": "这",
+   "code": "U+8FD9",
+   "file": "U+8FD9.png"
+  },
+  {
+   "char": "这",
+   "code": "U+8FD9",
+   "file": "U+8FD9_v2.png"
+  },
+  {
+   "char": "中",
+   "code": "U+4E2D",
+   "file": "U+4E2D.png"
+  },
+  {
+   "char": "中",
+   "code": "U+4E2D",
+   "file": "U+4E2D_v2.png"
+  },
+  {
+   "char": "大",
+   "code": "U+5927",
+   "file": "U+5927.png"
+  },
+  {
+   "char": "大",
+   "code": "U+5927",
+   "file": "U+5927_v2.png"
+  },
+  {
+   "char": "为",
+   "code": "U+4E3A",
+   "file": "U+4E3A.png"
+  },
+  {
+   "char": "为",
+   "code": "U+4E3A",
+   "file": "U+4E3A_v2.png"
+  },
+  {
+   "char": "上",
+   "code": "U+4E0A",
+   "file": "U+4E0A.png"
+  },
+  {
+   "char": "上",
+   "code": "U+4E0A",
+   "file": "U+4E0A_v2.png"
+  },
+  {
+   "char": "个",
+   "code": "U+4E2A",
+   "file": "U+4E2A.png"
+  },
+  {
+   "char": "个",
+   "code": "U+4E2A",
+   "file": "U+4E2A_v2.png"
+  },
+  {
+   "char": "国",
+   "code": "U+56FD",
+   "file": "U+56FD.png"
+  },
+  {
+   "char": "国",
+   "code": "U+56FD",
+   "file": "U+56FD_v2.png"
+  },
+  {
+   "char": "我",
+   "code": "U+6211",
+   "file": "U+6211.png"
+  },
+  {
+   "char": "我",
+   "code": "U+6211",
+   "file": "U+6211_v2.png"
+  },
+  {
+   "char": "以",
+   "code": "U+4EE5",
+   "file": "U+4EE5.png"
+  },
+  {
+   "char": "以",
+   "code": "U+4EE5",
+   "file": "U+4EE5_v2.png"
+  },
+  {
+   "char": "要",
+   "code": "U+8981",
+   "file": "U+8981.png"
+  },
+  {
+   "char": "要",
+   "code": "U+8981",
+   "file": "U+8981_v2.png"
+  },
+  {
+   "char": "他",
+   "code": "U+4ED6",
+   "file": "U+4ED6.png"
+  },
+  {
+   "char": "他",
+   "code": "U+4ED6",
+   "file": "U+4ED6_v2.png"
+  },
+  {
+   "char": "时",
+   "code": "U+65F6",
+   "file": "U+65F6.png"
+  },
+  {
+   "char": "时",
+   "code": "U+65F6",
+   "file": "U+65F6_v2.png"
+  },
+  {
+   "char": "来",
+   "code": "U+6765",
+   "file": "U+6765.png"
+  },
+  {
+   "char": "来",
+   "code": "U+6765",
+   "file": "U+6765_v2.png"
+  },
+  {
+   "char": "用",
+   "code": "U+7528",
+   "file": "U+7528.png"
+  },
+  {
+   "char": "用",
+   "code": "U+7528",
+   "file": "U+7528_v2.png"
+  },
+  {
+   "char": "们",
+   "code": "U+4EEC",
+   "file": "U+4EEC.png"
+  },
+  {
+   "char": "们",
+   "code": "U+4EEC",
+   "file": "U+4EEC_v2.png"
+  },
+  {
+   "char": "生",
+   "code": "U+751F",
+   "file": "U+751F.png"
+  },
+  {
+   "char": "生",
+   "code": "U+751F",
+   "file": "U+751F_v2.png"
+  },
+  {
+   "char": "到",
+   "code": "U+5230",
+   "file": "U+5230.png"
+  },
+  {
+   "char": "到",
+   "code": "U+5230",
+   "file": "U+5230_v2.png"
+  },
+  {
+   "char": "作",
+   "code": "U+4F5C",
+   "file": "U+4F5C.png"
+  },
+  {
+   "char": "作",
+   "code": "U+4F5C",
+   "file": "U+4F5C_v2.png"
+  },
+  {
+   "char": "地",
+   "code": "U+5730",
+   "file": "U+5730.png"
+  },
+  {
+   "char": "地",
+   "code": "U+5730",
+   "file": "U+5730_v2.png"
+  },
+  {
+   "char": "于",
+   "code": "U+4E8E",
+   "file": "U+4E8E.png"
+  },
+  {
+   "char": "于",
+   "code": "U+4E8E",
+   "file": "U+4E8E_v2.png"
+  },
+  {
+   "char": "出",
+   "code": "U+51FA",
+   "file": "U+51FA.png"
+  },
+  {
+   "char": "出",
+   "code": "U+51FA",
+   "file": "U+51FA_v2.png"
+  },
+  {
+   "char": "就",
+   "code": "U+5C31",
+   "file": "U+5C31.png"
+  },
+  {
+   "char": "就",
+   "code": "U+5C31",
+   "file": "U+5C31_v2.png"
+  },
+  {
+   "char": "分",
+   "code": "U+5206",
+   "file": "U+5206.png"
+  },
+  {
+   "char": "分",
+   "code": "U+5206",
+   "file": "U+5206_v2.png"
+  },
+  {
+   "char": "对",
+   "code": "U+5BF9",
+   "file": "U+5BF9.png"
+  },
+  {
+   "char": "对",
+   "code": "U+5BF9",
+   "file": "U+5BF9_v2.png"
+  },
+  {
+   "char": "成",
+   "code": "U+6210",
+   "file": "U+6210.png"
+  },
+  {
+   "char": "成",
+   "code": "U+6210",
+   "file": "U+6210_v2.png"
+  },
+  {
+   "char": "会",
+   "code": "U+4F1A",
+   "file": "U+4F1A.png"
+  },
+  {
+   "char": "会",
+   "code": "U+4F1A",
+   "file": "U+4F1A_v2.png"
+  },
+  {
+   "char": "可",
+   "code": "U+53EF",
+   "file": "U+53EF.png"
+  },
+  {
+   "char": "可",
+   "code": "U+53EF",
+   "file": "U+53EF_v2.png"
+  },
+  {
+   "char": "主",
+   "code": "U+4E3B",
+   "file": "U+4E3B.png"
+  },
+  {
+   "char": "主",
+   "code": "U+4E3B",
+   "file": "U+4E3B_v2.png"
+  },
+  {
+   "char": "发",
+   "code": "U+53D1",
+   "file": "U+53D1.png"
+  },
+  {
+   "char": "发",
+   "code": "U+53D1",
+   "file": "U+53D1_v2.png"
+  },
+  {
+   "char": "年",
+   "code": "U+5E74",
+   "file": "U+5E74.png"
+  },
+  {
+   "char": "年",
+   "code": "U+5E74",
+   "file": "U+5E74_v2.png"
+  },
+  {
+   "char": "动",
+   "code": "U+52A8",
+   "file": "U+52A8.png"
+  },
+  {
+   "char": "动",
+   "code": "U+52A8",
+   "file": "U+52A8_v2.png"
+  },
+  {
+   "char": "同",
+   "code": "U+540C",
+   "file": "U+540C.png"
+  },
+  {
+   "char": "同",
+   "code": "U+540C",
+   "file": "U+540C_v2.png"
+  },
+  {
+   "char": "工",
+   "code": "U+5DE5",
+   "file": "U+5DE5.png"
+  },
+  {
+   "char": "工",
+   "code": "U+5DE5",
+   "file": "U+5DE5_v2.png"
+  },
+  {
+   "char": "也",
+   "code": "U+4E5F",
+   "file": "U+4E5F.png"
+  },
+  {
+   "char": "也",
+   "code": "U+4E5F",
+   "file": "U+4E5F_v2.png"
+  },
+  {
+   "char": "能",
+   "code": "U+80FD",
+   "file": "U+80FD.png"
+  },
+  {
+   "char": "能",
+   "code": "U+80FD",
+   "file": "U+80FD_v2.png"
+  },
+  {
+   "char": "下",
+   "code": "U+4E0B",
+   "file": "U+4E0B.png"
+  },
+  {
+   "char": "下",
+   "code": "U+4E0B",
+   "file": "U+4E0B_v2.png"
+  },
+  {
+   "char": "过",
+   "code": "U+8FC7",
+   "file": "U+8FC7.png"
+  },
+  {
+   "char": "过",
+   "code": "U+8FC7",
+   "file": "U+8FC7_v2.png"
+  },
+  {
+   "char": "子",
+   "code": "U+5B50",
+   "file": "U+5B50.png"
+  },
+  {
+   "char": "子",
+   "code": "U+5B50",
+   "file": "U+5B50_v2.png"
+  },
+  {
+   "char": "说",
+   "code": "U+8BF4",
+   "file": "U+8BF4.png"
+  },
+  {
+   "char": "说",
+   "code": "U+8BF4",
+   "file": "U+8BF4_v2.png"
+  },
+  {
+   "char": "产",
+   "code": "U+4EA7",
+   "file": "U+4EA7.png"
+  },
+  {
+   "char": "产",
+   "code": "U+4EA7",
+   "file": "U+4EA7_v2.png"
+  },
+  {
+   "char": "种",
+   "code": "U+79CD",
+   "file": "U+79CD.png"
+  },
+  {
+   "char": "种",
+   "code": "U+79CD",
+   "file": "U+79CD_v2.png"
+  },
+  {
+   "char": "面",
+   "code": "U+9762",
+   "file": "U+9762.png"
+  },
+  {
+   "char": "面",
+   "code": "U+9762",
+   "file": "U+9762_v2.png"
+  },
+  {
+   "char": "而",
+   "code": "U+800C",
+   "file": "U+800C.png"
+  },
+  {
+   "char": "而",
+   "code": "U+800C",
+   "file": "U+800C_v2.png"
+  },
+  {
+   "char": "方",
+   "code": "U+65B9",
+   "file": "U+65B9.png"
+  },
+  {
+   "char": "方",
+   "code": "U+65B9",
+   "file": "U+65B9_v2.png"
+  },
+  {
+   "char": "后",
+   "code": "U+540E",
+   "file": "U+540E.png"
+  },
+  {
+   "char": "后",
+   "code": "U+540E",
+   "file": "U+540E_v2.png"
+  },
+  {
+   "char": "多",
+   "code": "U+591A",
+   "file": "U+591A.png"
+  },
+  {
+   "char": "多",
+   "code": "U+591A",
+   "file": "U+591A_v2.png"
+  },
+  {
+   "char": "定",
+   "code": "U+5B9A",
+   "file": "U+5B9A.png"
+  },
+  {
+   "char": "定",
+   "code": "U+5B9A",
+   "file": "U+5B9A_v2.png"
+  },
+  {
+   "char": "行",
+   "code": "U+884C",
+   "file": "U+884C.png"
+  },
+  {
+   "char": "行",
+   "code": "U+884C",
+   "file": "U+884C_v2.png"
+  },
+  {
+   "char": "学",
+   "code": "U+5B66",
+   "file": "U+5B66.png"
+  },
+  {
+   "char": "学",
+   "code": "U+5B66",
+   "file": "U+5B66_v2.png"
+  },
+  {
+   "char": "法",
+   "code": "U+6CD5",
+   "file": "U+6CD5.png"
+  },
+  {
+   "char": "法",
+   "code": "U+6CD5",
+   "file": "U+6CD5_v2.png"
+  },
+  {
+   "char": "所",
+   "code": "U+6240",
+   "file": "U+6240.png"
+  },
+  {
+   "char": "所",
+   "code": "U+6240",
+   "file": "U+6240_v2.png"
+  },
+  {
+   "char": "民",
+   "code": "U+6C11",
+   "file": "U+6C11.png"
+  },
+  {
+   "char": "民",
+   "code": "U+6C11",
+   "file": "U+6C11_v2.png"
+  },
+  {
+   "char": "得",
+   "code": "U+5F97",
+   "file": "U+5F97.png"
+  },
+  {
+   "char": "得",
+   "code": "U+5F97",
+   "file": "U+5F97_v2.png"
+  },
+  {
+   "char": "经",
+   "code": "U+7ECF",
+   "file": "U+7ECF.png"
+  },
+  {
+   "char": "经",
+   "code": "U+7ECF",
+   "file": "U+7ECF_v2.png"
+  },
+  {
+   "char": "十",
+   "code": "U+5341",
+   "file": "U+5341.png"
+  },
+  {
+   "char": "十",
+   "code": "U+5341",
+   "file": "U+5341_v2.png"
+  },
+  {
+   "char": "三",
+   "code": "U+4E09",
+   "file": "U+4E09.png"
+  },
+  {
+   "char": "三",
+   "code": "U+4E09",
+   "file": "U+4E09_v2.png"
+  },
+  {
+   "char": "之",
+   "code": "U+4E4B",
+   "file": "U+4E4B.png"
+  },
+  {
+   "char": "之",
+   "code": "U+4E4B",
+   "file": "U+4E4B_v2.png"
+  },
+  {
+   "char": "进",
+   "code": "U+8FDB",
+   "file": "U+8FDB.png"
+  },
+  {
+   "char": "进",
+   "code": "U+8FDB",
+   "file": "U+8FDB_v2.png"
+  },
+  {
+   "char": "着",
+   "code": "U+7740",
+   "file": "U+7740.png"
+  },
+  {
+   "char": "着",
+   "code": "U+7740",
+   "file": "U+7740_v2.png"
+  },
+  {
+   "char": "等",
+   "code": "U+7B49",
+   "file": "U+7B49.png"
+  },
+  {
+   "char": "等",
+   "code": "U+7B49",
+   "file": "U+7B49_v2.png"
+  },
+  {
+   "char": "部",
+   "code": "U+90E8",
+   "file": "U+90E8.png"
+  },
+  {
+   "char": "部",
+   "code": "U+90E8",
+   "file": "U+90E8_v2.png"
+  },
+  {
+   "char": "度",
+   "code": "U+5EA6",
+   "file": "U+5EA6.png"
+  },
+  {
+   "char": "度",
+   "code": "U+5EA6",
+   "file": "U+5EA6_v2.png"
+  },
+  {
+   "char": "家",
+   "code": "U+5BB6",
+   "file": "U+5BB6.png"
+  },
+  {
+   "char": "家",
+   "code": "U+5BB6",
+   "file": "U+5BB6_v2.png"
+  },
+  {
+   "char": "电",
+   "code": "U+7535",
+   "file": "U+7535.png"
+  },
+  {
+   "char": "电",
+   "code": "U+7535",
+   "file": "U+7535_v2.png"
+  },
+  {
+   "char": "力",
+   "code": "U+529B",
+   "file": "U+529B.png"
+  },
+  {
+   "char": "力",
+   "code": "U+529B",
+   "file": "U+529B_v2.png"
+  },
+  {
+   "char": "里",
+   "code": "U+91CC",
+   "file": "U+91CC.png"
+  },
+  {
+   "char": "里",
+   "code": "U+91CC",
+   "file": "U+91CC_v2.png"
+  },
+  {
+   "char": "如",
+   "code": "U+5982",
+   "file": "U+5982.png"
+  },
+  {
+   "char": "如",
+   "code": "U+5982",
+   "file": "U+5982_v2.png"
+  },
+  {
+   "char": "水",
+   "code": "U+6C34",
+   "file": "U+6C34.png"
+  },
+  {
+   "char": "水",
+   "code": "U+6C34",
+   "file": "U+6C34_v2.png"
+  },
+  {
+   "char": "化",
+   "code": "U+5316",
+   "file": "U+5316.png"
+  },
+  {
+   "char": "化",
+   "code": "U+5316",
+   "file": "U+5316_v2.png"
+  },
+  {
+   "char": "高",
+   "code": "U+9AD8",
+   "file": "U+9AD8.png"
+  },
+  {
+   "char": "高",
+   "code": "U+9AD8",
+   "file": "U+9AD8_v2.png"
+  },
+  {
+   "char": "自",
+   "code": "U+81EA",
+   "file": "U+81EA.png"
+  },
+  {
+   "char": "自",
+   "code": "U+81EA",
+   "file": "U+81EA_v2.png"
+  },
+  {
+   "char": "二",
+   "code": "U+4E8C",
+   "file": "U+4E8C.png"
+  },
+  {
+   "char": "二",
+   "code": "U+4E8C",
+   "file": "U+4E8C_v2.png"
+  },
+  {
+   "char": "理",
+   "code": "U+7406",
+   "file": "U+7406.png"
+  },
+  {
+   "char": "理",
+   "code": "U+7406",
+   "file": "U+7406_v2.png"
+  },
+  {
+   "char": "起",
+   "code": "U+8D77",
+   "file": "U+8D77.png"
+  },
+  {
+   "char": "起",
+   "code": "U+8D77",
+   "file": "U+8D77_v2.png"
+  },
+  {
+   "char": "小",
+   "code": "U+5C0F",
+   "file": "U+5C0F.png"
+  },
+  {
+   "char": "小",
+   "code": "U+5C0F",
+   "file": "U+5C0F_v2.png"
+  },
+  {
+   "char": "物",
+   "code": "U+7269",
+   "file": "U+7269.png"
+  },
+  {
+   "char": "物",
+   "code": "U+7269",
+   "file": "U+7269_v2.png"
+  },
+  {
+   "char": "现",
+   "code": "U+73B0",
+   "file": "U+73B0.png"
+  },
+  {
+   "char": "现",
+   "code": "U+73B0",
+   "file": "U+73B0_v2.png"
+  },
+  {
+   "char": "实",
+   "code": "U+5B9E",
+   "file": "U+5B9E.png"
+  },
+  {
+   "char": "实",
+   "code": "U+5B9E",
+   "file": "U+5B9E_v2.png"
+  },
+  {
+   "char": "加",
+   "code": "U+52A0",
+   "file": "U+52A0.png"
+  },
+  {
+   "char": "加",
+   "code": "U+52A0",
+   "file": "U+52A0_v2.png"
+  },
+  {
+   "char": "量",
+   "code": "U+91CF",
+   "file": "U+91CF.png"
+  },
+  {
+   "char": "量",
+   "code": "U+91CF",
+   "file": "U+91CF_v2.png"
+  },
+  {
+   "char": "都",
+   "code": "U+90FD",
+   "file": "U+90FD.png"
+  },
+  {
+   "char": "都",
+   "code": "U+90FD",
+   "file": "U+90FD_v2.png"
+  },
+  {
+   "char": "两",
+   "code": "U+4E24",
+   "file": "U+4E24.png"
+  },
+  {
+   "char": "两",
+   "code": "U+4E24",
+   "file": "U+4E24_v2.png"
+  },
+  {
+   "char": "体",
+   "code": "U+4F53",
+   "file": "U+4F53.png"
+  },
+  {
+   "char": "体",
+   "code": "U+4F53",
+   "file": "U+4F53_v2.png"
+  },
+  {
+   "char": "制",
+   "code": "U+5236",
+   "file": "U+5236.png"
+  },
+  {
+   "char": "制",
+   "code": "U+5236",
+   "file": "U+5236_v2.png"
+  },
+  {
+   "char": "机",
+   "code": "U+673A",
+   "file": "U+673A.png"
+  },
+  {
+   "char": "机",
+   "code": "U+673A",
+   "file": "U+673A_v2.png"
+  },
+  {
+   "char": "当",
+   "code": "U+5F53",
+   "file": "U+5F53.png"
+  },
+  {
+   "char": "当",
+   "code": "U+5F53",
+   "file": "U+5F53_v2.png"
+  },
+  {
+   "char": "使",
+   "code": "U+4F7F",
+   "file": "U+4F7F.png"
+  },
+  {
+   "char": "使",
+   "code": "U+4F7F",
+   "file": "U+4F7F_v2.png"
+  },
+  {
+   "char": "点",
+   "code": "U+70B9",
+   "file": "U+70B9.png"
+  },
+  {
+   "char": "点",
+   "code": "U+70B9",
+   "file": "U+70B9_v2.png"
+  },
+  {
+   "char": "从",
+   "code": "U+4ECE",
+   "file": "U+4ECE.png"
+  },
+  {
+   "char": "从",
+   "code": "U+4ECE",
+   "file": "U+4ECE_v2.png"
+  },
+  {
+   "char": "业",
+   "code": "U+4E1A",
+   "file": "U+4E1A.png"
+  },
+  {
+   "char": "业",
+   "code": "U+4E1A",
+   "file": "U+4E1A_v2.png"
+  },
+  {
+   "char": "本",
+   "code": "U+672C",
+   "file": "U+672C.png"
+  },
+  {
+   "char": "本",
+   "code": "U+672C",
+   "file": "U+672C_v2.png"
+  },
+  {
+   "char": "去",
+   "code": "U+53BB",
+   "file": "U+53BB.png"
+  },
+  {
+   "char": "去",
+   "code": "U+53BB",
+   "file": "U+53BB_v2.png"
+  },
+  {
+   "char": "把",
+   "code": "U+628A",
+   "file": "U+628A.png"
+  },
+  {
+   "char": "把",
+   "code": "U+628A",
+   "file": "U+628A_v2.png"
+  },
+  {
+   "char": "性",
+   "code": "U+6027",
+   "file": "U+6027.png"
+  },
+  {
+   "char": "性",
+   "code": "U+6027",
+   "file": "U+6027_v2.png"
+  },
+  {
+   "char": "好",
+   "code": "U+597D",
+   "file": "U+597D.png"
+  },
+  {
+   "char": "好",
+   "code": "U+597D",
+   "file": "U+597D_v2.png"
+  },
+  {
+   "char": "应",
+   "code": "U+5E94",
+   "file": "U+5E94.png"
+  },
+  {
+   "char": "应",
+   "code": "U+5E94",
+   "file": "U+5E94_v2.png"
+  },
+  {
+   "char": "开",
+   "code": "U+5F00",
+   "file": "U+5F00.png"
+  },
+  {
+   "char": "开",
+   "code": "U+5F00",
+   "file": "U+5F00_v2.png"
+  },
+  {
+   "char": "它",
+   "code": "U+5B83",
+   "file": "U+5B83.png"
+  },
+  {
+   "char": "它",
+   "code": "U+5B83",
+   "file": "U+5B83_v2.png"
+  },
+  {
+   "char": "合",
+   "code": "U+5408",
+   "file": "U+5408.png"
+  },
+  {
+   "char": "合",
+   "code": "U+5408",
+   "file": "U+5408_v2.png"
+  },
+  {
+   "char": "还",
+   "code": "U+8FD8",
+   "file": "U+8FD8.png"
+  },
+  {
+   "char": "还",
+   "code": "U+8FD8",
+   "file": "U+8FD8_v2.png"
+  },
+  {
+   "char": "因",
+   "code": "U+56E0",
+   "file": "U+56E0.png"
+  },
+  {
+   "char": "因",
+   "code": "U+56E0",
+   "file": "U+56E0_v2.png"
+  },
+  {
+   "char": "由",
+   "code": "U+7531",
+   "file": "U+7531.png"
+  },
+  {
+   "char": "由",
+   "code": "U+7531",
+   "file": "U+7531_v2.png"
+  },
+  {
+   "char": "其",
+   "code": "U+5176",
+   "file": "U+5176.png"
+  },
+  {
+   "char": "其",
+   "code": "U+5176",
+   "file": "U+5176_v2.png"
+  },
+  {
+   "char": "些",
+   "code": "U+4E9B",
+   "file": "U+4E9B.png"
+  },
+  {
+   "char": "些",
+   "code": "U+4E9B",
+   "file": "U+4E9B_v2.png"
+  },
+  {
+   "char": "然",
+   "code": "U+7136",
+   "file": "U+7136.png"
+  },
+  {
+   "char": "然",
+   "code": "U+7136",
+   "file": "U+7136_v2.png"
+  },
+  {
+   "char": "前",
+   "code": "U+524D",
+   "file": "U+524D.png"
+  },
+  {
+   "char": "前",
+   "code": "U+524D",
+   "file": "U+524D_v2.png"
+  },
+  {
+   "char": "外",
+   "code": "U+5916",
+   "file": "U+5916.png"
+  },
+  {
+   "char": "外",
+   "code": "U+5916",
+   "file": "U+5916_v2.png"
+  },
+  {
+   "char": "天",
+   "code": "U+5929",
+   "file": "U+5929.png"
+  },
+  {
+   "char": "天",
+   "code": "U+5929",
+   "file": "U+5929_v2.png"
+  },
+  {
+   "char": "政",
+   "code": "U+653F",
+   "file": "U+653F.png"
+  },
+  {
+   "char": "政",
+   "code": "U+653F",
+   "file": "U+653F_v2.png"
+  },
+  {
+   "char": "四",
+   "code": "U+56DB",
+   "file": "U+56DB.png"
+  },
+  {
+   "char": "四",
+   "code": "U+56DB",
+   "file": "U+56DB_v2.png"
+  },
+  {
+   "char": "日",
+   "code": "U+65E5",
+   "file": "U+65E5.png"
+  },
+  {
+   "char": "日",
+   "code": "U+65E5",
+   "file": "U+65E5_v2.png"
+  },
+  {
+   "char": "那",
+   "code": "U+90A3",
+   "file": "U+90A3.png"
+  },
+  {
+   "char": "那",
+   "code": "U+90A3",
+   "file": "U+90A3_v2.png"
+  },
+  {
+   "char": "社",
+   "code": "U+793E",
+   "file": "U+793E.png"
+  },
+  {
+   "char": "社",
+   "code": "U+793E",
+   "file": "U+793E_v2.png"
+  },
+  {
+   "char": "义",
+   "code": "U+4E49",
+   "file": "U+4E49.png"
+  },
+  {
+   "char": "义",
+   "code": "U+4E49",
+   "file": "U+4E49_v2.png"
+  },
+  {
+   "char": "事",
+   "code": "U+4E8B",
+   "file": "U+4E8B.png"
+  },
+  {
+   "char": "事",
+   "code": "U+4E8B",
+   "file": "U+4E8B_v2.png"
+  },
+  {
+   "char": "平",
+   "code": "U+5E73",
+   "file": "U+5E73.png"
+  },
+  {
+   "char": "平",
+   "code": "U+5E73",
+   "file": "U+5E73_v2.png"
+  },
+  {
+   "char": "形",
+   "code": "U+5F62",
+   "file": "U+5F62.png"
+  },
+  {
+   "char": "形",
+   "code": "U+5F62",
+   "file": "U+5F62_v2.png"
+  },
+  {
+   "char": "相",
+   "code": "U+76F8",
+   "file": "U+76F8.png"
+  },
+  {
+   "char": "相",
+   "code": "U+76F8",
+   "file": "U+76F8_v2.png"
+  },
+  {
+   "char": "全",
+   "code": "U+5168",
+   "file": "U+5168.png"
+  },
+  {
+   "char": "全",
+   "code": "U+5168",
+   "file": "U+5168_v2.png"
+  },
+  {
+   "char": "表",
+   "code": "U+8868",
+   "file": "U+8868.png"
+  },
+  {
+   "char": "表",
+   "code": "U+8868",
+   "file": "U+8868_v2.png"
+  },
+  {
+   "char": "间",
+   "code": "U+95F4",
+   "file": "U+95F4.png"
+  },
+  {
+   "char": "间",
+   "code": "U+95F4",
+   "file": "U+95F4_v2.png"
+  },
+  {
+   "char": "样",
+   "code": "U+6837",
+   "file": "U+6837.png"
+  },
+  {
+   "char": "样",
+   "code": "U+6837",
+   "file": "U+6837_v2.png"
+  },
+  {
+   "char": "与",
+   "code": "U+4E0E",
+   "file": "U+4E0E.png"
+  },
+  {
+   "char": "与",
+   "code": "U+4E0E",
+   "file": "U+4E0E_v2.png"
+  },
+  {
+   "char": "关",
+   "code": "U+5173",
+   "file": "U+5173.png"
+  },
+  {
+   "char": "关",
+   "code": "U+5173",
+   "file": "U+5173_v2.png"
+  },
+  {
+   "char": "各",
+   "code": "U+5404",
+   "file": "U+5404.png"
+  },
+  {
+   "char": "各",
+   "code": "U+5404",
+   "file": "U+5404_v2.png"
+  },
+  {
+   "char": "重",
+   "code": "U+91CD",
+   "file": "U+91CD.png"
+  },
+  {
+   "char": "重",
+   "code": "U+91CD",
+   "file": "U+91CD_v2.png"
+  },
+  {
+   "char": "新",
+   "code": "U+65B0",
+   "file": "U+65B0.png"
+  },
+  {
+   "char": "新",
+   "code": "U+65B0",
+   "file": "U+65B0_v2.png"
+  },
+  {
+   "char": "线",
+   "code": "U+7EBF",
+   "file": "U+7EBF.png"
+  },
+  {
+   "char": "线",
+   "code": "U+7EBF",
+   "file": "U+7EBF_v2.png"
+  },
+  {
+   "char": "内",
+   "code": "U+5185",
+   "file": "U+5185.png"
+  },
+  {
+   "char": "内",
+   "code": "U+5185",
+   "file": "U+5185_v2.png"
+  },
+  {
+   "char": "数",
+   "code": "U+6570",
+   "file": "U+6570.png"
+  },
+  {
+   "char": "数",
+   "code": "U+6570",
+   "file": "U+6570_v2.png"
+  },
+  {
+   "char": "正",
+   "code": "U+6B63",
+   "file": "U+6B63.png"
+  },
+  {
+   "char": "正",
+   "code": "U+6B63",
+   "file": "U+6B63_v2.png"
+  },
+  {
+   "char": "心",
+   "code": "U+5FC3",
+   "file": "U+5FC3.png"
+  },
+  {
+   "char": "心",
+   "code": "U+5FC3",
+   "file": "U+5FC3_v2.png"
+  },
+  {
+   "char": "反",
+   "code": "U+53CD",
+   "file": "U+53CD.png"
+  },
+  {
+   "char": "反",
+   "code": "U+53CD",
+   "file": "U+53CD_v2.png"
+  },
+  {
+   "char": "你",
+   "code": "U+4F60",
+   "file": "U+4F60.png"
+  },
+  {
+   "char": "你",
+   "code": "U+4F60",
+   "file": "U+4F60_v2.png"
+  },
+  {
+   "char": "明",
+   "code": "U+660E",
+   "file": "U+660E.png"
+  },
+  {
+   "char": "明",
+   "code": "U+660E",
+   "file": "U+660E_v2.png"
+  },
+  {
+   "char": "看",
+   "code": "U+770B",
+   "file": "U+770B.png"
+  },
+  {
+   "char": "看",
+   "code": "U+770B",
+   "file": "U+770B_v2.png"
+  },
+  {
+   "char": "原",
+   "code": "U+539F",
+   "file": "U+539F.png"
+  },
+  {
+   "char": "原",
+   "code": "U+539F",
+   "file": "U+539F_v2.png"
+  },
+  {
+   "char": "又",
+   "code": "U+53C8",
+   "file": "U+53C8.png"
+  },
+  {
+   "char": "又",
+   "code": "U+53C8",
+   "file": "U+53C8_v2.png"
+  },
+  {
+   "char": "么",
+   "code": "U+4E48",
+   "file": "U+4E48.png"
+  },
+  {
+   "char": "么",
+   "code": "U+4E48",
+   "file": "U+4E48_v2.png"
+  },
+  {
+   "char": "利",
+   "code": "U+5229",
+   "file": "U+5229.png"
+  },
+  {
+   "char": "利",
+   "code": "U+5229",
+   "file": "U+5229_v2.png"
+  },
+  {
+   "char": "比",
+   "code": "U+6BD4",
+   "file": "U+6BD4.png"
+  },
+  {
+   "char": "比",
+   "code": "U+6BD4",
+   "file": "U+6BD4_v2.png"
+  },
+  {
+   "char": "或",
+   "code": "U+6216",
+   "file": "U+6216.png"
+  },
+  {
+   "char": "或",
+   "code": "U+6216",
+   "file": "U+6216_v2.png"
+  },
+  {
+   "char": "但",
+   "code": "U+4F46",
+   "file": "U+4F46.png"
+  },
+  {
+   "char": "但",
+   "code": "U+4F46",
+   "file": "U+4F46_v2.png"
+  },
+  {
+   "char": "质",
+   "code": "U+8D28",
+   "file": "U+8D28.png"
+  },
+  {
+   "char": "质",
+   "code": "U+8D28",
+   "file": "U+8D28_v2.png"
+  },
+  {
+   "char": "气",
+   "code": "U+6C14",
+   "file": "U+6C14.png"
+  },
+  {
+   "char": "气",
+   "code": "U+6C14",
+   "file": "U+6C14_v2.png"
+  },
+  {
+   "char": "第",
+   "code": "U+7B2C",
+   "file": "U+7B2C.png"
+  },
+  {
+   "char": "第",
+   "code": "U+7B2C",
+   "file": "U+7B2C_v2.png"
+  },
+  {
+   "char": "向",
+   "code": "U+5411",
+   "file": "U+5411.png"
+  },
+  {
+   "char": "向",
+   "code": "U+5411",
+   "file": "U+5411_v2.png"
+  },
+  {
+   "char": "道",
+   "code": "U+9053",
+   "file": "U+9053.png"
+  },
+  {
+   "char": "道",
+   "code": "U+9053",
+   "file": "U+9053_v2.png"
+  },
+  {
+   "char": "命",
+   "code": "U+547D",
+   "file": "U+547D.png"
+  },
+  {
+   "char": "命",
+   "code": "U+547D",
+   "file": "U+547D_v2.png"
+  },
+  {
+   "char": "此",
+   "code": "U+6B64",
+   "file": "U+6B64.png"
+  },
+  {
+   "char": "此",
+   "code": "U+6B64",
+   "file": "U+6B64_v2.png"
+  },
+  {
+   "char": "变",
+   "code": "U+53D8",
+   "file": "U+53D8.png"
+  },
+  {
+   "char": "变",
+   "code": "U+53D8",
+   "file": "U+53D8_v2.png"
+  },
+  {
+   "char": "只",
+   "code": "U+53EA",
+   "file": "U+53EA.png"
+  },
+  {
+   "char": "只",
+   "code": "U+53EA",
+   "file": "U+53EA_v2.png"
+  },
+  {
+   "char": "没",
+   "code": "U+6CA1",
+   "file": "U+6CA1.png"
+  },
+  {
+   "char": "没",
+   "code": "U+6CA1",
+   "file": "U+6CA1_v2.png"
+  },
+  {
+   "char": "结",
+   "code": "U+7ED3",
+   "file": "U+7ED3.png"
+  },
+  {
+   "char": "结",
+   "code": "U+7ED3",
+   "file": "U+7ED3_v2.png"
+  },
+  {
+   "char": "解",
+   "code": "U+89E3",
+   "file": "U+89E3.png"
+  },
+  {
+   "char": "解",
+   "code": "U+89E3",
+   "file": "U+89E3_v2.png"
+  },
+  {
+   "char": "问",
+   "code": "U+95EE",
+   "file": "U+95EE.png"
+  },
+  {
+   "char": "问",
+   "code": "U+95EE",
+   "file": "U+95EE_v2.png"
+  },
+  {
+   "char": "意",
+   "code": "U+610F",
+   "file": "U+610F.png"
+  },
+  {
+   "char": "意",
+   "code": "U+610F",
+   "file": "U+610F_v2.png"
+  },
+  {
+   "char": "建",
+   "code": "U+5EFA",
+   "file": "U+5EFA.png"
+  },
+  {
+   "char": "建",
+   "code": "U+5EFA",
+   "file": "U+5EFA_v2.png"
+  },
+  {
+   "char": "月",
+   "code": "U+6708",
+   "file": "U+6708.png"
+  },
+  {
+   "char": "月",
+   "code": "U+6708",
+   "file": "U+6708_v2.png"
+  },
+  {
+   "char": "公",
+   "code": "U+516C",
+   "file": "U+516C.png"
+  },
+  {
+   "char": "公",
+   "code": "U+516C",
+   "file": "U+516C_v2.png"
+  },
+  {
+   "char": "无",
+   "code": "U+65E0",
+   "file": "U+65E0.png"
+  },
+  {
+   "char": "无",
+   "code": "U+65E0",
+   "file": "U+65E0_v2.png"
+  },
+  {
+   "char": "系",
+   "code": "U+7CFB",
+   "file": "U+7CFB.png"
+  },
+  {
+   "char": "系",
+   "code": "U+7CFB",
+   "file": "U+7CFB_v2.png"
+  },
+  {
+   "char": "军",
+   "code": "U+519B",
+   "file": "U+519B.png"
+  },
+  {
+   "char": "军",
+   "code": "U+519B",
+   "file": "U+519B_v2.png"
+  },
+  {
+   "char": "很",
+   "code": "U+5F88",
+   "file": "U+5F88.png"
+  },
+  {
+   "char": "很",
+   "code": "U+5F88",
+   "file": "U+5F88_v2.png"
+  },
+  {
+   "char": "情",
+   "code": "U+60C5",
+   "file": "U+60C5.png"
+  },
+  {
+   "char": "情",
+   "code": "U+60C5",
+   "file": "U+60C5_v2.png"
+  },
+  {
+   "char": "者",
+   "code": "U+8005",
+   "file": "U+8005.png"
+  },
+  {
+   "char": "者",
+   "code": "U+8005",
+   "file": "U+8005_v2.png"
+  },
+  {
+   "char": "最",
+   "code": "U+6700",
+   "file": "U+6700.png"
+  },
+  {
+   "char": "最",
+   "code": "U+6700",
+   "file": "U+6700_v2.png"
+  },
+  {
+   "char": "立",
+   "code": "U+7ACB",
+   "file": "U+7ACB.png"
+  },
+  {
+   "char": "立",
+   "code": "U+7ACB",
+   "file": "U+7ACB_v2.png"
+  },
+  {
+   "char": "代",
+   "code": "U+4EE3",
+   "file": "U+4EE3.png"
+  },
+  {
+   "char": "代",
+   "code": "U+4EE3",
+   "file": "U+4EE3_v2.png"
+  },
+  {
+   "char": "想",
+   "code": "U+60F3",
+   "file": "U+60F3.png"
+  },
+  {
+   "char": "想",
+   "code": "U+60F3",
+   "file": "U+60F3_v2.png"
+  },
+  {
+   "char": "已",
+   "code": "U+5DF2",
+   "file": "U+5DF2.png"
+  },
+  {
+   "char": "已",
+   "code": "U+5DF2",
+   "file": "U+5DF2_v2.png"
+  },
+  {
+   "char": "通",
+   "code": "U+901A",
+   "file": "U+901A.png"
+  },
+  {
+   "char": "通",
+   "code": "U+901A",
+   "file": "U+901A_v2.png"
+  },
+  {
+   "char": "并",
+   "code": "U+5E76",
+   "file": "U+5E76.png"
+  },
+  {
+   "char": "并",
+   "code": "U+5E76",
+   "file": "U+5E76_v2.png"
+  },
+  {
+   "char": "提",
+   "code": "U+63D0",
+   "file": "U+63D0.png"
+  },
+  {
+   "char": "提",
+   "code": "U+63D0",
+   "file": "U+63D0_v2.png"
+  },
+  {
+   "char": "直",
+   "code": "U+76F4",
+   "file": "U+76F4.png"
+  },
+  {
+   "char": "直",
+   "code": "U+76F4",
+   "file": "U+76F4_v2.png"
+  },
+  {
+   "char": "题",
+   "code": "U+9898",
+   "file": "U+9898.png"
+  },
+  {
+   "char": "题",
+   "code": "U+9898",
+   "file": "U+9898_v2.png"
+  },
+  {
+   "char": "，",
+   "code": "U+FF0C",
+   "file": "U+FF0C.png"
+  },
+  {
+   "char": "，",
+   "code": "U+FF0C",
+   "file": "U+FF0C_v2.png"
+  },
+  {
+   "char": "。",
+   "code": "U+3002",
+   "file": "U+3002.png"
+  },
+  {
+   "char": "。",
+   "code": "U+3002",
+   "file": "U+3002_v2.png"
+  },
+  {
+   "char": "！",
+   "code": "U+FF01",
+   "file": "U+FF01.png"
+  },
+  {
+   "char": "！",
+   "code": "U+FF01",
+   "file": "U+FF01_v2.png"
+  },
+  {
+   "char": "？",
+   "code": "U+FF1F",
+   "file": "U+FF1F.png"
+  },
+  {
+   "char": "？",
+   "code": "U+FF1F",
+   "file": "U+FF1F_v2.png"
+  },
+  {
+   "char": "；",
+   "code": "U+FF1B",
+   "file": "U+FF1B.png"
+  },
+  {
+   "char": "；",
+   "code": "U+FF1B",
+   "file": "U+FF1B_v2.png"
+  },
+  {
+   "char": "：",
+   "code": "U+FF1A",
+   "file": "U+FF1A.png"
+  },
+  {
+   "char": "、",
+   "code": "U+3001",
+   "file": "U+3001.png"
+  },
+  {
+   "char": "、",
+   "code": "U+3001",
+   "file": "U+3001_v2.png"
+  },
+  {
+   "char": "”",
+   "code": "U+201D",
+   "file": "U+201D.png"
+  },
+  {
+   "char": "”",
+   "code": "U+201D",
+   "file": "U+201D_v2.png"
+  },
+  {
+   "char": "‘",
+   "code": "U+2018",
+   "file": "U+2018.png"
+  },
+  {
+   "char": "‘",
+   "code": "U+2018",
+   "file": "U+2018_v2.png"
+  },
+  {
+   "char": "’",
+   "code": "U+2019",
+   "file": "U+2019.png"
+  },
+  {
+   "char": "’",
+   "code": "U+2019",
+   "file": "U+2019_v2.png"
+  },
+  {
+   "char": "（",
+   "code": "U+FF08",
+   "file": "U+FF08.png"
+  },
+  {
+   "char": "（",
+   "code": "U+FF08",
+   "file": "U+FF08_v2.png"
+  },
+  {
+   "char": "）",
+   "code": "U+FF09",
+   "file": "U+FF09.png"
+  },
+  {
+   "char": "）",
+   "code": "U+FF09",
+   "file": "U+FF09_v2.png"
+  },
+  {
+   "char": "…",
+   "code": "U+2026",
+   "file": "U+2026.png"
+  },
+  {
+   "char": "…",
+   "code": "U+2026",
+   "file": "U+2026_v2.png"
+  },
+  {
+   "char": "—",
+   "code": "U+2014",
+   "file": "U+2014.png"
+  },
+  {
+   "char": "—",
+   "code": "U+2014",
+   "file": "U+2014_v2.png"
+  },
+  {
+   "char": "!",
+   "code": "U+0021",
+   "file": "U+0021.png"
+  },
+  {
+   "char": "!",
+   "code": "U+0021",
+   "file": "U+0021_v2.png"
+  },
+  {
+   "char": "\"",
+   "code": "U+0022",
+   "file": "U+0022.png"
+  },
+  {
+   "char": "\"",
+   "code": "U+0022",
+   "file": "U+0022_v2.png"
+  },
+  {
+   "char": "#",
+   "code": "U+0023",
+   "file": "U+0023.png"
+  },
+  {
+   "char": "#",
+   "code": "U+0023",
+   "file": "U+0023_v2.png"
+  },
+  {
+   "char": "$",
+   "code": "U+0024",
+   "file": "U+0024.png"
+  },
+  {
+   "char": "$",
+   "code": "U+0024",
+   "file": "U+0024_v2.png"
+  },
+  {
+   "char": "%",
+   "code": "U+0025",
+   "file": "U+0025.png"
+  },
+  {
+   "char": "%",
+   "code": "U+0025",
+   "file": "U+0025_v2.png"
+  },
+  {
+   "char": "&",
+   "code": "U+0026",
+   "file": "U+0026.png"
+  },
+  {
+   "char": "&",
+   "code": "U+0026",
+   "file": "U+0026_v2.png"
+  },
+  {
+   "char": "'",
+   "code": "U+0027",
+   "file": "U+0027.png"
+  },
+  {
+   "char": "'",
+   "code": "U+0027",
+   "file": "U+0027_v2.png"
+  },
+  {
+   "char": "(",
+   "code": "U+0028",
+   "file": "U+0028.png"
+  },
+  {
+   "char": "(",
+   "code": "U+0028",
+   "file": "U+0028_v2.png"
+  },
+  {
+   "char": ")",
+   "code": "U+0029",
+   "file": "U+0029.png"
+  },
+  {
+   "char": ")",
+   "code": "U+0029",
+   "file": "U+0029_v2.png"
+  },
+  {
+   "char": "*",
+   "code": "U+002A",
+   "file": "U+002A.png"
+  },
+  {
+   "char": "*",
+   "code": "U+002A",
+   "file": "U+002A_v2.png"
+  },
+  {
+   "char": "+",
+   "code": "U+002B",
+   "file": "U+002B.png"
+  },
+  {
+   "char": "+",
+   "code": "U+002B",
+   "file": "U+002B_v2.png"
+  },
+  {
+   "char": ",",
+   "code": "U+002C",
+   "file": "U+002C.png"
+  },
+  {
+   "char": ",",
+   "code": "U+002C",
+   "file": "U+002C_v2.png"
+  },
+  {
+   "char": "-",
+   "code": "U+002D",
+   "file": "U+002D.png"
+  },
+  {
+   "char": "-",
+   "code": "U+002D",
+   "file": "U+002D_v2.png"
+  },
+  {
+   "char": "/",
+   "code": "U+002F",
+   "file": "U+002F.png"
+  },
+  {
+   "char": "/",
+   "code": "U+002F",
+   "file": "U+002F_v2.png"
+  },
+  {
+   "char": "0",
+   "code": "U+0030",
+   "file": "U+0030.png"
+  },
+  {
+   "char": "0",
+   "code": "U+0030",
+   "file": "U+0030_v2.png"
+  },
+  {
+   "char": "1",
+   "code": "U+0031",
+   "file": "U+0031.png"
+  },
+  {
+   "char": "1",
+   "code": "U+0031",
+   "file": "U+0031_v2.png"
+  },
+  {
+   "char": "2",
+   "code": "U+0032",
+   "file": "U+0032.png"
+  },
+  {
+   "char": "2",
+   "code": "U+0032",
+   "file": "U+0032_v2.png"
+  },
+  {
+   "char": "3",
+   "code": "U+0033",
+   "file": "U+0033.png"
+  },
+  {
+   "char": "3",
+   "code": "U+0033",
+   "file": "U+0033_v2.png"
+  },
+  {
+   "char": "4",
+   "code": "U+0034",
+   "file": "U+0034.png"
+  },
+  {
+   "char": "4",
+   "code": "U+0034",
+   "file": "U+0034_v2.png"
+  },
+  {
+   "char": "5",
+   "code": "U+0035",
+   "file": "U+0035.png"
+  },
+  {
+   "char": "5",
+   "code": "U+0035",
+   "file": "U+0035_v2.png"
+  },
+  {
+   "char": "6",
+   "code": "U+0036",
+   "file": "U+0036.png"
+  },
+  {
+   "char": "6",
+   "code": "U+0036",
+   "file": "U+0036_v2.png"
+  },
+  {
+   "char": "7",
+   "code": "U+0037",
+   "file": "U+0037.png"
+  },
+  {
+   "char": "7",
+   "code": "U+0037",
+   "file": "U+0037_v2.png"
+  },
+  {
+   "char": "8",
+   "code": "U+0038",
+   "file": "U+0038.png"
+  },
+  {
+   "char": "8",
+   "code": "U+0038",
+   "file": "U+0038_v2.png"
+  },
+  {
+   "char": "9",
+   "code": "U+0039",
+   "file": "U+0039.png"
+  },
+  {
+   "char": "9",
+   "code": "U+0039",
+   "file": "U+0039_v2.png"
+  },
+  {
+   "char": ";",
+   "code": "U+003B",
+   "file": "U+003B.png"
+  },
+  {
+   "char": ";",
+   "code": "U+003B",
+   "file": "U+003B_v2.png"
+  },
+  {
+   "char": "<",
+   "code": "U+003C",
+   "file": "U+003C.png"
+  },
+  {
+   "char": "<",
+   "code": "U+003C",
+   "file": "U+003C_v2.png"
+  },
+  {
+   "char": "=",
+   "code": "U+003D",
+   "file": "U+003D.png"
+  },
+  {
+   "char": "=",
+   "code": "U+003D",
+   "file": "U+003D_v2.png"
+  },
+  {
+   "char": ">",
+   "code": "U+003E",
+   "file": "U+003E.png"
+  },
+  {
+   "char": ">",
+   "code": "U+003E",
+   "file": "U+003E_v2.png"
+  },
+  {
+   "char": "?",
+   "code": "U+003F",
+   "file": "U+003F.png"
+  },
+  {
+   "char": "?",
+   "code": "U+003F",
+   "file": "U+003F_v2.png"
+  },
+  {
+   "char": "@",
+   "code": "U+0040",
+   "file": "U+0040.png"
+  },
+  {
+   "char": "@",
+   "code": "U+0040",
+   "file": "U+0040_v2.png"
+  },
+  {
+   "char": "A",
+   "code": "U+0041",
+   "file": "U+0041.png"
+  },
+  {
+   "char": "A",
+   "code": "U+0041",
+   "file": "U+0041_v2.png"
+  },
+  {
+   "char": "B",
+   "code": "U+0042",
+   "file": "U+0042.png"
+  },
+  {
+   "char": "B",
+   "code": "U+0042",
+   "file": "U+0042_v2.png"
+  },
+  {
+   "char": "C",
+   "code": "U+0043",
+   "file": "U+0043.png"
+  },
+  {
+   "char": "C",
+   "code": "U+0043",
+   "file": "U+0043_v2.png"
+  },
+  {
+   "char": "D",
+   "code": "U+0044",
+   "file": "U+0044.png"
+  },
+  {
+   "char": "D",
+   "code": "U+0044",
+   "file": "U+0044_v2.png"
+  },
+  {
+   "char": "E",
+   "code": "U+0045",
+   "file": "U+0045.png"
+  },
+  {
+   "char": "E",
+   "code": "U+0045",
+   "file": "U+0045_v2.png"
+  },
+  {
+   "char": "F",
+   "code": "U+0046",
+   "file": "U+0046.png"
+  },
+  {
+   "char": "F",
+   "code": "U+0046",
+   "file": "U+0046_v2.png"
+  },
+  {
+   "char": "G",
+   "code": "U+0047",
+   "file": "U+0047.png"
+  },
+  {
+   "char": "G",
+   "code": "U+0047",
+   "file": "U+0047_v2.png"
+  },
+  {
+   "char": "H",
+   "code": "U+0048",
+   "file": "U+0048.png"
+  },
+  {
+   "char": "H",
+   "code": "U+0048",
+   "file": "U+0048_v2.png"
+  },
+  {
+   "char": "I",
+   "code": "U+0049",
+   "file": "U+0049.png"
+  },
+  {
+   "char": "I",
+   "code": "U+0049",
+   "file": "U+0049_v2.png"
+  },
+  {
+   "char": "J",
+   "code": "U+004A",
+   "file": "U+004A.png"
+  },
+  {
+   "char": "J",
+   "code": "U+004A",
+   "file": "U+004A_v2.png"
+  },
+  {
+   "char": "K",
+   "code": "U+004B",
+   "file": "U+004B.png"
+  },
+  {
+   "char": "K",
+   "code": "U+004B",
+   "file": "U+004B_v2.png"
+  },
+  {
+   "char": "L",
+   "code": "U+004C",
+   "file": "U+004C.png"
+  },
+  {
+   "char": "L",
+   "code": "U+004C",
+   "file": "U+004C_v2.png"
+  },
+  {
+   "char": "M",
+   "code": "U+004D",
+   "file": "U+004D.png"
+  },
+  {
+   "char": "M",
+   "code": "U+004D",
+   "file": "U+004D_v2.png"
+  },
+  {
+   "char": "N",
+   "code": "U+004E",
+   "file": "U+004E.png"
+  },
+  {
+   "char": "N",
+   "code": "U+004E",
+   "file": "U+004E_v2.png"
+  },
+  {
+   "char": "O",
+   "code": "U+004F",
+   "file": "U+004F.png"
+  },
+  {
+   "char": "O",
+   "code": "U+004F",
+   "file": "U+004F_v2.png"
+  },
+  {
+   "char": "P",
+   "code": "U+0050",
+   "file": "U+0050.png"
+  },
+  {
+   "char": "P",
+   "code": "U+0050",
+   "file": "U+0050_v2.png"
+  },
+  {
+   "char": "Q",
+   "code": "U+0051",
+   "file": "U+0051.png"
+  },
+  {
+   "char": "Q",
+   "code": "U+0051",
+   "file": "U+0051_v2.png"
+  },
+  {
+   "char": "R",
+   "code": "U+0052",
+   "file": "U+0052.png"
+  },
+  {
+   "char": "R",
+   "code": "U+0052",
+   "file": "U+0052_v2.png"
+  },
+  {
+   "char": "S",
+   "code": "U+0053",
+   "file": "U+0053.png"
+  },
+  {
+   "char": "S",
+   "code": "U+0053",
+   "file": "U+0053_v2.png"
+  },
+  {
+   "char": "T",
+   "code": "U+0054",
+   "file": "U+0054.png"
+  },
+  {
+   "char": "T",
+   "code": "U+0054",
+   "file": "U+0054_v2.png"
+  },
+  {
+   "char": "U",
+   "code": "U+0055",
+   "file": "U+0055.png"
+  },
+  {
+   "char": "U",
+   "code": "U+0055",
+   "file": "U+0055_v2.png"
+  },
+  {
+   "char": "V",
+   "code": "U+0056",
+   "file": "U+0056.png"
+  },
+  {
+   "char": "V",
+   "code": "U+0056",
+   "file": "U+0056_v2.png"
+  },
+  {
+   "char": "W",
+   "code": "U+0057",
+   "file": "U+0057.png"
+  },
+  {
+   "char": "W",
+   "code": "U+0057",
+   "file": "U+0057_v2.png"
+  },
+  {
+   "char": "X",
+   "code": "U+0058",
+   "file": "U+0058.png"
+  },
+  {
+   "char": "X",
+   "code": "U+0058",
+   "file": "U+0058_v2.png"
+  },
+  {
+   "char": "Y",
+   "code": "U+0059",
+   "file": "U+0059.png"
+  },
+  {
+   "char": "Y",
+   "code": "U+0059",
+   "file": "U+0059_v2.png"
+  },
+  {
+   "char": "Z",
+   "code": "U+005A",
+   "file": "U+005A.png"
+  },
+  {
+   "char": "Z",
+   "code": "U+005A",
+   "file": "U+005A_v2.png"
+  },
+  {
+   "char": "[",
+   "code": "U+005B",
+   "file": "U+005B.png"
+  },
+  {
+   "char": "[",
+   "code": "U+005B",
+   "file": "U+005B_v2.png"
+  },
+  {
+   "char": "\\",
+   "code": "U+005C",
+   "file": "U+005C.png"
+  },
+  {
+   "char": "\\",
+   "code": "U+005C",
+   "file": "U+005C_v2.png"
+  },
+  {
+   "char": "]",
+   "code": "U+005D",
+   "file": "U+005D.png"
+  },
+  {
+   "char": "]",
+   "code": "U+005D",
+   "file": "U+005D_v2.png"
+  },
+  {
+   "char": "^",
+   "code": "U+005E",
+   "file": "U+005E.png"
+  },
+  {
+   "char": "^",
+   "code": "U+005E",
+   "file": "U+005E_v2.png"
+  },
+  {
+   "char": "_",
+   "code": "U+005F",
+   "file": "U+005F.png"
+  },
+  {
+   "char": "_",
+   "code": "U+005F",
+   "file": "U+005F_v2.png"
+  },
+  {
+   "char": "`",
+   "code": "U+0060",
+   "file": "U+0060.png"
+  },
+  {
+   "char": "`",
+   "code": "U+0060",
+   "file": "U+0060_v2.png"
+  },
+  {
+   "char": "a",
+   "code": "U+0061",
+   "file": "U+0061.png"
+  },
+  {
+   "char": "a",
+   "code": "U+0061",
+   "file": "U+0061_v2.png"
+  },
+  {
+   "char": "b",
+   "code": "U+0062",
+   "file": "U+0062.png"
+  },
+  {
+   "char": "b",
+   "code": "U+0062",
+   "file": "U+0062_v2.png"
+  },
+  {
+   "char": "c",
+   "code": "U+0063",
+   "file": "U+0063.png"
+  },
+  {
+   "char": "c",
+   "code": "U+0063",
+   "file": "U+0063_v2.png"
+  },
+  {
+   "char": "d",
+   "code": "U+0064",
+   "file": "U+0064.png"
+  },
+  {
+   "char": "d",
+   "code": "U+0064",
+   "file": "U+0064_v2.png"
+  },
+  {
+   "char": "e",
+   "code": "U+0065",
+   "file": "U+0065.png"
+  },
+  {
+   "char": "e",
+   "code": "U+0065",
+   "file": "U+0065_v2.png"
+  },
+  {
+   "char": "f",
+   "code": "U+0066",
+   "file": "U+0066.png"
+  },
+  {
+   "char": "f",
+   "code": "U+0066",
+   "file": "U+0066_v2.png"
+  },
+  {
+   "char": "g",
+   "code": "U+0067",
+   "file": "U+0067.png"
+  },
+  {
+   "char": "g",
+   "code": "U+0067",
+   "file": "U+0067_v2.png"
+  },
+  {
+   "char": "h",
+   "code": "U+0068",
+   "file": "U+0068.png"
+  },
+  {
+   "char": "h",
+   "code": "U+0068",
+   "file": "U+0068_v2.png"
+  },
+  {
+   "char": "i",
+   "code": "U+0069",
+   "file": "U+0069.png"
+  },
+  {
+   "char": "i",
+   "code": "U+0069",
+   "file": "U+0069_v2.png"
+  },
+  {
+   "char": "j",
+   "code": "U+006A",
+   "file": "U+006A.png"
+  },
+  {
+   "char": "j",
+   "code": "U+006A",
+   "file": "U+006A_v2.png"
+  },
+  {
+   "char": "k",
+   "code": "U+006B",
+   "file": "U+006B.png"
+  },
+  {
+   "char": "k",
+   "code": "U+006B",
+   "file": "U+006B_v2.png"
+  },
+  {
+   "char": "l",
+   "code": "U+006C",
+   "file": "U+006C.png"
+  },
+  {
+   "char": "l",
+   "code": "U+006C",
+   "file": "U+006C_v2.png"
+  },
+  {
+   "char": "m",
+   "code": "U+006D",
+   "file": "U+006D.png"
+  },
+  {
+   "char": "m",
+   "code": "U+006D",
+   "file": "U+006D_v2.png"
+  },
+  {
+   "char": "n",
+   "code": "U+006E",
+   "file": "U+006E.png"
+  },
+  {
+   "char": "n",
+   "code": "U+006E",
+   "file": "U+006E_v2.png"
+  },
+  {
+   "char": "o",
+   "code": "U+006F",
+   "file": "U+006F.png"
+  },
+  {
+   "char": "o",
+   "code": "U+006F",
+   "file": "U+006F_v2.png"
+  },
+  {
+   "char": "p",
+   "code": "U+0070",
+   "file": "U+0070.png"
+  },
+  {
+   "char": "p",
+   "code": "U+0070",
+   "file": "U+0070_v2.png"
+  },
+  {
+   "char": "q",
+   "code": "U+0071",
+   "file": "U+0071.png"
+  },
+  {
+   "char": "q",
+   "code": "U+0071",
+   "file": "U+0071_v2.png"
+  },
+  {
+   "char": "r",
+   "code": "U+0072",
+   "file": "U+0072.png"
+  },
+  {
+   "char": "r",
+   "code": "U+0072",
+   "file": "U+0072_v2.png"
+  },
+  {
+   "char": "s",
+   "code": "U+0073",
+   "file": "U+0073.png"
+  },
+  {
+   "char": "s",
+   "code": "U+0073",
+   "file": "U+0073_v2.png"
+  },
+  {
+   "char": "t",
+   "code": "U+0074",
+   "file": "U+0074.png"
+  },
+  {
+   "char": "t",
+   "code": "U+0074",
+   "file": "U+0074_v2.png"
+  },
+  {
+   "char": "u",
+   "code": "U+0075",
+   "file": "U+0075.png"
+  },
+  {
+   "char": "u",
+   "code": "U+0075",
+   "file": "U+0075_v2.png"
+  },
+  {
+   "char": "v",
+   "code": "U+0076",
+   "file": "U+0076.png"
+  },
+  {
+   "char": "v",
+   "code": "U+0076",
+   "file": "U+0076_v2.png"
+  },
+  {
+   "char": "w",
+   "code": "U+0077",
+   "file": "U+0077.png"
+  },
+  {
+   "char": "w",
+   "code": "U+0077",
+   "file": "U+0077_v2.png"
+  },
+  {
+   "char": "x",
+   "code": "U+0078",
+   "file": "U+0078.png"
+  },
+  {
+   "char": "x",
+   "code": "U+0078",
+   "file": "U+0078_v2.png"
+  },
+  {
+   "char": "y",
+   "code": "U+0079",
+   "file": "U+0079.png"
+  },
+  {
+   "char": "y",
+   "code": "U+0079",
+   "file": "U+0079_v2.png"
+  },
+  {
+   "char": "z",
+   "code": "U+007A",
+   "file": "U+007A.png"
+  },
+  {
+   "char": "z",
+   "code": "U+007A",
+   "file": "U+007A_v2.png"
+  },
+  {
+   "char": "{",
+   "code": "U+007B",
+   "file": "U+007B.png"
+  },
+  {
+   "char": "{",
+   "code": "U+007B",
+   "file": "U+007B_v2.png"
+  },
+  {
+   "char": "|",
+   "code": "U+007C",
+   "file": "U+007C.png"
+  },
+  {
+   "char": "|",
+   "code": "U+007C",
+   "file": "U+007C_v2.png"
+  },
+  {
+   "char": "}",
+   "code": "U+007D",
+   "file": "U+007D.png"
+  },
+  {
+   "char": "}",
+   "code": "U+007D",
+   "file": "U+007D_v2.png"
+  },
+  {
+   "char": "~",
+   "code": "U+007E",
+   "file": "U+007E.png"
+  },
+  {
+   "char": "~",
+   "code": "U+007E",
+   "file": "U+007E_v2.png"
+  },
+  {
+   "char": "市",
+   "code": "U+5E02",
+   "file": "U+5E02.png"
+  },
+  {
+   "char": "场",
+   "code": "U+573A",
+   "file": "U+573A.png"
+  },
+  {
+   "char": "展",
+   "code": "U+5C55",
+   "file": "U+5C55.png"
+  },
+  {
+   "char": "企",
+   "code": "U+4F01",
+   "file": "U+4F01.png"
+  },
+  {
+   "char": "资",
+   "code": "U+8D44",
+   "file": "U+8D44.png"
+  },
+  {
+   "char": "报",
+   "code": "U+62A5",
+   "file": "U+62A5.png"
+  },
+  {
+   "char": "济",
+   "code": "U+6D4E",
+   "file": "U+6D4E.png"
+  },
+  {
+   "char": "长",
+   "code": "U+957F",
+   "file": "U+957F.png"
+  },
+  {
+   "char": "品",
+   "code": "U+54C1",
+   "file": "U+54C1.png"
+  },
+  {
+   "char": "区",
+   "code": "U+533A",
+   "file": "U+533A.png"
+  },
+  {
+   "char": "设",
+   "code": "U+8BBE",
+   "file": "U+8BBE.png"
+  },
+  {
+   "char": "万",
+   "code": "U+4E07",
+   "file": "U+4E07.png"
+  },
+  {
+   "char": "元",
+   "code": "U+5143",
+   "file": "U+5143.png"
+  },
+  {
+   "char": "农",
+   "code": "U+519C",
+   "file": "U+519C.png"
+  },
+  {
+   "char": "员",
+   "code": "U+5458",
+   "file": "U+5458.png"
+  },
+  {
+   "char": "务",
+   "code": "U+52A1",
+   "file": "U+52A1.png"
+  },
+  {
+   "char": "文",
+   "code": "U+6587",
+   "file": "U+6587.png"
+  },
+  {
+   "char": "总",
+   "code": "U+603B",
+   "file": "U+603B.png"
+  },
+  {
+   "char": "改",
+   "code": "U+6539",
+   "file": "U+6539.png"
+  },
+  {
+   "char": "金",
+   "code": "U+91D1",
+   "file": "U+91D1.png"
+  },
+  {
+   "char": "司",
+   "code": "U+53F8",
+   "file": "U+53F8.png"
+  },
+  {
+   "char": "商",
+   "code": "U+5546",
+   "file": "U+5546.png"
+  },
+  {
+   "char": "管",
+   "code": "U+7BA1",
+   "file": "U+7BA1.png"
+  },
+  {
+   "char": "技",
+   "code": "U+6280",
+   "file": "U+6280.png"
+  },
+  {
+   "char": "位",
+   "code": "U+4F4D",
+   "file": "U+4F4D.png"
+  },
+  {
+   "char": "目",
+   "code": "U+76EE",
+   "file": "U+76EE.png"
+  },
+  {
+   "char": "海",
+   "code": "U+6D77",
+   "file": "U+6D77.png"
+  },
+  {
+   "char": "入",
+   "code": "U+5165",
+   "file": "U+5165.png"
+  },
+  {
+   "char": "北",
+   "code": "U+5317",
+   "file": "U+5317.png"
+  },
+  {
+   "char": "保",
+   "code": "U+4FDD",
+   "file": "U+4FDD.png"
+  },
+  {
+   "char": "科",
+   "code": "U+79D1",
+   "file": "U+79D1.png"
+  },
+  {
+   "char": "委",
+   "code": "U+59D4",
+   "file": "U+59D4.png"
+  },
+  {
+   "char": "术",
+   "code": "U+672F",
+   "file": "U+672F.png"
+  },
+  {
+   "char": "次",
+   "code": "U+6B21",
+   "file": "U+6B21.png"
+  },
+  {
+   "char": "将",
+   "code": "U+5C06",
+   "file": "U+5C06.png"
+  },
+  {
+   "char": "增",
+   "code": "U+589E",
+   "file": "U+589E.png"
+  },
+  {
+   "char": "基",
+   "code": "U+57FA",
+   "file": "U+57FA.png"
+  },
+  {
+   "char": "名",
+   "code": "U+540D",
+   "file": "U+540D.png"
+  },
+  {
+   "char": "门",
+   "code": "U+95E8",
+   "file": "U+95E8.png"
+  },
+  {
+   "char": "美",
+   "code": "U+7F8E",
+   "file": "U+7F8E.png"
+  },
+  {
+   "char": "规",
+   "code": "U+89C4",
+   "file": "U+89C4.png"
+  },
+  {
+   "char": "今",
+   "code": "U+4ECA",
+   "file": "U+4ECA.png"
+  },
+  {
+   "char": "记",
+   "code": "U+8BB0",
+   "file": "U+8BB0.png"
+  },
+  {
+   "char": "计",
+   "code": "U+8BA1",
+   "file": "U+8BA1.png"
+  },
+  {
+   "char": "强",
+   "code": "U+5F3A",
+   "file": "U+5F3A.png"
+  },
+  {
+   "char": "办",
+   "code": "U+529E",
+   "file": "U+529E.png"
+  },
+  {
+   "char": "教",
+   "code": "U+6559",
+   "file": "U+6559.png"
+  },
+  {
+   "char": "条",
+   "code": "U+6761",
+   "file": "U+6761.png"
+  },
+  {
+   "char": "达",
+   "code": "U+8FBE",
+   "file": "U+8FBE.png"
+  },
+  {
+   "char": "特",
+   "code": "U+7279",
+   "file": "U+7279.png"
+  },
+  {
+   "char": "革",
+   "code": "U+9769",
+   "file": "U+9769.png"
+  },
+  {
+   "char": "收",
+   "code": "U+6536",
+   "file": "U+6536.png"
+  },
+  {
+   "char": "期",
+   "code": "U+671F",
+   "file": "U+671F.png"
+  },
+  {
+   "char": "程",
+   "code": "U+7A0B",
+   "file": "U+7A0B.png"
+  },
+  {
+   "char": "厂",
+   "code": "U+5382",
+   "file": "U+5382.png"
+  },
+  {
+   "char": "际",
+   "code": "U+9645",
+   "file": "U+9645.png"
+  },
+  {
+   "char": "及",
+   "code": "U+53CA",
+   "file": "U+53CA.png"
+  },
+  {
+   "char": "西",
+   "code": "U+897F",
+   "file": "U+897F.png"
+  },
+  {
+   "char": "口",
+   "code": "U+53E3",
+   "file": "U+53E3.png"
+  },
+  {
+   "char": "京",
+   "code": "U+4EAC",
+   "file": "U+4EAC.png"
+  },
+  {
+   "char": "华",
+   "code": "U+534E",
+   "file": "U+534E.png"
+  },
+  {
+   "char": "任",
+   "code": "U+4EFB",
+   "file": "U+4EFB.png"
+  },
+  {
+   "char": "调",
+   "code": "U+8C03",
+   "file": "U+8C03.png"
+  },
+  {
+   "char": "导",
+   "code": "U+5BFC",
+   "file": "U+5BFC.png"
+  },
+  {
+   "char": "组",
+   "code": "U+7EC4",
+   "file": "U+7EC4.png"
+  },
+  {
+   "char": "东",
+   "code": "U+4E1C",
+   "file": "U+4E1C.png"
+  },
+  {
+   "char": "路",
+   "code": "U+8DEF",
+   "file": "U+8DEF.png"
+  },
+  {
+   "char": "活",
+   "code": "U+6D3B",
+   "file": "U+6D3B.png"
+  },
+  {
+   "char": "广",
+   "code": "U+5E7F",
+   "file": "U+5E7F.png"
+  },
+  {
+   "char": "投",
+   "code": "U+6295",
+   "file": "U+6295.png"
+  },
+  {
+   "char": "决",
+   "code": "U+51B3",
+   "file": "U+51B3.png"
+  },
+  {
+   "char": "交",
+   "code": "U+4EA4",
+   "file": "U+4EA4.png"
+  },
+  {
+   "char": "统",
+   "code": "U+7EDF",
+   "file": "U+7EDF.png"
+  },
+  {
+   "char": "党",
+   "code": "U+515A",
+   "file": "U+515A.png"
+  },
+  {
+   "char": "南",
+   "code": "U+5357",
+   "file": "U+5357.png"
+  },
+  {
+   "char": "安",
+   "code": "U+5B89",
+   "file": "U+5B89.png"
+  },
+  {
+   "char": "领",
+   "code": "U+9886",
+   "file": "U+9886.png"
+  },
+  {
+   "char": "营",
+   "code": "U+8425",
+   "file": "U+8425.png"
+  },
+  {
+   "char": "项",
+   "code": "U+9879",
+   "file": "U+9879.png"
+  },
+  {
+   "char": "议",
+   "code": "U+8BAE",
+   "file": "U+8BAE.png"
+  },
+  {
+   "char": "山",
+   "code": "U+5C71",
+   "file": "U+5C71.png"
+  },
+  {
+   "char": "先",
+   "code": "U+5148",
+   "file": "U+5148.png"
+  },
+  {
+   "char": "车",
+   "code": "U+8F66",
+   "file": "U+8F66.png"
+  },
+  {
+   "char": "价",
+   "code": "U+4EF7",
+   "file": "U+4EF7.png"
+  },
+  {
+   "char": "放",
+   "code": "U+653E",
+   "file": "U+653E.png"
+  },
+  {
+   "char": "世",
+   "code": "U+4E16",
+   "file": "U+4E16.png"
+  },
+  {
+   "char": "共",
+   "code": "U+5171",
+   "file": "U+5171.png"
+  },
+  {
+   "char": "院",
+   "code": "U+9662",
+   "file": "U+9662.png"
+  },
+  {
+   "char": "步",
+   "code": "U+6B65",
+   "file": "U+6B65.png"
+  },
+  {
+   "char": "界",
+   "code": "U+754C",
+   "file": "U+754C.png"
+  },
+  {
+   "char": "集",
+   "code": "U+96C6",
+   "file": "U+96C6.png"
+  },
+  {
+   "char": "持",
+   "code": "U+6301",
+   "file": "U+6301.png"
+  },
+  {
+   "char": "城",
+   "code": "U+57CE",
+   "file": "U+57CE.png"
+  },
+  {
+   "char": "书",
+   "code": "U+4E66",
+   "file": "U+4E66.png"
+  },
+  {
+   "char": "村",
+   "code": "U+6751",
+   "file": "U+6751.png"
+  },
+  {
+   "char": "求",
+   "code": "U+6C42",
+   "file": "U+6C42.png"
+  },
+  {
+   "char": "治",
+   "code": "U+6CBB",
+   "file": "U+6CBB.png"
+  },
+  {
+   "char": "取",
+   "code": "U+53D6",
+   "file": "U+53D6.png"
+  },
+  {
+   "char": "处",
+   "code": "U+5904",
+   "file": "U+5904.png"
+  },
+  {
+   "char": "府",
+   "code": "U+5E9C",
+   "file": "U+5E9C.png"
+  },
+  {
+   "char": "研",
+   "code": "U+7814",
+   "file": "U+7814.png"
+  },
+  {
+   "char": "信",
+   "code": "U+4FE1",
+   "file": "U+4FE1.png"
+  },
+  {
+   "char": "运",
+   "code": "U+8FD0",
+   "file": "U+8FD0.png"
+  },
+  {
+   "char": "县",
+   "code": "U+53BF",
+   "file": "U+53BF.png"
+  },
+  {
+   "char": "件",
+   "code": "U+4EF6",
+   "file": "U+4EF6.png"
+  },
+  {
+   "char": "育",
+   "code": "U+80B2",
+   "file": "U+80B2.png"
+  },
+  {
+   "char": "局",
+   "code": "U+5C40",
+   "file": "U+5C40.png"
+  },
+  {
+   "char": "干",
+   "code": "U+5E72",
+   "file": "U+5E72.png"
+  },
+  {
+   "char": "队",
+   "code": "U+961F",
+   "file": "U+961F.png"
+  },
+  {
+   "char": "团",
+   "code": "U+56E2",
+   "file": "U+56E2.png"
+  },
+  {
+   "char": "造",
+   "code": "U+9020",
+   "file": "U+9020.png"
+  },
+  {
+   "char": "级",
+   "code": "U+7EA7",
+   "file": "U+7EA7.png"
+  },
+  {
+   "char": "标",
+   "code": "U+6807",
+   "file": "U+6807.png"
+  },
+  {
+   "char": "联",
+   "code": "U+8054",
+   "file": "U+8054.png"
+  },
+  {
+   "char": "专",
+   "code": "U+4E13",
+   "file": "U+4E13.png"
+  },
+  {
+   "char": "少",
+   "code": "U+5C11",
+   "file": "U+5C11.png"
+  },
+  {
+   "char": "费",
+   "code": "U+8D39",
+   "file": "U+8D39.png"
+  },
+  {
+   "char": "效",
+   "code": "U+6548",
+   "file": "U+6548.png"
+  },
+  {
+   "char": "据",
+   "code": "U+636E",
+   "file": "U+636E.png"
+  },
+  {
+   "char": "手",
+   "code": "U+624B",
+   "file": "U+624B.png"
+  },
+  {
+   "char": "施",
+   "code": "U+65BD",
+   "file": "U+65BD.png"
+  },
+  {
+   "char": "权",
+   "code": "U+6743",
+   "file": "U+6743.png"
+  },
+  {
+   "char": "江",
+   "code": "U+6C5F",
+   "file": "U+6C5F.png"
+  },
+  {
+   "char": "近",
+   "code": "U+8FD1",
+   "file": "U+8FD1.png"
+  },
+  {
+   "char": "深",
+   "code": "U+6DF1",
+   "file": "U+6DF1.png"
+  },
+  {
+   "char": "更",
+   "code": "U+66F4",
+   "file": "U+66F4.png"
+  },
+  {
+   "char": "认",
+   "code": "U+8BA4",
+   "file": "U+8BA4.png"
+  },
+  {
+   "char": "果",
+   "code": "U+679C",
+   "file": "U+679C.png"
+  },
+  {
+   "char": "格",
+   "code": "U+683C",
+   "file": "U+683C.png"
+  },
+  {
+   "char": "几",
+   "code": "U+51E0",
+   "file": "U+51E0.png"
+  },
+  {
+   "char": "职",
+   "code": "U+804C",
+   "file": "U+804C.png"
+  },
+  {
+   "char": "服",
+   "code": "U+670D",
+   "file": "U+670D.png"
+  },
+  {
+   "char": "台",
+   "code": "U+53F0",
+   "file": "U+53F0.png"
+  },
+  {
+   "char": "式",
+   "code": "U+5F0F",
+   "file": "U+5F0F.png"
+  },
+  {
+   "char": "益",
+   "code": "U+76CA",
+   "file": "U+76CA.png"
+  },
+  {
+   "char": "单",
+   "code": "U+5355",
+   "file": "U+5355.png"
+  },
+  {
+   "char": "被",
+   "code": "U+88AB",
+   "file": "U+88AB.png"
+  },
+  {
+   "char": "亿",
+   "code": "U+4EBF",
+   "file": "U+4EBF.png"
+  },
+  {
+   "char": "老",
+   "code": "U+8001",
+   "file": "U+8001.png"
+  },
+  {
+   "char": "受",
+   "code": "U+53D7",
+   "file": "U+53D7.png"
+  },
+  {
+   "char": "优",
+   "code": "U+4F18",
+   "file": "U+4F18.png"
+  },
+  {
+   "char": "常",
+   "code": "U+5E38",
+   "file": "U+5E38.png"
+  },
+  {
+   "char": "销",
+   "code": "U+9500",
+   "file": "U+9500.png"
+  },
+  {
+   "char": "志",
+   "code": "U+5FD7",
+   "file": "U+5FD7.png"
+  },
+  {
+   "char": "战",
+   "code": "U+6218",
+   "file": "U+6218.png"
+  },
+  {
+   "char": "流",
+   "code": "U+6D41",
+   "file": "U+6D41.png"
+  },
+  {
+   "char": "接",
+   "code": "U+63A5",
+   "file": "U+63A5.png"
+  },
+  {
+   "char": "乡",
+   "code": "U+4E61",
+   "file": "U+4E61.png"
+  },
+  {
+   "char": "头",
+   "code": "U+5934",
+   "file": "U+5934.png"
+  },
+  {
+   "char": "给",
+   "code": "U+7ED9",
+   "file": "U+7ED9.png"
+  },
+  {
+   "char": "至",
+   "code": "U+81F3",
+   "file": "U+81F3.png"
+  },
+  {
+   "char": "难",
+   "code": "U+96BE",
+   "file": "U+96BE.png"
+  },
+  {
+   "char": "观",
+   "code": "U+89C2",
+   "file": "U+89C2.png"
+  },
+  {
+   "char": "指",
+   "code": "U+6307",
+   "file": "U+6307.png"
+  },
+  {
+   "char": "创",
+   "code": "U+521B",
+   "file": "U+521B.png"
+  },
+  {
+   "char": "证",
+   "code": "U+8BC1",
+   "file": "U+8BC1.png"
+  },
+  {
+   "char": "织",
+   "code": "U+7EC7",
+   "file": "U+7EC7.png"
+  },
+  {
+   "char": "论",
+   "code": "U+8BBA",
+   "file": "U+8BBA.png"
+  },
+  {
+   "char": "别",
+   "code": "U+522B",
+   "file": "U+522B.png"
+  },
+  {
+   "char": "五",
+   "code": "U+4E94",
+   "file": "U+4E94.png"
+  },
+  {
+   "char": "协",
+   "code": "U+534F",
+   "file": "U+534F.png"
+  },
+  {
+   "char": "风",
+   "code": "U+98CE",
+   "file": "U+98CE.png"
+  },
+  {
+   "char": "批",
+   "code": "U+6279",
+   "file": "U+6279.png"
+  },
+  {
+   "char": "见",
+   "code": "U+89C1",
+   "file": "U+89C1.png"
+  },
+  {
+   "char": "究",
+   "code": "U+7A76",
+   "file": "U+7A76.png"
+  },
+  {
+   "char": "支",
+   "code": "U+652F",
+   "file": "U+652F.png"
+  },
+  {
+   "char": "查",
+   "code": "U+67E5",
+   "file": "U+67E5.png"
+  },
+  {
+   "char": "张",
+   "code": "U+5F20",
+   "file": "U+5F20.png"
+  },
+  {
+   "char": "精",
+   "code": "U+7CBE",
+   "file": "U+7CBE.png"
+  },
+  {
+   "char": "林",
+   "code": "U+6797",
+   "file": "U+6797.png"
+  },
+  {
+   "char": "每",
+   "code": "U+6BCF",
+   "file": "U+6BCF.png"
+  },
+  {
+   "char": "转",
+   "code": "U+8F6C",
+   "file": "U+8F6C.png"
+  },
+  {
+   "char": "划",
+   "code": "U+5212",
+   "file": "U+5212.png"
+  },
+  {
+   "char": "准",
+   "code": "U+51C6",
+   "file": "U+51C6.png"
+  },
+  {
+   "char": "做",
+   "code": "U+505A",
+   "file": "U+505A.png"
+  },
+  {
+   "char": "需",
+   "code": "U+9700",
+   "file": "U+9700.png"
+  },
+  {
+   "char": "传",
+   "code": "U+4F20",
+   "file": "U+4F20.png"
+  },
+  {
+   "char": "争",
+   "code": "U+4E89",
+   "file": "U+4E89.png"
+  },
+  {
+   "char": "税",
+   "code": "U+7A0E",
+   "file": "U+7A0E.png"
+  },
+  {
+   "char": "构",
+   "code": "U+6784",
+   "file": "U+6784.png"
+  },
+  {
+   "char": "具",
+   "code": "U+5177",
+   "file": "U+5177.png"
+  },
+  {
+   "char": "百",
+   "code": "U+767E",
+   "file": "U+767E.png"
+  },
+  {
+   "char": "才",
+   "code": "U+624D",
+   "file": "U+624D.png"
+  },
+  {
+   "char": "积",
+   "code": "U+79EF",
+   "file": "U+79EF.png"
+  },
+  {
+   "char": "势",
+   "code": "U+52BF",
+   "file": "U+52BF.png"
+  },
+  {
+   "char": "举",
+   "code": "U+4E3E",
+   "file": "U+4E3E.png"
+  },
+  {
+   "char": "必",
+   "code": "U+5FC5",
+   "file": "U+5FC5.png"
+  },
+  {
+   "char": "型",
+   "code": "U+578B",
+   "file": "U+578B.png"
+  },
+  {
+   "char": "易",
+   "code": "U+6613",
+   "file": "U+6613.png"
+  },
+  {
+   "char": "视",
+   "code": "U+89C6",
+   "file": "U+89C6.png"
+  },
+  {
+   "char": "快",
+   "code": "U+5FEB",
+   "file": "U+5FEB.png"
+  },
+  {
+   "char": "李",
+   "code": "U+674E",
+   "file": "U+674E.png"
+  },
+  {
+   "char": "参",
+   "code": "U+53C2",
+   "file": "U+53C2.png"
+  },
+  {
+   "char": "回",
+   "code": "U+56DE",
+   "file": "U+56DE.png"
+  },
+  {
+   "char": "引",
+   "code": "U+5F15",
+   "file": "U+5F15.png"
+  },
+  {
+   "char": "镇",
+   "code": "U+9547",
+   "file": "U+9547.png"
+  },
+  {
+   "char": "首",
+   "code": "U+9996",
+   "file": "U+9996.png"
+  },
+  {
+   "char": "推",
+   "code": "U+63A8",
+   "file": "U+63A8.png"
+  },
+  {
+   "char": "思",
+   "code": "U+601D",
+   "file": "U+601D.png"
+  },
+  {
+   "char": "完",
+   "code": "U+5B8C",
+   "file": "U+5B8C.png"
+  },
+  {
+   "char": "消",
+   "code": "U+6D88",
+   "file": "U+6D88.png"
+  },
+  {
+   "char": "值",
+   "code": "U+503C",
+   "file": "U+503C.png"
+  },
+  {
+   "char": "该",
+   "code": "U+8BE5",
+   "file": "U+8BE5.png"
+  },
+  {
+   "char": "走",
+   "code": "U+8D70",
+   "file": "U+8D70.png"
+  },
+  {
+   "char": "装",
+   "code": "U+88C5",
+   "file": "U+88C5.png"
+  },
+  {
+   "char": "众",
+   "code": "U+4F17",
+   "file": "U+4F17.png"
+  },
+  {
+   "char": "责",
+   "code": "U+8D23",
+   "file": "U+8D23.png"
+  },
+  {
+   "char": "备",
+   "code": "U+5907",
+   "file": "U+5907.png"
+  },
+  {
+   "char": "州",
+   "code": "U+5DDE",
+   "file": "U+5DDE.png"
+  },
+  {
+   "char": "供",
+   "code": "U+4F9B",
+   "file": "U+4F9B.png"
+  },
+  {
+   "char": "包",
+   "code": "U+5305",
+   "file": "U+5305.png"
+  },
+  {
+   "char": "副",
+   "code": "U+526F",
+   "file": "U+526F.png"
+  },
+  {
+   "char": "极",
+   "code": "U+6781",
+   "file": "U+6781.png"
+  },
+  {
+   "char": "整",
+   "code": "U+6574",
+   "file": "U+6574.png"
+  },
+  {
+   "char": "确",
+   "code": "U+786E",
+   "file": "U+786E.png"
+  },
+  {
+   "char": "知",
+   "code": "U+77E5",
+   "file": "U+77E5.png"
+  },
+  {
+   "char": "贸",
+   "code": "U+8D38",
+   "file": "U+8D38.png"
+  },
+  {
+   "char": "己",
+   "code": "U+5DF1",
+   "file": "U+5DF1.png"
+  },
+  {
+   "char": "环",
+   "code": "U+73AF",
+   "file": "U+73AF.png"
+  },
+  {
+   "char": "话",
+   "code": "U+8BDD",
+   "file": "U+8BDD.png"
+  },
+  {
+   "char": "身",
+   "code": "U+8EAB",
+   "file": "U+8EAB.png"
+  },
+  {
+   "char": "选",
+   "code": "U+9009",
+   "file": "U+9009.png"
+  },
+  {
+   "char": "亚",
+   "code": "U+4E9A",
+   "file": "U+4E9A.png"
+  },
+  {
+   "char": "带",
+   "code": "U+5E26",
+   "file": "U+5E26.png"
+  },
+  {
+   "char": "采",
+   "code": "U+91C7",
+   "file": "U+91C7.png"
+  },
+  {
+   "char": "王",
+   "code": "U+738B",
+   "file": "U+738B.png"
+  },
+  {
+   "char": "策",
+   "code": "U+7B56",
+   "file": "U+7B56.png"
+  },
+  {
+   "char": "真",
+   "code": "U+771F",
+   "file": "U+771F.png"
+  },
+  {
+   "char": "女",
+   "code": "U+5973",
+   "file": "U+5973.png"
+  },
+  {
+   "char": "谈",
+   "code": "U+8C08",
+   "file": "U+8C08.png"
+  },
+  {
+   "char": "严",
+   "code": "U+4E25",
+   "file": "U+4E25.png"
+  },
+  {
+   "char": "斯",
+   "code": "U+65AF",
+   "file": "U+65AF.png"
+  },
+  {
+   "char": "况",
+   "code": "U+51B5",
+   "file": "U+51B5.png"
+  },
+  {
+   "char": "色",
+   "code": "U+8272",
+   "file": "U+8272.png"
+  },
+  {
+   "char": "打",
+   "code": "U+6253",
+   "file": "U+6253.png"
+  },
+  {
+   "char": "德",
+   "code": "U+5FB7",
+   "file": "U+5FB7.png"
+  },
+  {
+   "char": "告",
+   "code": "U+544A",
+   "file": "U+544A.png"
+  },
+  {
+   "char": "仅",
+   "code": "U+4EC5",
+   "file": "U+4EC5.png"
+  },
+  {
+   "char": "料",
+   "code": "U+6599",
+   "file": "U+6599.png"
+  },
+  {
+   "char": "神",
+   "code": "U+795E",
+   "file": "U+795E.png"
+  },
+  {
+   "char": "率",
+   "code": "U+7387",
+   "file": "U+7387.png"
+  },
+  {
+   "char": "识",
+   "code": "U+8BC6",
+   "file": "U+8BC6.png"
+  },
+  {
+   "char": "劳",
+   "code": "U+52B3",
+   "file": "U+52B3.png"
+  },
+  {
+   "char": "境",
+   "code": "U+5883",
+   "file": "U+5883.png"
+  },
+  {
+   "char": "源",
+   "code": "U+6E90",
+   "file": "U+6E90.png"
+  },
+  {
+   "char": "青",
+   "code": "U+9752",
+   "file": "U+9752.png"
+  },
+  {
+   "char": "护",
+   "code": "U+62A4",
+   "file": "U+62A4.png"
+  },
+  {
+   "char": "列",
+   "code": "U+5217",
+   "file": "U+5217.png"
+  },
+  {
+   "char": "兴",
+   "code": "U+5174",
+   "file": "U+5174.png"
+  },
+  {
+   "char": "许",
+   "code": "U+8BB8",
+   "file": "U+8BB8.png"
+  },
+  {
+   "char": "户",
+   "code": "U+6237",
+   "file": "U+6237.png"
+  },
+  {
+   "char": "马",
+   "code": "U+9A6C",
+   "file": "U+9A6C.png"
+  },
+  {
+   "char": "港",
+   "code": "U+6E2F",
+   "file": "U+6E2F.png"
+  },
+  {
+   "char": "则",
+   "code": "U+5219",
+   "file": "U+5219.png"
+  },
+  {
+   "char": "节",
+   "code": "U+8282",
+   "file": "U+8282.png"
+  },
+  {
+   "char": "款",
+   "code": "U+6B3E",
+   "file": "U+6B3E.png"
+  },
+  {
+   "char": "拉",
+   "code": "U+62C9",
+   "file": "U+62C9.png"
+  },
+  {
+   "char": "案",
+   "code": "U+6848",
+   "file": "U+6848.png"
+  },
+  {
+   "char": "股",
+   "code": "U+80A1",
+   "file": "U+80A1.png"
+  },
+  {
+   "char": "光",
+   "code": "U+5149",
+   "file": "U+5149.png"
+  },
+  {
+   "char": "较",
+   "code": "U+8F83",
+   "file": "U+8F83.png"
+  },
+  {
+   "char": "河",
+   "code": "U+6CB3",
+   "file": "U+6CB3.png"
+  },
+  {
+   "char": "花",
+   "code": "U+82B1",
+   "file": "U+82B1.png"
+  },
+  {
+   "char": "根",
+   "code": "U+6839",
+   "file": "U+6839.png"
+  },
+  {
+   "char": "布",
+   "code": "U+5E03",
+   "file": "U+5E03.png"
+  },
+  {
+   "char": "土",
+   "code": "U+571F",
+   "file": "U+571F.png"
+  },
+  {
+   "char": "克",
+   "code": "U+514B",
+   "file": "U+514B.png"
+  },
+  {
+   "char": "再",
+   "code": "U+518D",
+   "file": "U+518D.png"
+  },
+  {
+   "char": "群",
+   "code": "U+7FA4",
+   "file": "U+7FA4.png"
+  },
+  {
+   "char": "医",
+   "code": "U+533B",
+   "file": "U+533B.png"
+  },
+  {
+   "char": "清",
+   "code": "U+6E05",
+   "file": "U+6E05.png"
+  },
+  {
+   "char": "速",
+   "code": "U+901F",
+   "file": "U+901F.png"
+  },
+  {
+   "char": "律",
+   "code": "U+5F8B",
+   "file": "U+5F8B.png"
+  },
+  {
+   "char": "她",
+   "code": "U+5979",
+   "file": "U+5979.png"
+  },
+  {
+   "char": "族",
+   "code": "U+65CF",
+   "file": "U+65CF.png"
+  },
+  {
+   "char": "历",
+   "code": "U+5386",
+   "file": "U+5386.png"
+  },
+  {
+   "char": "非",
+   "code": "U+975E",
+   "file": "U+975E.png"
+  },
+  {
+   "char": "感",
+   "code": "U+611F",
+   "file": "U+611F.png"
+  },
+  {
+   "char": "占",
+   "code": "U+5360",
+   "file": "U+5360.png"
+  },
+  {
+   "char": "续",
+   "code": "U+7EED",
+   "file": "U+7EED.png"
+  },
+  {
+   "char": "师",
+   "code": "U+5E08",
+   "file": "U+5E08.png"
+  },
+  {
+   "char": "何",
+   "code": "U+4F55",
+   "file": "U+4F55.png"
+  },
+  {
+   "char": "影",
+   "code": "U+5F71",
+   "file": "U+5F71.png"
+  },
+  {
+   "char": "功",
+   "code": "U+529F",
+   "file": "U+529F.png"
+  },
+  {
+   "char": "负",
+   "code": "U+8D1F",
+   "file": "U+8D1F.png"
+  },
+  {
+   "char": "验",
+   "code": "U+9A8C",
+   "file": "U+9A8C.png"
+  },
+  {
+   "char": "望",
+   "code": "U+671B",
+   "file": "U+671B.png"
+  },
+  {
+   "char": "财",
+   "code": "U+8D22",
+   "file": "U+8D22.png"
+  },
+  {
+   "char": "类",
+   "code": "U+7C7B",
+   "file": "U+7C7B.png"
+  },
+  {
+   "char": "货",
+   "code": "U+8D27",
+   "file": "U+8D27.png"
+  },
+  {
+   "char": "约",
+   "code": "U+7EA6",
+   "file": "U+7EA6.png"
+  },
+  {
+   "char": "艺",
+   "code": "U+827A",
+   "file": "U+827A.png"
+  },
+  {
+   "char": "售",
+   "code": "U+552E",
+   "file": "U+552E.png"
+  },
+  {
+   "char": "连",
+   "code": "U+8FDE",
+   "file": "U+8FDE.png"
+  },
+  {
+   "char": "纪",
+   "code": "U+7EAA",
+   "file": "U+7EAA.png"
+  },
+  {
+   "char": "按",
+   "code": "U+6309",
+   "file": "U+6309.png"
+  },
+  {
+   "char": "讯",
+   "code": "U+8BAF",
+   "file": "U+8BAF.png"
+  },
+  {
+   "char": "史",
+   "code": "U+53F2",
+   "file": "U+53F2.png"
+  },
+  {
+   "char": "示",
+   "code": "U+793A",
+   "file": "U+793A.png"
+  },
+  {
+   "char": "象",
+   "code": "U+8C61",
+   "file": "U+8C61.png"
+  },
+  {
+   "char": "养",
+   "code": "U+517B",
+   "file": "U+517B.png"
+  },
+  {
+   "char": "获",
+   "code": "U+83B7",
+   "file": "U+83B7.png"
+  },
+  {
+   "char": "石",
+   "code": "U+77F3",
+   "file": "U+77F3.png"
+  },
+  {
+   "char": "食",
+   "code": "U+98DF",
+   "file": "U+98DF.png"
+  },
+  {
+   "char": "抓",
+   "code": "U+6293",
+   "file": "U+6293.png"
+  },
+  {
+   "char": "富",
+   "code": "U+5BCC",
+   "file": "U+5BCC.png"
+  },
+  {
+   "char": "模",
+   "code": "U+6A21",
+   "file": "U+6A21.png"
+  },
+  {
+   "char": "始",
+   "code": "U+59CB",
+   "file": "U+59CB.png"
+  },
+  {
+   "char": "住",
+   "code": "U+4F4F",
+   "file": "U+4F4F.png"
+  },
+  {
+   "char": "赛",
+   "code": "U+8D5B",
+   "file": "U+8D5B.png"
+  },
+  {
+   "char": "客",
+   "code": "U+5BA2",
+   "file": "U+5BA2.png"
+  },
+  {
+   "char": "越",
+   "code": "U+8D8A",
+   "file": "U+8D8A.png"
+  },
+  {
+   "char": "闻",
+   "code": "U+95FB",
+   "file": "U+95FB.png"
+  },
+  {
+   "char": "央",
+   "code": "U+592E",
+   "file": "U+592E.png"
+  },
+  {
+   "char": "席",
+   "code": "U+5E2D",
+   "file": "U+5E2D.png"
+  },
+  {
+   "char": "坚",
+   "code": "U+575A",
+   "file": "U+575A.png"
+  },
+  {
+   "char": "份",
+   "code": "U+4EFD",
+   "file": "U+4EFD.png"
+  },
+  {
+   "char": "士",
+   "code": "U+58EB",
+   "file": "U+58EB.png"
+  },
+  {
+   "char": "热",
+   "code": "U+70ED",
+   "file": "U+70ED.png"
+  },
+  {
+   "char": "限",
+   "code": "U+9650",
+   "file": "U+9650.png"
+  },
+  {
+   "char": "米",
+   "code": "U+7C73",
+   "file": "U+7C73.png"
+  },
+  {
+   "char": "银",
+   "code": "U+94F6",
+   "file": "U+94F6.png"
+  },
+  {
+   "char": "息",
+   "code": "U+606F",
+   "file": "U+606F.png"
+  },
+  {
+   "char": "校",
+   "code": "U+6821",
+   "file": "U+6821.png"
+  },
+  {
+   "char": "均",
+   "code": "U+5747",
+   "file": "U+5747.png"
+  },
+  {
+   "char": "房",
+   "code": "U+623F",
+   "file": "U+623F.png"
+  },
+  {
+   "char": "周",
+   "code": "U+5468",
+   "file": "U+5468.png"
+  },
+  {
+   "char": "游",
+   "code": "U+6E38",
+   "file": "U+6E38.png"
+  },
+  {
+   "char": "千",
+   "code": "U+5343",
+   "file": "U+5343.png"
+  },
+  {
+   "char": "失",
+   "code": "U+5931",
+   "file": "U+5931.png"
+  },
+  {
+   "char": "八",
+   "code": "U+516B",
+   "file": "U+516B.png"
+  },
+  {
+   "char": "检",
+   "code": "U+68C0",
+   "file": "U+68C0.png"
+  },
+  {
+   "char": "足",
+   "code": "U+8DB3",
+   "file": "U+8DB3.png"
+  },
+  {
+   "char": "配",
+   "code": "U+914D",
+   "file": "U+914D.png"
+  },
+  {
+   "char": "存",
+   "code": "U+5B58",
+   "file": "U+5B58.png"
+  },
+  {
+   "char": "九",
+   "code": "U+4E5D",
+   "file": "U+4E5D.png"
+  },
+  {
+   "char": "尔",
+   "code": "U+5C14",
+   "file": "U+5C14.png"
+  },
+  {
+   "char": "即",
+   "code": "U+5373",
+   "file": "U+5373.png"
+  },
+  {
+   "char": "防",
+   "code": "U+9632",
+   "file": "U+9632.png"
+  },
+  {
+   "char": "钱",
+   "code": "U+94B1",
+   "file": "U+94B1.png"
+  },
+  {
+   "char": "评",
+   "code": "U+8BC4",
+   "file": "U+8BC4.png"
+  },
+  {
+   "char": "复",
+   "code": "U+590D",
+   "file": "U+590D.png"
+  },
+  {
+   "char": "考",
+   "code": "U+8003",
+   "file": "U+8003.png"
+  },
+  {
+   "char": "依",
+   "code": "U+4F9D",
+   "file": "U+4F9D.png"
+  },
+  {
+   "char": "断",
+   "code": "U+65AD",
+   "file": "U+65AD.png"
+  },
+  {
+   "char": "范",
+   "code": "U+8303",
+   "file": "U+8303.png"
+  },
+  {
+   "char": "绝",
+   "code": "U+7EDD",
+   "file": "U+7EDD.png"
+  },
+  {
+   "char": "拒",
+   "code": "U+62D2",
+   "file": "U+62D2.png"
+  },
+  {
+   "char": "丧",
+   "code": "U+4E27",
+   "file": "U+4E27.png"
+  },
+  {
+   "char": "沮",
+   "code": "U+6CAE",
+   "file": "U+6CAE.png"
+  }
+ ]
+}
