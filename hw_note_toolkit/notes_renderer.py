@@ -176,7 +176,7 @@ class NoteRenderer:
             g = Image.open(self.rng.choice(files)).convert("L").resize((sz, sz), Image.LANCZOS)
             arr = np.asarray(g)
             mask = Image.fromarray((255 - arr).astype(np.uint8))
-            mask = self.morph_mask(mask, self.cfg.target_w - self.zh_nat(sz))
+            mask = self.morph_mask(mask, self.cfg.target_w - self.stroke_thickness(mask))
             yy = baseline - sz + int(sz * 0.06) + self.jr.randint(-1, 1)
             page.paste(Image.new("RGB", g.size, color or self.cfg.ink), (cur, yy), mask)
             cur += int(sz * 1.03)
